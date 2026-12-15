@@ -46,6 +46,6 @@ To review moves in the browser, open a session and choose **Review**, then repla
 
 ## Licence
 
-Meant to be governed by the Game Commons Peer Production License, which is still a working draft. See [LICENSE.md](LICENSE.md) for where that stands and [CREDITS.md](CREDITS.md) for artwork rights and origins. This site is a new iteration of Game-Changers: The Game Commons Online Platform; its first iteration was developed during the Web Residencies program by Akademie Schloss Solitude.
+Interim licences: the software is AGPL-3.0, the content we made is CC BY-NC-SA 4.0, and third-party artworks keep their own licences. The project is meant to move to the Game Commons Peer Production License once it is fleshed out and reviewed by lawyers. See [LICENSE.md](LICENSE.md) for the details and [CREDITS.md](CREDITS.md) for artwork rights and origins. This site is a new iteration of Game-Changers: The Game Commons Online Platform; its first iteration was developed during the Web Residencies program by Akademie Schloss Solitude.
 
 Some artworks whose licence is unconfirmed are not in this repository, so a few candidate images on the site will show as missing.

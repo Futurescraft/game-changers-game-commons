@@ -18,4 +18,4 @@ Images whose licence is unconfirmed, that need the owner's permission, or that a
 
 ## Software
 
-Dependencies keep their own licences, listed in `platform/package-lock.json` and `tools/gc-session/package-lock.json`.
+The project's own software is AGPL-3.0 (see [LICENSE.md](LICENSE.md)). Dependencies keep their own licences, listed in `platform/package-lock.json` and `tools/gc-session/package-lock.json`.
