@@ -1,0 +1,945 @@
+{
+  "_comment": "The proposed set of the Radical vs. Liberal Abundance Edition: eight playing fields under four buzzwords, three challenges and three interventions on each. Cards with an archive id are already in the archive; cards under `cards` are proposed from the book, in the editor's game wording and not as quotations, for the Abundance team to confirm or change. A card in `fields[].cards` with `wording` is shown with that wording in this edition and with its archive wording on its own page. Photographs are existing pictures with open licences, credited in `photo`; the four with `patronage` are the ones open for support in the patronage gallery.",
+  "id": "radical-abundance",
+  "teams": ["Liberal Abundance", "Radical Abundance"],
+  "note": "The cards made for this edition are proposals from the book, for the Abundance team (Keir Milburn and Bertie Russell) to confirm or change. Their wording is game wording, not a quotation. The liberal and radical readings are starting positions for play, not beliefs attributed to everyone who uses either label.",
+  "intro": "Each field asks players to defend both practical delivery and the distribution of power. Cards can be played across fields: the placement here is a reading route, not a hand size, a rule or a predetermined answer.",
+  "fields": [
+    {
+      "id": "transition",
+      "buzzword": "development",
+      "contest": "What must change besides technology, and who bears the costs of moving from one system to another?",
+      "liberal": "Build clean infrastructure and expand useful productive capacity through capable public institutions, innovation and investment.",
+      "radical": "Change ownership and the purposes of production while expanding worker and community power and confronting unequal costs across borders.",
+      "test": "A new energy source still needs decisions about demand, access and who bears extraction or transition costs.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-08",
+            "why": "Tests whether new technology changes who governs production or merely modernises existing power. It anchors the liberal versus radical comparison."
+          },
+          {
+            "id": "challenge-07",
+            "why": "Prevents local success from obscuring global extraction and unequal power. Pair it with translocal solidarity and North–South food sovereignty."
+          },
+          {
+            "id": "ra-c07"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-08",
+            "why": "Connects local gains to wider movements, mutual learning and material solidarity, countering isolated localism."
+          },
+          {
+            "id": "ra-i02"
+          },
+          {
+            "id": "ra-i10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "housing-and-land",
+      "buzzword": "development",
+      "contest": "When is more supply sufficient, and when do ownership, land access and the power to withhold supply also have to change?",
+      "liberal": "Remove barriers to building enough homes and infrastructure, improve delivery and make access more affordable.",
+      "radical": "Change control of land and housing, protect collective use and put residents in charge of assets and investment.",
+      "test": "Changing ownership can alter rents and control without itself building enough additional homes. The proposal still needs a route to delivery.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-06",
+            "why": "Asks who can open legal space, public support and access to assets for community-led experimentation, without calling for blanket deregulation.",
+            "wording": "Community-led economies lack legal space, public support and access to assets for experimentation."
+          },
+          {
+            "id": "ra-c04"
+          },
+          {
+            "id": "ra-c09"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-24",
+            "why": "Uses cultural institutions as a resource for real experimentation, linking imaginative practice to new economic infrastructure and coordination."
+          },
+          {
+            "id": "ra-i08"
+          },
+          {
+            "id": "ra-i05"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co-design",
+      "buzzword": "participatory",
+      "contest": "Who frames the problem and can participants change its premises, or only improve a design already chosen?",
+      "liberal": "Involve residents and users in defining problems, improving services and designing workable public projects.",
+      "radical": "Give participants power over the agenda, resources and production decisions, including how competing needs are resolved.",
+      "test": "Participation takes time, skills and care. Ask which people can actually attend and influence the agenda.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-02",
+            "why": "Moves responsibility from consumer choices to production, ownership and provisioning. It gives the abundance debate a structural starting point."
+          },
+          {
+            "id": "challenge-10",
+            "why": "Asks who designs innovation and whose interests are built into it."
+          },
+          {
+            "id": "ra-c03"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-05",
+            "why": "Makes local capacity, unmet needs and ecological constraints visible before planning. Treat residents as knowledge producers, not merely data sources."
+          },
+          {
+            "id": "intervention-27",
+            "why": "Lets players practise governing alternative economies before implementing them, linking political literacy to collective organising and concrete institutional choices."
+          },
+          {
+            "id": "ra-i07"
+          }
+        ]
+      }
+    },
+    {
+      "id": "decision-making-power",
+      "buzzword": "participatory",
+      "contest": "Who has the final say, who can enforce the decision, and what happens when elected officials, managers and assemblies disagree?",
+      "liberal": "Combine accountable representative institutions, expertise and meaningful public participation to make and carry out decisions.",
+      "radical": "Build binding worker and resident authority, with resources and practical capacity to implement and supervise collective choices.",
+      "test": "Binding authority needs staff, resources, implementation capacity and a way to resolve conflicting mandates.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-13",
+            "why": "Adds the practical coordination problem across essential sectors. Democratic sectoral planning can answer it without assuming one market will coordinate everything."
+          },
+          {
+            "id": "challenge-23",
+            "why": "Questions the narrow institutional imagination of representative democracy and opens space for binding popular decision-making."
+          },
+          {
+            "id": "ra-c06"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-06",
+            "why": "An accessible starting move for alliances between grassroots organisations and municipalities. The cards from the book make the resulting commitments durable."
+          },
+          {
+            "id": "intervention-07",
+            "why": "An inviting democratic entry point: conversation that the cards from the book test against authority, resources and implementation."
+          },
+          {
+            "id": "ra-i01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-risking",
+      "buzzword": "abundance",
+      "contest": "Who takes the risk, who receives the return, and what productive capacity remains under public or common control?",
+      "liberal": "Use public finance, procurement and guarantees to reduce uncertainty and deliver socially valuable investment, with conditions and public accountability.",
+      "radical": "Use public capacity to build common ownership and collective control of returns, rather than making private accumulation safer.",
+      "test": "Public support for common enterprises still puts resources at risk. Ask who is accountable for production and for failure.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-15",
+            "why": "Makes organised corporate resistance visible beyond the specific power of asset managers. It tests whether a transition can confront concentrated influence."
+          },
+          {
+            "id": "ra-c02"
+          },
+          {
+            "id": "ra-c10"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-04",
+            "why": "Keeps a familiar mechanism for funding shared innovation and allocating resources. The edition can test its limits against durable socialised surplus and public support."
+          },
+          {
+            "id": "ra-i04"
+          },
+          {
+            "id": "ra-i12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "growth",
+      "buzzword": "abundance",
+      "contest": "Growth of what, for whom and within which limits? Can useful provision expand without increasing total extraction?",
+      "liberal": "Expand the supply of housing, clean energy and useful goods while innovation and policy reduce environmental damage.",
+      "radical": "Expand access to necessities, care and free time within ecological limits, while reducing wasteful production and dependence on accumulation.",
+      "test": "Distinguish growth of grassroots capacity from GDP growth and material throughput. Monitoring reveals limits. It does not decide demand.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-09",
+            "why": "Separates meeting needs from an unquestioned commitment to growth, making ecological limits and collective purpose discussable."
+          },
+          {
+            "id": "challenge-27",
+            "why": "Brings the strategic problem of scaling successful experiments into the deck. It tests durable institutions, resources and replication rather than treating small projects as sufficient.",
+            "wording": "As grassroots projects grow, coordination, resources and governance become harder to sustain. The project risks breaking at the point of scaling."
+          },
+          {
+            "id": "ra-c12"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-12",
+            "why": "Provides a way to examine ecological consequences and collective needs. Pair monitoring with democratic decisions about demand and production."
+          },
+          {
+            "id": "intervention-15",
+            "why": "Creates a direct arena for contesting neoliberal transition policy and presenting democratic ownership, conditions on subsidy and international solidarity."
+          },
+          {
+            "id": "ra-i09"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cwb",
+      "buzzword": "wealth",
+      "contest": "Does locally retained wealth change who holds power and controls surplus, or mainly redistribute opportunities within the existing economy?",
+      "liberal": "Retain investment locally through decent jobs, procurement, cooperative enterprises and wider access to assets and opportunity.",
+      "radical": "Build collective control of assets and surplus, reduce dependence on competitive markets and connect local commons into wider institutions.",
+      "test": "Spending surplus on further commons can compete with current wages, maintenance and immediate needs. Local retention also needs wider solidarity.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-05",
+            "why": "Tests whether scattered projects can become an organised political force. It complements institutions that coordinate and reproduce commons."
+          },
+          {
+            "id": "ra-c05"
+          },
+          {
+            "id": "ra-c08"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-18",
+            "why": "Adds a practical place to share knowledge and develop productive tools. Its test is whether the outputs remain accessible and serve a democratically chosen need."
+          },
+          {
+            "id": "intervention-19",
+            "why": "Asks how people can join a different institutional arrangement, next to cards that name concrete ownership and governance mechanisms."
+          },
+          {
+            "id": "ra-i03"
+          }
+        ]
+      }
+    },
+    {
+      "id": "social-values",
+      "buzzword": "wealth",
+      "contest": "Who defines value, whose work makes it possible and which needs remain unmet when they are unprofitable?",
+      "liberal": "Evaluate and reward benefits beyond financial returns, including health, equity, environmental outcomes and community wellbeing.",
+      "radical": "Let people collectively decide what is valuable and organise care, knowledge and everyday necessities around those decisions.",
+      "test": "Care and free time need material support. Ask whose work sustains them and how less powerful or absent voices influence priorities.",
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-03",
+            "why": "Makes time and exhaustion a material barrier to democratic participation, linking abundance to freedom from overwork rather than only more goods."
+          },
+          {
+            "id": "ra-c01"
+          },
+          {
+            "id": "ra-c11"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "intervention-25",
+            "why": "Starts from everyday non-market cooperation. The edition can test how sharing grows into durable provision without becoming unpaid substitution for public services."
+          },
+          {
+            "id": "ra-i06"
+          },
+          {
+            "id": "ra-i11"
+          }
+        ]
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "ra-c07",
+      "type": "challenge",
+      "title": "Cheap Here Costly Elsewhere",
+      "text": "Cheap goods in your economy rely on low-paid labour and restricted worker mobility elsewhere. Local abundance shifts its costs across borders.",
+      "why": "Prevents a rich-country abundance programme from concealing the labour relations and unequal mobility that sustain cheap supply.",
+      "where": "p. 8",
+      "image": "cards/Open Patronage Gallery/showcase/ra-cheap-here-costly-elsewhere.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Rana Plaza collapse aftermath and rescue machinery (30 April 2013)",
+        "creator": "Sudipta06",
+        "year": 2013,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:2013_Savar_building_collapse_aftermath.jpg"
+      },
+      "page": "p. 8",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c07.jpg"
+    },
+    {
+      "id": "ra-i02",
+      "type": "intervention",
+      "title": "Common Ownership of Infrastructure",
+      "text": "Transfer essential infrastructure into public-common ownership, with workers and residents sharing binding control.",
+      "why": "Makes ownership and governance of essential services the issue, rather than merely expanding supply under existing owners.",
+      "where": "pp. 97 and 124. A proposed response to a diagnosis in the book",
+      "patronage": "pat-common-ownership-of-infrastructure",
+      "image": "cards/Open Patronage Gallery/showcase/ra-common-ownership-of-infrastructure.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Eau de Paris public drinking-water dispenser",
+        "creator": "Romainbehar",
+        "year": null,
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paris_16e_-_All%C3%A9e_Pil%C3%A2tre_de_Rozier_-_Distributeur_Eau_de_Paris.jpg"
+      },
+      "page": "pp. 97, 124",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i02.jpg"
+    },
+    {
+      "id": "ra-i10",
+      "type": "intervention",
+      "title": "Community Energy",
+      "text": "Form a public-community energy cooperative to develop rooftop power under democratic social control.",
+      "why": "Makes a renewable-energy intervention concrete while keeping the book's concern with who decides what the energy is for. Different from merely counting clean generating capacity.",
+      "where": "p. 73, and the questions about what energy is for on p. 224",
+      "image": "cards/Open Patronage Gallery/showcase/ra-community-energy.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Visitors at Westmill Solar Co-operative open day",
+        "creator": "Ben Cavanna / Westmill Solar Co-operative (MrRenewables)",
+        "year": null,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Westmill_Solar_Cooperative_1.jpg"
+      },
+      "page": "pp. 73, 224",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i10.jpg"
+    },
+    {
+      "id": "ra-c04",
+      "type": "challenge",
+      "title": "Asset Manager Rule",
+      "text": "Asset managers control essential infrastructure while residents have little democratic power over their decisions.",
+      "why": "Treats essential services as sites of unelected economic government, rather than treating corporate influence only as lobbying.",
+      "where": "p. 97",
+      "patronage": "pat-asset-manager-rule",
+      "image": "cards/Open Patronage Gallery/showcase/ra-asset-manager-rule.jpg",
+      "focus": [
+        22,
+        50
+      ],
+      "photo": {
+        "title": "BlackRock headquarters entrance, New York",
+        "creator": "Jim.henderson; perspective correction by Dontworry",
+        "year": 2008,
+        "licence": "Public domain",
+        "licence_note": "Public domain dedication by author",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BlackRock_hq51_jeh.JPG"
+      },
+      "page": "p. 97",
+      "render_focus": {
+        "x": 80,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c04.jpg"
+    },
+    {
+      "id": "ra-c09",
+      "type": "challenge",
+      "title": "Housing Supply Held Back",
+      "text": "Developers in your area slow new housebuilding to protect sale prices, even while people need homes.",
+      "why": "Tests the assumption that deregulation alone will produce sufficient affordable housing when developers benefit from controlled scarcity.",
+      "where": "p. 146",
+      "image": "cards/Open Patronage Gallery/showcase/ra-housing-supply-held-back.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Unfinished housing estate near Bridgetown, County Wexford",
+        "creator": "Terence wiki",
+        "year": 2012,
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:NewHouseNoGarden_Pic2_GhostEstate_Bridgetown_CoWexford_Apr2012.JPG"
+      },
+      "page": "p. 146",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c09.jpg"
+    },
+    {
+      "id": "ra-i08",
+      "type": "intervention",
+      "title": "Socialise Housing",
+      "text": "Win a housing referendum and organise the transfer of a corporate portfolio into democratic social ownership.",
+      "why": "Gives the edition a concrete housing response that changes ownership and tenant power, rather than relying solely on building more units.",
+      "where": "pp. 74 to 75. A proposed campaign and transfer",
+      "image": "cards/Open Patronage Gallery/showcase/ra-socialise-housing.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Deutsche Wohnen and Co enteignen march with Berlin background",
+        "creator": "Shushugah",
+        "year": null,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:DWE_march_with_Berlin_background.jpg"
+      },
+      "page": "pp. 74–75",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i08.jpg"
+    },
+    {
+      "id": "ra-i05",
+      "type": "intervention",
+      "title": "Lock Assets into Common Ownership",
+      "text": "Protect communal land, infrastructure and intellectual property with an enforceable asset lock designed to block privatisation and private extraction.",
+      "why": "Adds durability to new commons: an ownership transfer can otherwise be reversed or its benefits extracted later. Distinct from initially acquiring the asset.",
+      "where": "p. 128",
+      "image": "cards/Open Patronage Gallery/showcase/ra-lock-assets-into-common-ownership.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Symene Community Land Trust housing for locals",
+        "creator": "John Stephen",
+        "year": null,
+        "licence": "CC BY-SA 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Symene_Community_Land_Trust_housing_for_locals_-_geograph.org.uk_-_4331886.jpg"
+      },
+      "page": "p. 128",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i05.jpg"
+    },
+    {
+      "id": "ra-c03",
+      "type": "challenge",
+      "title": "Technocratic Consultation",
+      "text": "Residents are invited to discuss the transition, but cannot decide what happens or ensure decisions are carried out.",
+      "why": "Distinguishes participation as advice from participation with binding authority.",
+      "where": "p. 51",
+      "patronage": "pat-technocratic-consultation",
+      "image": "cards/Open Patronage Gallery/showcase/ra-technocratic-consultation.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Mississippi River Commission public hearing, Alton, Illinois",
+        "creator": "U.S. Army Corps of Engineers",
+        "year": 2016,
+        "licence": "CC BY 2.0",
+        "licence_note": "CC BY 2.0; also marked US federal public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mississippi_River_Commission_Public_Hearing_(29238169412).jpg"
+      },
+      "page": "p. 51",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c03.jpg"
+    },
+    {
+      "id": "ra-i07",
+      "type": "intervention",
+      "title": "Democratic Territorial Planning",
+      "text": "Link democratic councils for food, energy, housing and care to a shared territorial plan and public budget.",
+      "why": "Addresses fragmentation across water, food, energy, housing and care through a single planning-to-budget process.",
+      "where": "pp. 72 to 73. A combined mechanism",
+      "image": "cards/Open Patronage Gallery/showcase/ra-democratic-territorial-planning.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Hernani town hall",
+        "creator": "Uranzu",
+        "year": null,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hernaniko_udaletxea.jpg"
+      },
+      "page": "pp. 72–73",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i07.jpg"
+    },
+    {
+      "id": "ra-c06",
+      "type": "challenge",
+      "title": "Public Ownership Without Popular Power",
+      "text": "An enterprise is nationalised, but managers still make the decisions. Workers and residents gain no governing power.",
+      "why": "Makes the distinction between a state-owned enterprise and a socially governed one playable. Radical abundance is not reduced to nationalisation.",
+      "where": "p. 55",
+      "image": "cards/Open Patronage Gallery/showcase/ra-public-ownership-without-popular-power.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Coal Bhavan headquarters, Kolkata",
+        "creator": "Biswarup Ganguly",
+        "year": 2017,
+        "licence": "CC BY 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Bhavan_-_4_Major_Arterial_Road_-_Rajarhat_-_Kolkata_2017-06-21_2565.JPG"
+      },
+      "page": "p. 55",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c06.jpg"
+    },
+    {
+      "id": "ra-i01",
+      "type": "intervention",
+      "title": "Power to Decide",
+      "text": "Give residents binding power to decide collective plans and hold implementing bodies accountable for carrying them out.",
+      "why": "Turns participation into decision-making authority. This provides the institutional next step after Futures Town Halls instead of repeating deliberation.",
+      "where": "p. 51",
+      "patronage": "pat-power-to-decide",
+      "image": "cards/Open Patronage Gallery/showcase/ra-power-to-decide.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Landsgemeinde Glarus 2006",
+        "creator": "Adrian Sulc",
+        "year": 2006,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg"
+      },
+      "page": "p. 51",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i01.jpg"
+    },
+    {
+      "id": "ra-c02",
+      "type": "challenge",
+      "title": "Public Risk Private Returns",
+      "text": "Public money makes green investment safer for private investors, while the returns remain privately controlled.",
+      "why": "A concrete test of a liberal investment-led transition: subsidising private delivery can increase supply without creating democratic ownership.",
+      "where": "pp. 30 to 31",
+      "image": "cards/Open Patronage Gallery/showcase/ra-public-risk-private-returns.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Bailout Homeowners and Taxpayers protest (18 November 2008)",
+        "creator": "CODEPINK Women For Peace",
+        "year": 2008,
+        "licence": "CC BY-SA 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nov_18_Bailout_Homeowners_%26_taxpayers.jpg"
+      },
+      "page": "pp. 30–31",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c02.jpg"
+    },
+    {
+      "id": "ra-c10",
+      "type": "challenge",
+      "title": "The Public Pays Twice",
+      "text": "The public finances drug research, then pays monopoly prices for medicines whose production and distribution it cannot control.",
+      "why": "Carries the pharmaceuticals chapter into the edition through a concrete ownership and access problem, beyond generic corporate influence.",
+      "where": "p. 171",
+      "image": "cards/Open Patronage Gallery/showcase/ra-the-public-pays-twice.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Laboratory at the NIH Clinical Research Center",
+        "creator": "Diane A. Reid / National Cancer Institute",
+        "year": 2005,
+        "licence": "Public domain",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laboratory_at_NIH.jpg"
+      },
+      "page": "p. 171",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c10.jpg"
+    },
+    {
+      "id": "ra-i04",
+      "type": "intervention",
+      "title": "Finance the Commons Transition",
+      "text": "Redirect public guarantees and transition finance toward enterprises governed by workers and communities.",
+      "why": "Contests what public derisking is for. It allows a concrete debate over guarantees, capacity and accountability rather than a generic call for more investment.",
+      "where": "p. 90",
+      "image": "cards/Open Patronage Gallery/showcase/ra-finance-the-commons-transition.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Publicly supported solar-powered well installed by Verendrye Electric Cooperative",
+        "creator": "Brian Hvinden / FEMA",
+        "year": null,
+        "licence": "Public domain",
+        "licence_note": "Public domain in the United States",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_45543_-_Solar_Panels_installed_at_a_livestock_well_in_North_Dakota.jpg"
+      },
+      "page": "p. 90",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i04.jpg"
+    },
+    {
+      "id": "ra-i12",
+      "type": "intervention",
+      "title": "Public Common Medicines",
+      "text": "Create public-common manufacturers of generic medicines to address chronic shortages.",
+      "why": "Covers the book’s pharmaceutical sector and provides a productive response to shortages and monopoly dependence, rather than only a protest or funding mechanism.",
+      "where": "p. 178",
+      "image": "cards/Open Patronage Gallery/showcase/ra-public-common-medicines.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Yellow Pills",
+        "creator": "Sérgio Valle Duarte",
+        "year": null,
+        "licence": "CC BY 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_Pills.jpg"
+      },
+      "page": "p. 178",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i12.jpg"
+    },
+    {
+      "id": "ra-c12",
+      "type": "challenge",
+      "title": "The Rebound Trap",
+      "text": "Efficiency lowers production costs, but expanding demand now raises total resource use.",
+      "why": "Challenges the claim that efficiency alone guarantees an ecologically safe abundance. It asks what constrains aggregate extraction and demand.",
+      "where": "pp. 224 to 225",
+      "image": "cards/Open Patronage Gallery/showcase/ra-the-rebound-trap.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Expanded Katy Freeway with managed lanes, Houston",
+        "creator": "Socrate76",
+        "year": 2009,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:RF_-_Houston_Texas_IH10.1.jpeg"
+      },
+      "page": "pp. 224–225",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c12.jpg"
+    },
+    {
+      "id": "ra-i09",
+      "type": "intervention",
+      "title": "Food Sovereignty Infrastructure",
+      "text": "Create a community-governed food system linking agroecological producers, shared distribution and local food provision.",
+      "why": "Makes control of the food system the issue, linking agroecological producers, shared distribution and local food provision.",
+      "where": "p. 73, and the food governance context on p. 206",
+      "image": "cards/Open Patronage Gallery/showcase/ra-food-sovereignty-infrastructure.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Inside Coop with members working",
+        "creator": "Chloenetis",
+        "year": null,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Coop.jpg"
+      },
+      "page": "pp. 73, 206",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i09.jpg"
+    },
+    {
+      "id": "ra-c05",
+      "type": "challenge",
+      "title": "The Cooperative Market Trap",
+      "text": "Your worker cooperative faces pressure to compete with private firms, pushing members to work harder and reinvest surplus just to survive.",
+      "why": "Tests whether a change in enterprise ownership is enough when market competition still disciplines production and work.",
+      "where": "p. 46",
+      "image": "cards/Open Patronage Gallery/showcase/ra-the-cooperative-market-trap.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Fagor worker finishing a metal part",
+        "creator": "Juleniglesias",
+        "year": 2019,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fagor_Trabajadores.jpg"
+      },
+      "page": "p. 46",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c05.jpg"
+    },
+    {
+      "id": "ra-c08",
+      "type": "challenge",
+      "title": "Security Tied to Asset Prices",
+      "text": "Pensions, care and household security depend on financial assets. A transition that reduces asset values risks harming ordinary households unless their security is protected.",
+      "why": "Explains why people may defend harmful ownership systems because their security is bound to them. Avoids treating opposition as ignorance.",
+      "where": "p. 96",
+      "image": "cards/Open Patronage Gallery/showcase/ra-security-tied-to-asset-prices.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "University of Leeds staff protesting USS pension changes",
+        "creator": "Alarichall",
+        "year": 2018,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leeds_University_USS_Pensions_Dispute_protest.jpg"
+      },
+      "page": "p. 96",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c08.jpg"
+    },
+    {
+      "id": "ra-i03",
+      "type": "intervention",
+      "title": "Democratic Commons Surplus",
+      "text": "Place common-enterprise surpluses under a democratic Common Association that funds collective needs and further commons.",
+      "why": "Adds the allocative question: who controls the surplus, not only who owns an enterprise. Supports a commons that expands itself.",
+      "where": "pp. 119 to 120. A combined mechanism",
+      "image": "cards/Open Patronage Gallery/showcase/ra-democratic-commons-surplus.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Porto Alegre Participatory Budget Council meeting published 24 April 2024",
+        "creator": "Adriana Corrêa / SMGOV / PMPA",
+        "year": 2024,
+        "licence": "Free reuse with attribution",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBPA_133419_-_O_Conselho_do_Or%C3%A7amento_Participativo_(COP)_realizou_reuni%C3%A3o_-_2024-04-24_-_Adriana_Corr%C3%AAa-SMGOV-PMPA.jpg"
+      },
+      "page": "pp. 119–120",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i03.jpg"
+    },
+    {
+      "id": "ra-c01",
+      "type": "challenge",
+      "title": "Profit Before Need",
+      "text": "The profit motive decides what is produced, how and by whom, while workers and communities lack control over those decisions.",
+      "why": "Makes the edition ask who sets production priorities, rather than measuring abundance only by the amount produced.",
+      "where": "p. 3",
+      "image": "cards/Open Patronage Gallery/showcase/ra-profit-before-need.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Worker assembles metal parts in factory",
+        "creator": "Nenad Stojković (Shixart1985)",
+        "year": 2026,
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Worker_assembles_metal_parts_in_factory.jpg"
+      },
+      "page": "p. 3",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c01.jpg"
+    },
+    {
+      "id": "ra-c11",
+      "type": "challenge",
+      "title": "Seeds Under Patent",
+      "text": "Seed patents restrict saving and sharing. Growers lose control over how seeds circulate.",
+      "why": "Makes food sovereignty depend on legal access to reproductive resources, not simply on shorter supply chains or local enthusiasm.",
+      "where": "p. 197",
+      "image": "cards/Open Patronage Gallery/showcase/ra-seeds-under-patent.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Pumpkin seeds in a hand",
+        "creator": "BradBeattie at English Wikipedia",
+        "year": 2006,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pumpkin_seeds_in_hand.jpg"
+      },
+      "page": "p. 197",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-c11.jpg"
+    },
+    {
+      "id": "ra-i06",
+      "type": "intervention",
+      "title": "Strike Support Infrastructure",
+      "text": "Organise shared food, housing, care and energy provision so workers can sustain a prolonged strike.",
+      "why": "Connects everyday provision to organised labour’s bargaining power. Expands Local Sharing Networks from everyday mutual aid into capacity for sustained conflict.",
+      "where": "pp. 56 to 57",
+      "image": "cards/Open Patronage Gallery/showcase/ra-strike-support-infrastructure.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Strike kitchen in Arequipa in July 2007",
+        "creator": "Smiley.toerist",
+        "year": 2007,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Strike_2007_kitchen_Arequipa.jpg"
+      },
+      "page": "pp. 56–57",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i06.jpg"
+    },
+    {
+      "id": "ra-i11",
+      "type": "intervention",
+      "title": "Care Commons",
+      "text": "Socialise a disused shopping centre and convert it into a democratically governed care centre.",
+      "why": "Gives care its own place in the edition, converts an existing commercial asset and makes social reproduction visible alongside energy and manufacturing.",
+      "where": "p. 76. A proposed conversion",
+      "image": "cards/Open Patronage Gallery/showcase/ra-care-commons.jpg",
+      "focus": [
+        50,
+        50
+      ],
+      "photo": {
+        "title": "Abandoned mall",
+        "creator": "3steph14",
+        "year": null,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Abandoned_mall.jpg"
+      },
+      "page": "p. 76",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      },
+      "card_image": "cards/Radical Abundance/ra-i11.jpg"
+    }
+  ]
+}

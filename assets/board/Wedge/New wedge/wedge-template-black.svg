@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   id="svg-root"
+   width="660.809"
+   height="427.452"
+   viewBox="0 0 660.809 427.452"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   aria-labelledby="title desc"
+   role="img">
+  <title id="title">Game Commons Board Wedge Template</title>
+  <desc id="desc">Layered wedge editor asset with a black base, white buzzword tile, and white transition arena tiles.</desc>
+
+  <defs>
+    <style><![CDATA[
+      .tile-text {
+        font-family: Arial, Helvetica, sans-serif;
+        fill: #000000;
+      }
+      .tile-surface {
+        fill: #ffffff;
+      }
+      .wedge-surface {
+        fill: #000000;
+      }
+    ]]></style>
+  </defs>
+
+  <g id="wedge-root">
+    <g id="Wedge_base" inkscape:groupmode="layer" inkscape:label="Wedge_base">
+      <rect
+         id="wedge-body"
+         x="0"
+         y="0"
+         width="660.809"
+         height="427.452"
+         rx="0"
+         ry="0"
+         class="wedge-surface" />
+    </g>
+
+    <g id="Tile_slots" inkscape:groupmode="layer" inkscape:label="Tile_slots">
+      <rect
+         id="buzzword-slot"
+         x="26.853"
+         y="26.593"
+         width="607.301"
+         height="69.320"
+         rx="33.992"
+         ry="33.992"
+         class="tile-surface" />
+      <rect
+         id="arena-left-slot"
+         x="26.853"
+         y="122.325"
+         width="290.635"
+         height="278.727"
+         rx="33.992"
+         ry="33.992"
+         class="tile-surface" />
+      <rect
+         id="arena-right-slot"
+         x="343.520"
+         y="123.236"
+         width="290.635"
+         height="278.729"
+         rx="33.992"
+         ry="33.992"
+         class="tile-surface" />
+    </g>
+
+    <g id="Guide_labels" inkscape:groupmode="layer" inkscape:label="Guide_labels" display="none">
+      <text
+         id="guide-buzzword"
+         x="330.504"
+         y="17"
+         text-anchor="middle"
+         font-size="12"
+         class="tile-text">buzzword</text>
+      <text
+         id="guide-left"
+         x="172.171"
+         y="112"
+         text-anchor="middle"
+         font-size="12"
+         class="tile-text">left arena</text>
+      <text
+         id="guide-right"
+         x="488.837"
+         y="112"
+         text-anchor="middle"
+         font-size="12"
+         class="tile-text">right arena</text>
+    </g>
+
+    <g id="Text_placeholders" inkscape:groupmode="layer" inkscape:label="Text_placeholders">
+      <text
+         id="buzzword-text"
+         x="330.504"
+         y="61.253"
+         text-anchor="middle"
+         dominant-baseline="middle"
+         font-size="24"
+         font-weight="700"
+         letter-spacing="0.5"
+         class="tile-text"
+         data-role="buzzword">BUZZWORD</text>
+      <text
+         id="arena-left-text"
+         x="172.171"
+         y="261.689"
+         text-anchor="middle"
+         dominant-baseline="middle"
+         font-size="22"
+         class="tile-text"
+         data-role="arena-left">ARENA A</text>
+      <text
+         id="arena-right-text"
+         x="488.837"
+         y="262.601"
+         text-anchor="middle"
+         dominant-baseline="middle"
+         font-size="22"
+         class="tile-text"
+         data-role="arena-right">ARENA B</text>
+    </g>
+
+    <g id="Agent_hooks" inkscape:groupmode="layer" inkscape:label="Agent_hooks">
+      <metadata id="slot-map">{"buzzword":"#buzzword-text","arenaLeft":"#arena-left-text","arenaRight":"#arena-right-text"}</metadata>
+    </g>
+  </g>
+</svg>

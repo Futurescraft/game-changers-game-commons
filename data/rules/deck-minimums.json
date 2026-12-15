@@ -1,0 +1,11 @@
+{
+  "_comment": "Minimum cards per deck by board size. Single source of truth for deck and edition validation.",
+  "basis": "The balanced base set is 12 Challenge, 12 Intervention, 4 regular + 4 scenario Wildcards, played on a 6-field board. Challenge and Intervention scale at 2 cards per field (12 at 6 fields, matching the legacy table). Wildcards: a wheel spin draws one only on a roll of 5 or 6, so 8 covers any board size; the 4-field board needs fewer rounds, so 4.",
+  "wildcard_split": "Recommended half regular, half scenario. Not enforced until wildcard cards carry a kind (see docs/spec/02-domain-model.md).",
+  "by_wedges": {
+    "2": { "fields": 4, "challenge": 8, "intervention": 8, "wildcard": 4 },
+    "3": { "fields": 6, "challenge": 12, "intervention": 12, "wildcard": 8 },
+    "4": { "fields": 8, "challenge": 16, "intervention": 16, "wildcard": 8 },
+    "6": { "fields": 12, "challenge": 24, "intervention": 24, "wildcard": 8 }
+  }
+}

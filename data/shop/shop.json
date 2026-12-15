@@ -1,0 +1,154 @@
+{
+  "_comment": "Working figures for the shop, taken from an old crowdfunding plan and from general knowledge of small print runs. Prices and costs are guesses until real quotes exist for cards, laser-cut boards and shipping. Nothing here is on sale yet. The money rule for every sale: the price (after any discount) pays the cost to make and send it, then the payment fee (fees_rate), then the platform (platform_rate of the price), and the pool gets what is left, never below zero.",
+  "currency": "EUR",
+  "fees_rate": 0.04,
+  "platform_rate": 0.1,
+  "patron": { "from": 10, "percent": 10, "months": 12 },
+  "products": [
+    {
+      "id": "print-and-play",
+      "name": "Print-and-play files",
+      "kind": "digital",
+      "text": "The rules, printable cards and playing fields, and templates for making your own. Free for everyone to print. Pay what you like.",
+      "price": 0,
+      "cost": 0,
+      "discountable": false,
+      "image": "assets/shop/print-and-play.jpg",
+      "image_ai": true
+    },
+    {
+      "id": "card-edition",
+      "name": "Card edition",
+      "kind": "physical",
+      "text": "The full illustrated deck: Challenges, Interventions, Wildcards and Scenario Wildcards, with the buzzwords and playing fields. There is no board.",
+      "price": 24,
+      "cost": 9,
+      "discountable": true,
+      "image": "assets/shop/card-edition.jpg",
+      "image_ai": true
+    },
+    {
+      "id": "modular-edition",
+      "name": "Modular edition",
+      "kind": "physical",
+      "text": "The full deck, the laser-cut modular board, the buzzword pieces and the printed rules. The whole game to hold in your hands.",
+      "price": 39,
+      "cost": 15,
+      "discountable": true,
+      "image": "assets/shop/modular-edition.jpg",
+      "image_ai": true
+    },
+    {
+      "id": "build-your-set",
+      "name": "Build your set",
+      "kind": "custom",
+      "text": "Choose the buzzwords, playing fields and cards for the struggles you want to take on, and we print them as one set. Or add to a set you already have.",
+      "builder": true,
+      "discountable": true,
+      "image": "assets/cards/Intervention/CARDS_INTERVENTION-03.png"
+    },
+    {
+      "id": "organisation-edition",
+      "name": "Organisation edition",
+      "kind": "physical",
+      "text": "Two copies of the modular edition and facilitation materials, for a school, a library, a cooperative or an institution. Institutions pay more, which keeps the other editions within reach of individuals.",
+      "price": 150,
+      "cost": 40,
+      "discountable": false,
+      "image": "assets/shop/organisation-edition.jpg",
+      "image_ai": true
+    }
+  ],
+  "mix": {
+    "_comment": "Working figures for a set built one by one, to be replaced by quotes. A sized set costs its tier price (cards, chosen fields and buzzword pieces included) plus the picking fee. The price of any set never goes above the Card edition. Cost is what we expect to pay to make and send it.",
+    "picking_fee": 4,
+    "extra_card": 0.4,
+    "sizes": [
+      { "id": "duel", "name": "Duel", "wedges": 2, "minutes": 40, "good_for": "Demos, plug-ins and one-to-one duels", "price": 8 },
+      { "id": "workshop", "name": "Workshop", "wedges": 3, "minutes": 55, "good_for": "Workshops and learning while you play", "price": 12 },
+      { "id": "event", "name": "Event", "wedges": 4, "minutes": 75, "good_for": "Public events and the monthly series", "price": 15 },
+      { "id": "deep-dive", "name": "Deep dive", "wedges": 6, "minutes": 110, "good_for": "Communities and long sessions", "price": 20 }
+    ],
+    "expansion": { "start": 5, "per_card": 0.35, "per_piece": 0.8, "min_items": 1 },
+    "cost": { "base": 4.5, "expansion_base": 2.5, "per_card": 0.12, "per_piece": 0.25 }
+  },
+  "first_run": {
+    "title": "The founding run",
+    "threshold": 101,
+    "text": "Production starts when 101 orders are in. The first run is numbered. The cards you supported carry your supporter badge, and your name goes on the credits sheet if you want it there. After the cost of making the run, the payment fees and the platform's 10%, the rest goes to the pool as its first seed money. The files stay free to print for everyone.",
+    "products": [
+      "card-edition",
+      "modular-edition"
+    ],
+    "note": "Saying you are interested costs nothing and is not an order. When the shared version opens we ask you to confirm by email. Only confirmed orders count towards the 101.",
+    "ways": [
+      {
+        "title": "Pass the hat",
+        "text": "Every monthly session ends with a collection for the pool. It is passed round the way a hat goes round at a festival, and the total is read out before everyone leaves."
+      },
+      {
+        "title": "Printed cards with free artwork",
+        "text": "When an artist shares their artwork freely and wants no payment, the printed card costs what it costs to make. After the payment fee and the platform's 10%, the rest goes to the pool."
+      },
+      {
+        "title": "Benefit cards",
+        "text": "An artist can keep the artwork free for everyone and still offer a print of the card, or the original, for sale or auction to fund a project of their own. The platform lists it. The money goes to them."
+      }
+    ]
+  },
+  "first_edition": {
+    "title": "The first illustrated edition",
+    "text": "The current cards use provisional artwork. The first fully illustrated edition would commission original artwork for most of the cards from invited artists, in sets, at a fair fee. It would print the card and modular editions.",
+    "working_goal": 25000,
+    "before_opening": [
+      "Real quotes for printing, the board and shipping are in.",
+      "The budget is published, with the labour of the people coordinating it.",
+      "The artists are chosen, with the sets they will illustrate and their fees.",
+      "The goal is set from those quotes. The 25,000 is a working figure."
+    ],
+    "budget": [
+      {
+        "name": "Artist commissions",
+        "note": "the largest part"
+      },
+      {
+        "name": "Printing, board and packaging"
+      },
+      {
+        "name": "Game design, art direction and proofing"
+      },
+      {
+        "name": "Coordination and labour",
+        "note": "shown openly"
+      },
+      {
+        "name": "Campaign, platform and payment fees"
+      },
+      {
+        "name": "Web and open archive"
+      },
+      {
+        "name": "Contingency"
+      }
+    ],
+    "thresholds": [
+      {
+        "name": "Make it real",
+        "text": "The complete illustrated card and modular editions, with the open print-and-play files."
+      },
+      {
+        "name": "Let it grow",
+        "text": "Better artist fees first. Then more commissioned cards, a first expansion, translations and more public games."
+      },
+      {
+        "name": "Build capacity",
+        "text": "A commissioning fund for later sets and expansions, and legal and platform work. Never features that buy influence."
+      }
+    ],
+    "principles": [
+      "Money past the goal pays the artists more before it pays for anything else.",
+      "Support buys the game and helps the commons. It never buys a vote or a say over what a card means.",
+      "Artists are commissioned. They do not compete for votes."
+    ]
+  }
+}

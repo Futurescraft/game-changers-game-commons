@@ -1,0 +1,224 @@
+{
+  "name": "game-commons-board-4",
+  "version": "1.0.0",
+  "viewBox": [
+    0,
+    0,
+    1299,
+    1070
+  ],
+  "derived_from": {
+    "pdf": "GAMECHANGERS_4-wedges.pdf",
+    "page": 1,
+    "referenceScreenshot": "wedge-4.png",
+    "notes": "This exact-match version uses the supplied board art as the shell inside the SVG and places the editable wedge text as true SVG nodes on top. Side horse/briefcase token columns are omitted, matching the stripped screenshots."
+  },
+  "wedgeIndexMap": [
+    {
+      "index": 0,
+      "prefix": "wedge-0",
+      "orientationDegrees": -30.0
+    },
+    {
+      "index": 1,
+      "prefix": "wedge-1",
+      "orientationDegrees": 30.0
+    },
+    {
+      "index": 2,
+      "prefix": "wedge-2",
+      "orientationDegrees": -30.0
+    },
+    {
+      "index": 3,
+      "prefix": "wedge-3",
+      "orientationDegrees": 30.0
+    }
+  ],
+  "textIds": {
+    "0": {
+      "buzzword": "wedge-0-buzzword-text",
+      "arenaLeft": "wedge-0-arena-left-text",
+      "arenaRight": "wedge-0-arena-right-text"
+    },
+    "1": {
+      "buzzword": "wedge-1-buzzword-text",
+      "arenaLeft": "wedge-1-arena-left-text",
+      "arenaRight": "wedge-1-arena-right-text"
+    },
+    "2": {
+      "buzzword": "wedge-2-buzzword-text",
+      "arenaLeft": "wedge-2-arena-left-text",
+      "arenaRight": "wedge-2-arena-right-text"
+    },
+    "3": {
+      "buzzword": "wedge-3-buzzword-text",
+      "arenaLeft": "wedge-3-arena-left-text",
+      "arenaRight": "wedge-3-arena-right-text"
+    }
+  },
+  "slotIds": {
+    "0": {
+      "buzzword": "wedge-0-buzzword-slot",
+      "arenaLeft": "wedge-0-arena-left-slot",
+      "arenaRight": "wedge-0-arena-right-slot"
+    },
+    "1": {
+      "buzzword": "wedge-1-buzzword-slot",
+      "arenaLeft": "wedge-1-arena-left-slot",
+      "arenaRight": "wedge-1-arena-right-slot"
+    },
+    "2": {
+      "buzzword": "wedge-2-buzzword-slot",
+      "arenaLeft": "wedge-2-arena-left-slot",
+      "arenaRight": "wedge-2-arena-right-slot"
+    },
+    "3": {
+      "buzzword": "wedge-3-buzzword-slot",
+      "arenaLeft": "wedge-3-arena-left-slot",
+      "arenaRight": "wedge-3-arena-right-slot"
+    }
+  },
+  "slotBounds": {
+    "0": {
+      "buzzword": {
+        "center": [
+          446.3,
+          393.4
+        ],
+        "size": [
+          388.9,
+          44.0
+        ],
+        "angle": -30.0
+      },
+      "arenaLeft": {
+        "center": [
+          294.7,
+          333.4
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": -30.0
+      },
+      "arenaRight": {
+        "center": [
+          469.8,
+          231.5
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": -30.0
+      }
+    },
+    "1": {
+      "buzzword": {
+        "center": [
+          851.9,
+          393.4
+        ],
+        "size": [
+          388.9,
+          44.1
+        ],
+        "angle": 30.0
+      },
+      "arenaLeft": {
+        "center": [
+          828.3,
+          231.5
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": 30.0
+      },
+      "arenaRight": {
+        "center": [
+          1003.5,
+          333.4
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": 30.0
+      }
+    },
+    "2": {
+      "buzzword": {
+        "center": [
+          852.0,
+          673.5
+        ],
+        "size": [
+          388.5,
+          44.1
+        ],
+        "angle": -30.0
+      },
+      "arenaLeft": {
+        "center": [
+          828.2,
+          834.9
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": -30.0
+      },
+      "arenaRight": {
+        "center": [
+          1003.9,
+          734.1
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": -30.0
+      }
+    },
+    "3": {
+      "buzzword": {
+        "center": [
+          446.2,
+          673.5
+        ],
+        "size": [
+          388.9,
+          44.1
+        ],
+        "angle": 30.0
+      },
+      "arenaLeft": {
+        "center": [
+          294.3,
+          734.1
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": 30.0
+      },
+      "arenaRight": {
+        "center": [
+          470.0,
+          834.9
+        ],
+        "size": [
+          186.5,
+          178.9
+        ],
+        "angle": 30.0
+      }
+    }
+  }
+}

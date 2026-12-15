@@ -1,0 +1,190 @@
+{
+  "_comment": "Optional player profiles. A profile exists only with the person's agreement (see 'consent'); it holds only what they chose to share. Add 'image' as a path under assets/ (for example people/name.jpg) when they send a picture; otherwise their initials are shown. Names must match the session rosters exactly.",
+  "profiles": [
+    {
+      "name": "Jeff Emmett",
+      "bio": "Works on how groups decide things and how they pay for them, building models of funding and voting mechanisms. Fellow at BlockScience and co-founder of Commons Stack.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://jeffemmett.com"
+        }
+      ],
+      "consent": "Confirmed by the owner, 2026-10-22. Bio taken from jeffemmett.com."
+    },
+    {
+      "name": "Beth McCarthy",
+      "bio": "Works at Funding the Commons, which brings together people building public-goods infrastructure around Web 3.0. Came from Silicon Valley.",
+      "image": null,
+      "plays_as": "Open to either side",
+      "statement": "I work at an organization called Funding the Commons, which is a spin-off from Protocol Labs, a Web 3.0 and decentralization technology company. We are devoted to bringing together people working in Web 3.0, building infrastructure, tools, scientists, entrepreneurs, and other stakeholders interested in organizational designs and in building the public goods infrastructure stack. We're also involved in research and producing experiences with local organizations interested in these topics. I came from Silicon Valley, so I'm very well-versed in some capitalist aspects but also in talking about the benefits of the other side every day in my job. So, I don't know which side would be more interesting to play for.",
+      "statement_source": "Her introduction at the Panke Gallery Edition",
+      "links": [
+        {
+          "label": "Funding the Commons",
+          "url": "https://fundingthecommons.io"
+        }
+      ],
+      "consent": "Confirmed by the owner, 2026-10-22."
+    },
+    {
+      "name": "Ela Kagel",
+      "bio": "From SUPERMARKT Berlin and Platform Cooperatives Germany.",
+      "image": null,
+      "plays_as": "Leans Commonism, open to either",
+      "statement": "Thank you all so much for coming. I'm Ela from SUPERMARKT Berlin and Platform Cooperatives Germany. I consider myself more of a person from the commons side, but who knows what tonight brings, I'm really curious.",
+      "statement_source": "Her introduction at the Panke Gallery Edition",
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-22."
+    },
+    {
+      "name": "Philip Horst",
+      "bio": null,
+      "image": null,
+      "plays_as": null,
+      "statement": "I was born in the 1970s in West Germany, and my mother came up with this story to explain communism and capitalism to me. She said: \"Imagine a farmer in a late summer setting. A big thunderstorm is coming up, the harvest is already on the field, and it will be thunderous, rainy, and cold. The capitalist farmer will go and pick up the harvest because without the harvest, he will be poor, and the communist farmer will just relax and hang loose.\" Since that time, I've been trying to prove that harvesting in the rain and bringing in the fruits together is something nice to do collectively.",
+      "statement_source": "His introduction at the Panke Gallery Edition",
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-22."
+    },
+    {
+      "name": "Laura Lotti",
+      "bio": "Researcher working on blockchain and decentralised technologies, and what they offer for building alternative economies.",
+      "image": null,
+      "plays_as": "Either side",
+      "statement": "I'm a researcher primarily working in the field of blockchain and decentralized technologies, trying to explore the affordances of these technologies for the creation of alternative economies. I guess these years I've been working very much in the crypto space, and I've learned that playing on the side of the capitalist is sometimes a lot easier. So, yeah, just decide, either side will be nice to try.",
+      "statement_source": "Her introduction at the Panke Gallery Edition",
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-22."
+    },
+    {
+      "name": "Max Haiven",
+      "bio": "Writer, teacher and Canada Research Chair in the Radical Imagination, working on culture, value and post-capitalist critique.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-22. Bio still to be supplied."
+    },
+    {
+      "name": "Max Semenchuk",
+      "bio": null,
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-22. Bio still to be supplied."
+    },
+    {
+      "name": "Luiz Fernando",
+      "bio": null,
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-22. Bio still to be supplied."
+    },
+    {
+      "name": "Pekko Koskinen",
+      "bio": "Develops playful systems that experiment with everyday life, social organisation and the boundaries of art. His work includes imagined religions, conceptual tools and collective forms of practice. He co-founded the Economic Space Agency and co-created the Social Space Agency.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [
+        {
+          "label": "Aksioma biography",
+          "url": "https://aksioma.org/from-commons-to-nfts/speaker/pekko-koskinen/"
+        }
+      ],
+      "consent": "Confirmed by the owner, 2026-10-24. Bio taken from the notes for the From Commons to NFTs Edition."
+    },
+    {
+      "name": "Anja Blaj",
+      "bio": "A lawyer connecting Web3 projects with legal design, engineering and regulatory compliance. Co-founded the Ljubljana software company Devleet and has worked with NFT platforms and blockchain organisations on the legal frameworks around emerging technologies.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [
+        {
+          "label": "Aksioma biography",
+          "url": "https://aksioma.org/from-commons-to-nfts/speaker/anja-blaj/"
+        }
+      ],
+      "consent": "Confirmed by the owner, 2026-10-24. Bio taken from the notes for the From Commons to NFTs Edition."
+    },
+    {
+      "name": "Felix Fritsch",
+      "bio": "Researches the political economy of crypto commons and brings experience from social movements into experiments in digital organisation. Co-founded the Crypto Commons Association in 2021.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [
+        {
+          "label": "Aksioma biography",
+          "url": "https://aksioma.org/from-commons-to-nfts/speaker/felix-fritsch/"
+        }
+      ],
+      "consent": "Confirmed by the owner, 2026-10-24. Bio taken from the notes for the From Commons to NFTs Edition."
+    },
+    {
+      "name": "Filip Dobranić",
+      "bio": "Co-founded Today is a New Day, an institute developing tools for democratic participation, transparency and public oversight. Trained in philosophy and the sociology of culture, he works across software development, product design and public debate on technology's social consequences.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [
+        {
+          "label": "Aksioma biography",
+          "url": "https://aksioma.org/from-commons-to-nfts/speaker/filip-dobranic/"
+        }
+      ],
+      "consent": "Confirmed by the owner, 2026-10-24. Bio taken from the notes for the From Commons to NFTs Edition."
+    },
+    {
+      "name": "Gregor Žavcer",
+      "bio": "Works on the ethics of digital infrastructure, advocating privacy and people's control over their data. Involved in Ethereum and decentralised storage, including Swarm and the Fair Data Society, with a focus on data sovereignty and interoperability.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [
+        {
+          "label": "Aksioma biography",
+          "url": "https://aksioma.org/from-commons-to-nfts/speaker/gregor-zavcer/"
+        }
+      ],
+      "consent": "Confirmed by the owner, 2026-10-24. Bio taken from the notes for the From Commons to NFTs Edition."
+    },
+    {
+      "name": "Esben Holk",
+      "bio": "Digital artist and programmer based in Berlin, working with creative code, performance and digital collage. Led the Ktown team in the Matadero lab.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-24: short bio added at the owner's request from what is already in the archive, to be confirmed with the person."
+    },
+    {
+      "name": "Pablo Somonte Ruano",
+      "bio": "Artist and media designer. Created the prototype documentation format for the Panke Gallery Edition, and played at Matadero.",
+      "image": null,
+      "plays_as": null,
+      "statement": null,
+      "statement_source": null,
+      "links": [],
+      "consent": "Confirmed by the owner, 2026-10-24: short bio added at the owner's request from what is already in the archive, to be confirmed with the person."
+    }
+  ]
+}

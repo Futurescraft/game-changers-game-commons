@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "slug": "matadero-medialab-2025",
+  "title": "Matadero Medialab Edition",
+  "status": "published",
+  "date": "2025-11-29",
+  "format": "in_person",
+  "location": "Madrid, Medialab Matadero, OpenLAB Weird Futures (LAB 4)",
+  "blurb": "Played in Madrid at Medialab Matadero, a last-minute addition to the OpenLAB Weird Futures festival, with the residents of the LAB 4 prototyping lab and other guests invited to the festival. The board was made for the occasion, and Team Commonism, unlucky on the die, still won by one point.",
+  "summary": "Played in Madrid at Medialab Matadero, as a last-minute addition to the OpenLAB Weird Futures festival (so it is not in the programme), with the residents of the LAB 4 Weird Futures Collaborative Prototyping Lab and other guests invited to the festival, in front of an audience of peer participants who scored every pitch by raised hands. The board was made for the occasion: four buzzwords, two of them new (Imagination Infrastructure and New Urbanism), beside Care and Smart, with fields written from the residency's five projects. Three players on each side. Team Capitalism opened and set the context for most of the game. Team Commonism was unlucky on the die, had to answer first in the early rounds, and still won by one point. Team Capitalism's recurring pitch, to ask the audience to think of their mothers, was kept for the archive.",
+  "notes": "Moves, times and the timed transcript come from an automatic transcription of the audio, checked for structure but not against the recording. Times are elapsed time in the audio. A move is confirmed where the transcript gives its card, field, score and team and the table named the player. The others stay drafts until someone has listened. Players are given only where the table named them or the lead order of each team (the order in which players take the lead) fixes the turn, which says nothing about who spoke or who played the card. Seven cards were written by hand during the lab and are in the archive, though none is known to have been played. The partial video may follow.",
+  "board": {
+    "size_wedges": 4,
+    "wedges": [
+      {
+        "buzzword": "imagination-infrastructure",
+        "arenas": [
+          "world-futures-simulations-games",
+          "institutional-fiction"
+        ]
+      },
+      {
+        "buzzword": "care",
+        "arenas": [
+          "civic-protocol-economies",
+          "ubs"
+        ]
+      },
+      {
+        "buzzword": "new-urbanism",
+        "arenas": [
+          "new-convenience",
+          "urban-eco-futurism"
+        ]
+      },
+      {
+        "buzzword": "smart",
+        "arenas": [
+          "predictive-analytics",
+          "algorithmic-governance"
+        ]
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "capitalism",
+      "name": "Capitalism",
+      "players": [
+        {
+          "name": "Mac Andre Arboleda",
+          "aliases": [
+            "Mac"
+          ]
+        },
+        {
+          "name": "Pablo Somonte Ruano",
+          "aliases": [
+            "Pablo"
+          ]
+        },
+        {
+          "name": "Steffen Kohn",
+          "aliases": [
+            "Steffen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commonism",
+      "name": "Commonism",
+      "players": [
+        {
+          "name": "Esben Holk",
+          "aliases": [
+            "Esben",
+            "Espen"
+          ]
+        },
+        {
+          "name": "Nadia J. Armstrong",
+          "aliases": [
+            "Nadia"
+          ]
+        },
+        {
+          "name": "Nestor Sire",
+          "aliases": [
+            "Nestor"
+          ]
+        }
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "main",
+      "platform": "soundcloud",
+      "url": "https://soundcloud.com/futurescraft/game-changers-matadero",
+      "offset_seconds": 0,
+      "transcript": "transcript.vtt"
+    }
+  ],
+  "assets": {
+    "board_image": "board.jpg",
+    "event_image": "event.jpg"
+  },
+  "links": {
+    "event": "https://www.medialab-matadero.es/en/activities/openlab-weird-futures",
+    "residency": "https://www.medialab-matadero.es/en/programs/lab-4-weird-futures",
+    "audio": "https://soundcloud.com/futurescraft/game-changers-matadero"
+  },
+  "provenance": {
+    "tool": "manual",
+    "sources": [
+      "Game-Changers-session-transcript (2).docx (Descript transcription with round and move annotations)",
+      "board photo from the video, and the 47 card images from the session",
+      "the owner's confirmation of the roster and lead order"
+    ]
+  },
+  "credits": "Facilitated by Rok Kranjc. The playing fields were written by Rok Kranjc from the five projects of the LAB 4 Weird Futures Collaborative Prototyping Lab. The handwritten cards come from the teams of POCAS, Ktown: Future Epistemologies in Intelogenesis, and Navigating Militarized Urban Futures."
+}

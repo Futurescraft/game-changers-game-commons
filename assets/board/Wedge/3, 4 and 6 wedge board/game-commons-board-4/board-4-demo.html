@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Board 4 Demo</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 24px;
+      background: #111;
+      color: #f5f5f5;
+    }
+    .wrap {
+      display: grid;
+      grid-template-columns: 360px minmax(420px, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .panel {
+      background: #1b1b1b;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    fieldset {
+      border: 1px solid #333;
+      border-radius: 10px;
+      padding: 12px;
+      margin: 0 0 12px;
+    }
+    label {
+      display: block;
+      margin: 0 0 10px;
+      font-weight: 700;
+    }
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      margin-top: 6px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #444;
+      background: #0f0f0f;
+      color: #fff;
+    }
+    .preview {
+      background: #ddd;
+      border-radius: 12px;
+      padding: 18px;
+    }
+    svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="panel">
+      <h1>Board 4 preview</h1>
+
+      <fieldset>
+        <legend>Wedge 1</legend>
+        <label>Buzzword <input id="buzzword-0" value="PARTICIPATORY" /></label>
+        <label>Arena 1 <input id="arena-left-0" value="Anthropocene" /></label>
+        <label>Arena 2 <input id="arena-right-0" value="CWB" /></label>
+      </fieldset>
+      <fieldset>
+        <legend>Wedge 2</legend>
+        <label>Buzzword <input id="buzzword-1" value="E-GOVERNANCE" /></label>
+        <label>Arena 1 <input id="arena-left-1" value="De-Fi" /></label>
+        <label>Arena 2 <input id="arena-right-1" value="Digital Inclusion" /></label>
+      </fieldset>
+      <fieldset>
+        <legend>Wedge 3</legend>
+        <label>Buzzword <input id="buzzword-2" value="REGENERATION" /></label>
+        <label>Arena 1 <input id="arena-left-2" value="Mutual Aid" /></label>
+        <label>Arena 2 <input id="arena-right-2" value="Commons Ops" /></label>
+      </fieldset>
+      <fieldset>
+        <legend>Wedge 4</legend>
+        <label>Buzzword <input id="buzzword-3" value="PLATFORM CORE" /></label>
+        <label>Arena 1 <input id="arena-left-3" value="Stewardship" /></label>
+        <label>Arena 2 <input id="arena-right-3" value="Game Worlds" /></label>
+      </fieldset>
+    </div>
+    <div class="preview">
+      <div id="mount"></div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { loadInlineSvg, updateBoard4Preview } from "./board-4-renderer.js";
+
+    const mount = document.getElementById("mount");
+    const state = Array.from({ length: 4 }, () => ({ buzzword: "", arenaLeft: "", arenaRight: "" }));
+    const svg = await loadInlineSvg("./board-4-template.svg", mount);
+
+    function sync() {
+      state[0] = {
+        buzzword: document.getElementById("buzzword-0").value,
+        arenaLeft: document.getElementById("arena-left-0").value,
+        arenaRight: document.getElementById("arena-right-0").value,
+      };
+      state[1] = {
+        buzzword: document.getElementById("buzzword-1").value,
+        arenaLeft: document.getElementById("arena-left-1").value,
+        arenaRight: document.getElementById("arena-right-1").value,
+      };
+      state[2] = {
+        buzzword: document.getElementById("buzzword-2").value,
+        arenaLeft: document.getElementById("arena-left-2").value,
+        arenaRight: document.getElementById("arena-right-2").value,
+      };
+      state[3] = {
+        buzzword: document.getElementById("buzzword-3").value,
+        arenaLeft: document.getElementById("arena-left-3").value,
+        arenaRight: document.getElementById("arena-right-3").value,
+      };
+      updateBoard4Preview(svg, state);
+    }
+
+    ["buzzword-0", "arena-left-0", "arena-right-0"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", sync);
+    });
+    ["buzzword-1", "arena-left-1", "arena-right-1"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", sync);
+    });
+    ["buzzword-2", "arena-left-2", "arena-right-2"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", sync);
+    });
+    ["buzzword-3", "arena-left-3", "arena-right-3"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", sync);
+    });
+    sync();
+  </script>
+</body>
+</html>

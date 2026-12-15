@@ -1,0 +1,47 @@
+{
+  "_comment": "What keeps the commons running, in one line each, for the Commons pool page. The long version, and the lists of first steps, next steps and stretch goals, are in the Funding document (data/knowledge/05-funding-and-licence.md). This is the project's intent, not a simulation.",
+  "summary": "The platform's share of every payment pays for the always-on costs first. The pool tops it up and pays for the rest by proposal.",
+  "covers": [
+    {
+      "id": "technical",
+      "title": "Technical care",
+      "text": "Hosting, backups, security, bug fixing, accessibility and keeping the code open."
+    },
+    {
+      "id": "moderation",
+      "title": "Moderation and care",
+      "text": "Reviewing cards, artworks and recordings, and handling consent and credit corrections."
+    },
+    {
+      "id": "documentation",
+      "title": "Documentation and the archive",
+      "text": "Transcripts, captions and metadata, so the archive stays readable."
+    },
+    {
+      "id": "official",
+      "title": "Official sessions",
+      "text": "The monthly session: curators, facilitator, commentators, researcher, artist, players, hosting and captioning."
+    },
+    {
+      "id": "stewardship",
+      "title": "Stewardship and administration",
+      "text": "Accounting, public reports, legal review of the license and coordination."
+    },
+    {
+      "id": "localisation",
+      "title": "Translation and localisation",
+      "text": "The interface, manuals and core decks in more languages, with paid translators."
+    }
+  ],
+  "pool_access": {
+    "title": "Other sessions can use the pool too",
+    "text": "The pool is not only for the official monthly session. Any session can ask it for support: a community edition, a seminar, an assembly, a festival, a school. A request says what the session is, who is involved and what it needs, such as a facilitator, captioning, a translator, a player's fee, a venue or printing, and what comes back to the commons. That can be documentation in the archive, with the consent of everyone involved, and what the session makes shared under the license. Part of the pool is kept for first-time hosts and for places and communities the archive does not yet reach."
+  },
+  "creator": {
+    "name": "Rok Kranjc",
+    "amount": 20000,
+    "unit": "BREAD",
+    "line": "Rok Kranjc, the creator, takes 20,000 BREAD once, a small part of the Game Commons fund, for eight years of work on the game. After that there is no further claim and the whole fund goes to maintenance.",
+    "note": "The stewardship group sets when it is paid and publishes it. The reasons are on the Funding page."
+  }
+}

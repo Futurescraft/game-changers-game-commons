@@ -1,0 +1,274 @@
+{
+ "series": {
+  "name": "La batalla discursiva mensual",
+  "summary": "La próxima serie mensual, en línea: una sesión al mes con una curaduría, seis jugadoras y jugadores, un mazo que incluye cartas de la comunidad y una carta encargada con ilustración nueva. Funcionará en esta plataforma y quedará documentada por defecto en el archivo, con el consentimiento de todas las personas implicadas. Otras sesiones pueden usar la plataforma tanto o tan poco como quieran, y elegir qué compartir.",
+  "format": "En línea. Unos 90 minutos, con una introducción y un debate al final. Seis jugadoras y jugadores en dos equipos de tres, sobre un tablero de 8 campos. Cada sesión termina con una colecta para el fondo común, que pasa de mano en mano como el sombrero que circula en un festival."
+ },
+ "curators": [
+  {
+   "id": "rok-kranjc",
+   "role": "Diseñador de Game-Changers. Invita a Aksioma, Shu Lea Cheang y Yukiko Shikata a curar con él la sesión de apertura.",
+   "bio": "Diseñador de Game-Changers: The Game e impulsor de Game Commons."
+  },
+  {
+   "id": "shu-lea-cheang",
+   "role": "Invitada a cocurar la sesión de apertura.",
+   "bio": "Artista y cineasta que trabaja entre el net art, el cine, la instalación y la performance. Su BRANDON (1998-99) fue la primera obra web encargada y adquirida por el Guggenheim. Junto con Armin Medosch y Yukiko Shikata inició en 2004 la convocatoria Game Commons.",
+   "links": [
+    {
+     "label": "Perfil en Aksioma"
+    }
+   ]
+  },
+  {
+   "id": "yukiko-shikata",
+   "role": "Invitada a cocurar la sesión de apertura.",
+   "bio": "Curadora y crítica de arte de los medios en Japón, profesora invitada en la Universidad de Arte Tama y en la Universidad de Tokyo Zokei. Su trabajo sigue los flujos de información entre el arte y la ciencia. Junto con Shu Lea Cheang y Armin Medosch inició en 2004 la convocatoria Game Commons.",
+   "links": [
+    {
+     "label": "Sitio web"
+    }
+   ]
+  },
+  {
+   "id": "aksioma",
+   "name": "Aksioma - Instituto de Arte Contemporáneo, Liubliana",
+   "role": "Invitado a cocurar la sesión de apertura. Acogió la edición De los comunes a los NFT.",
+   "bio": "Instituto de arte contemporáneo de Liubliana. Acogió una sesión de Game-Changers dentro de su programa De los comunes a los NFT.",
+   "links": [
+    {
+     "label": "Página de la sesión"
+    }
+   ]
+  },
+  {
+   "id": "panke-gallery",
+   "role": "Posible curaduría invitada. Acogió la edición panke.gallery.",
+   "bio": "Galería de Berlín que acogió la edición independiente panke.gallery de Game-Changers."
+  },
+  {
+   "id": "ela-kagel",
+   "role": "Posible curaduría invitada. También juega.",
+   "bio": "Estratega digital y productora cultural centrada en las economías basadas en los comunes, el cooperativismo y las infraestructuras digitales equitativas. De SUPERMARKT Berlin y Platform Cooperatives Germany."
+  },
+  {
+   "id": "ruth-catlow",
+   "role": "Posible curaduría invitada.",
+   "bio": "Artista, curadora e investigadora. Cofundadora y codirectora de Furtherfield y directora de DECAL, su Laboratorio de Artes Descentralizadas. Codirige el Blockchain Lab de las Serpentine Galleries."
+  },
+  {
+   "id": "max-haiven",
+   "role": "Posible curaduría invitada. También juega.",
+   "bio": "Escritor, docente y titular de la Cátedra de Investigación de Canadá en Imaginación Radical, que trabaja sobre cultura, valor y crítica poscapitalista."
+  },
+  {
+   "id": "participatory-futures-global-swarm",
+   "role": "Posible curaduría invitada.",
+   "bio": "Una plataforma cooperativa y comunitaria para personas que practican futuros participativos en todo el mundo y apoyan futuros impulsados por la gente."
+  },
+  {
+   "id": "keir-milburn",
+   "role": "Posible curaduría invitada. También juega.",
+   "bio": "Escritor, investigador y codirector de Abundance, que trabaja sobre democracia económica, organización y estrategia política."
+  },
+  {
+   "id": "jayne-engle",
+   "role": "Posible curaduría invitada.",
+   "bio": "Cotitular de misión en Dark Matter Labs, donde codirige 7GenCities con comunidades indígenas y socios municipales. Trabaja sobre el cambio de los sistemas cívicos y los futuros participativos."
+  },
+  {
+   "id": "maja-kuzmanovic",
+   "role": "Posible curaduría invitada.",
+   "bio": "Fundadora de FoAM, un laboratorio de cultura especulativa entre el arte, la ciencia, la naturaleza y la vida cotidiana. Prototipa futuros posibles como experimentos creativos."
+  },
+  {
+   "id": "tatiana-bazzichelli",
+   "role": "Posible curaduría invitada.",
+   "bio": "Fundadora y directora de Disruption Network Lab en Berlín y directora del Disruption Network Institute. Trabaja sobre hacktivismo, cultura de red, arte y denuncia de irregularidades."
+  },
+  {
+   "id": "bani-brusadin",
+   "role": "Posible curaduría invitada. También juega.",
+   "bio": "Curador, educador e investigador que explora las tecnologías críticas, la cultura digital y las infraestructuras planetarias. Fundador de The Influencers."
+  },
+  {
+   "id": "barbara-cueto",
+   "role": "Posible curaduría invitada. Forma parte de la red de Game-Changers Game Commons.",
+   "bio": "Curadora e investigadora independiente con sede en Berlín, que trabaja en la intersección del arte contemporáneo, la cultura digital y las tecnologías emergentes."
+  },
+  {
+   "id": "brandon-rosenbluth",
+   "role": "Posible curaduría invitada.",
+   "bio": "Curador y practicante de la música con sede en Liubliana. Cocreador y curador de ARIA y curador del programa de música del festival Indigo. Presenta los pódcast ŠUM y Cartogenesis.",
+   "links": [
+    {
+     "label": "Perfil"
+    }
+   ]
+  },
+  {
+   "id": "tjasa-pogacar",
+   "role": "Posible curaduría invitada.",
+   "bio": "Curadora y redactora jefa de ŠUM, una revista y plataforma de Liubliana de arte y teoría-ficción. Su investigación examina las exposiciones y la curaduría como construcción de mundos.",
+   "links": [
+    {
+     "label": "ŠUM"
+    }
+   ]
+  }
+ ],
+ "layer_options": {
+  "theme": {
+   "curated": "Decide la curaduría.",
+   "options": "La curaduría ofrece unos cuantos temas y la comunidad vota.",
+   "proposed": "La comunidad propone temas, la moderación los filtra y todo el mundo vota.",
+   "contextual": "El tema viene de un evento o de una comunidad a la que pertenece la edición."
+  },
+  "players": {
+   "invited": "La curaduría invita a todas las personas.",
+   "split": "La curaduría elige a algunas personas y la comunidad elige al resto.",
+   "open-call": "Una convocatoria abierta con votación, equilibrada por la curaduría.",
+   "nominated": "Todo el mundo propone y vota quién juega y en qué bando."
+  },
+  "cards": {
+   "curated": "La curaduría y las autoras invitadas escriben el mazo.",
+   "open-call": "Una convocatoria abierta. La curaduría elige entre lo enviado.",
+   "open-call-vote": "Una convocatoria abierta. La comunidad vota y las cartas más votadas entran en el mazo.",
+   "live": "El público escribe cartas durante la partida."
+  },
+  "commissions": {
+   "curated": "La curaduría elige a la investigadora y a la artista.",
+   "shortlist-vote": "La curaduría propone una lista corta y la comunidad vota.",
+   "open": "La comunidad propone y vota."
+  }
+ },
+ "editions": [
+  {
+   "id": "opening-session",
+   "title": "La sesión de apertura",
+   "bundle": "Curada con voz",
+   "players": {
+    "brief": "Al menos dos mujeres, dos hombres y una persona no binaria o de género diverso, y el sexto asiento abierto a cualquiera. Son mínimos, no cuotas, y cada persona describe su propio género. Nunca se pregunta ni se cuenta la orientación sexual. A lo largo de una temporada la serie oficial busca además un equilibrio por región y por origen, en conjunto y sin pedir a nadie que hable en nombre de un grupo.",
+    "candidate_pool": "El grupo incluye a todas las personas que han jugado hasta ahora, estén documentadas o no, a quienes propone la curaduría y las propuestas de la comunidad. Tras una primera ronda de moderación, las propuestas se muestran en público y se pregunta a cada persona: nadie aparece sin decir que sí. Se marca a quienes ya han jugado. Aksioma, Shu Lea Cheang, Yukiko Shikata y Rok Kranjc eligen cada uno a una persona y la anuncian primero, para que las dos de la comunidad puedan completar el equilibrio.",
+    "sides": "El equipo en el que juega cada persona se decide una vez completada la mesa. Cada jugador o jugadora puede decir qué bando prefiere, y la curaduría puede invitar a alguien a un bando por su experiencia o por otra razón. La comunidad vota el resto.",
+    "seats": [
+     {
+      "by": [
+       "aksioma"
+      ]
+     }
+    ]
+   },
+   "deck": {
+    "note": "Cinco de ellas entran en el mazo, cada una con el nombre de quien la creó."
+   },
+   "facilitation": "Rok Kranjc, Ela Kagel y Jeremy Akers (Liberating Structures, Regens Unite) facilitan, a acordar con cada uno de ellos; quien facilita también es el maestro o la maestra de ceremonias. Al menos tres comentaristas interpretan las jugadas, elegidos entre el grupo de jugadores y entre personas que invita la curaduría, ya que no todo se somete a votación. Todos reciben su pago del fondo.",
+   "commission": {
+    "researcher": "Una persona investigadora del tema escribe el material de la sesión: cuatro desafíos, cuatro intervenciones, dos comodines normales, un comodín de escenario y ocho campos de juego modulares, que pueden inspirarse en otros existentes. Uno de los textos se convierte en la carta encargada de la sesión, con ilustración nueva de una artista, y lo decide el voto de la comunidad. Los demás textos quedan como cartas de texto. La persona investigadora y la artista cobran del fondo de Game Commons.",
+    "artist": "Una artista hace la ilustración del texto elegido.",
+    "paid_from": "el fondo común de Game Commons"
+   },
+   "steps": [
+    {
+     "id": "curation",
+     "label": "Curaduría",
+     "text": "La curaduría define el tema, un título para el combate y los nombres de los dos equipos, con una breve descripción, y el tema no se somete a votación. Aksioma, Shu Lea Cheang, Yukiko Shikata y Rok Kranjc eligen cada uno a una persona que juega, que puede ser alguien que aún no ha jugado. Se anuncia cuando se confirme."
+    },
+    {
+     "id": "invitations",
+     "label": "Invitaciones",
+     "text": "Cualquiera puede proponer a una persona que aún no ha jugado, o a una investigadora o un artista, y la curaduría añade unos cuantos nombres propios. Tras una primera ronda de moderación, las propuestas se muestran en público y la comunidad puede apoyarlas. A cada persona propuesta se le pregunta y nadie aparece sin decir que sí. La votación de jugadores empieza solo cuando el grupo está completo."
+    },
+    {
+     "id": "contributions",
+     "label": "Aportaciones de la comunidad",
+     "text": "Cualquiera puede enviar cartas de desafío, intervención y comodín para el tema, y la moderación las revisa. Después la comunidad vota a favor de cartas y elige a dos jugadoras o jugadores entre el grupo y las personas propuestas que dijeron que sí. Cada jugador o jugadora dice qué bando prefiere, y la curaduría puede invitar a alguien a un bando por su experiencia o por otra razón. La comunidad vota el resto. Entonces se anuncian el mazo y la mesa."
+    },
+    {
+     "id": "commissions",
+     "label": "Encargos",
+     "text": "La comunidad elige a la persona investigadora y a la artista de la lista corta de la curaduría, y ambas cobran del fondo de Game Commons. La persona investigadora escribe de tres a cinco textos sobre el tema. La comunidad vota cuál recibe la ilustración, y el ganador pasa a la artista. Los demás quedan como cartas de texto."
+    },
+    {
+     "id": "play",
+     "label": "Juego",
+     "text": "La sesión se juega en línea, con quienes juegan y el público participando a distancia. La fecha se anuncia junto con quienes juegan."
+    },
+    {
+     "id": "documentation",
+     "label": "Documentación",
+     "text": "La grabación pasa directamente al sitio, esta vez sin paso de moderación, y después llegan las jugadas, las puntuaciones y los créditos. Cada actuación queda vinculada a sus cartas y campos en el archivo."
+    }
+   ],
+   "funding": "La sesión de apertura sigue adelante haya o no financiación todavía. Si quienes hablan necesitan honorarios antes de que el fondo pueda pagarlos, Rok Kranjc los cubre, a título personal o con financiación que consiga.",
+   "note": "Este es el plan tal como está, una visión que aún se está elaborando con las personas e instituciones nombradas aquí. La fecha de apertura aún está por anunciar, y nada está confirmado hasta que ellas lo digan.",
+   "place": "En línea. Un espejo traza el mapa del juego en directo mientras se juega.",
+   "layers": {
+    "theme": "curado",
+    "players": "repartido"
+   },
+   "curators": [
+    "aksioma"
+   ]
+  },
+  {
+   "id": "second-session",
+   "title": "Segunda sesión",
+   "bundle": "Por decidir con la curaduría invitada",
+   "teaser": "Se está planificando con una curaduría de la red más amplia de los comunes. Por anunciar."
+  },
+  {
+   "id": "third-session",
+   "title": "Tercera sesión",
+   "bundle": "Por decidir con la curaduría invitada",
+   "teaser": "Abierta. Por anunciar."
+  }
+ ],
+ "events": [
+  {
+   "id": "radical-liberal-abundance-2026-11-01",
+   "title": "Edición Abundancia radical vs. liberal",
+   "with": "miembros del equipo de Abundance (Keir Milburn y Bertie Russell)",
+   "text": "Una sesión en directo de Game-Changers basada en el libro Radical Abundance, hecha con miembros del equipo de Abundance. Su grabación se procesará y se añadirá al archivo como muestra, con los metadatos, las actuaciones vinculadas a sus cartas y campos, el audio y las cartas nuevas que surjan del juego. Se propone su conjunto de 48 cartas en ocho campos de juego: la mitad de las cartas ya están en el archivo y la otra mitad son propuestas del libro, para que el equipo de Abundance las confirme o las cambie. Cuatro de las cartas del libro están en patrocinio abierto con fotografías ya existentes, y lo que se da allí financia colectivamente la rama de Radical Abundance. Por defecto, un tercio va al fondo de la rama, que quienes la custodian juntos reparten entre iniciativas, un tercio a la plataforma y un tercio al fondo común, y la persona artista o la iniciativa detrás de una imagen puede reclamar una parte propia.",
+   "link": {
+    "label": "Programa de Games Transformed"
+   },
+   "book": {
+    "title": "Radical Abundance",
+    "subtitle": "Cómo ganar un futuro democrático verde",
+    "authors": [
+     "Kai Heron",
+     "Keir Milburn",
+     "Bertie Russell"
+    ],
+    "publisher": "Pluto Press"
+   }
+  },
+  {
+   "id": "another-world-is-playable-2026-12-11",
+   "title": "Otro mundo es jugable: una noche radical de juegos de mesa",
+   "venue": "Halfway Cafe B1 (半路咖啡地下室)",
+   "blurb": "Una velada de juegos de mesa con los diseñadores de juegos Max Haiven y Rok Kranjc, con tres juegos que puedes descargar e imprimir para tus propias noches de juego.",
+   "text": "¿Quién decidió que gana la persona con más dinero? Acerca una silla para una velada de juegos de mesa con los diseñadores de juegos Max Haiven y Rok Kranjc. Sus juegos preguntan cómo hundirías el yate de un multimillonario si solo pudieras hablar con tu manada con llamadas de orca, qué historia contarías sobre cambiar el mundo si defendieras al otro bando, y si ya es hora de una pequeña venganza de mesa contra la clase multimillonaria. Entre rondas, hojea la Low Saturation Zine Library (低飽和小誌圖書館) en busca de publicaciones independientes sobre resistencia y contracultura de toda la región. El nombre del evento en chino es 世界還有別的玩法 (Hay otras formas de jugar el juego de la vida).",
+   "games": [
+    {
+     "title": "Billionaires & Guillotines",
+     "by": "Max Haiven"
+    },
+    {
+     "title": "Comrade Orca",
+     "by": "Max Haiven"
+    },
+    {
+     "title": "Game-Changers: The Game",
+     "by": "Rok Kranjc"
+    }
+   ],
+   "credits": "Convocado por Open Contemporary Art Center (OCAC), Halfway Cafe y Cloudscape Media Art Platform.",
+   "image_alt": "El cartel de la velada: multimillonarios ilustrados con ojos láser, un tablero de Comrade Orca con fichas de orca de madera y gente jugando alrededor de una mesa en un café.",
+   "link": {
+    "label": "Página del evento en Facebook"
+   }
+  }
+ ]
+}

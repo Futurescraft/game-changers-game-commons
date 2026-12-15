@@ -1,0 +1,10 @@
+{
+  "_comment": "Corrections to the Regen Alliances session data, confirmed by the project owner on 2026-10-22. Applied by `gc-session migrate-legacy`.",
+  "date": "2024-12-14",
+  "video_url": "https://www.youtube.com/watch?v=JY7u11yxd7c",
+  "roster_name_fixes": { "Luz Fernando": "Luiz Fernando" },
+  "moves": [
+    { "timestamp": "1:27:29", "score": 5, "dice_roll": 1, "note": "Jeff scored 5 and rolled 1" },
+    { "timestamp": "1:18:44", "player": "Sune", "team_confirmed": true, "note": "Sune (gralal): \"you know where you can stick those carbon credits\", the perfect 6" }
+  ]
+}

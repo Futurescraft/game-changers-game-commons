@@ -1,0 +1,444 @@
+{
+  "_comment": "The monthly series, a regular online series in which players and audience take part remotely. The opening date is TO BE ANNOUNCED: no session has a date yet, and the preparation is a sequence of steps, not a calendar. Curator bios are taken from the earlier player list and public pages, and are to be confirmed with each curator.",
+  "series": {
+    "name": "The monthly discursive battle",
+    "summary": "The upcoming monthly series, held online: one session a month with a curator, six players, a deck that includes cards from the community, and one commissioned card with new artwork. It will run on this platform and be documented in the archive by default, with the consent of everyone involved. Other sessions can use the platform as much or as little as they like, and choose what to share.",
+    "format": "Online. About 90 minutes, with an introduction and a discussion at the end. Six players in two teams of three, on a board of 8 fields. A collection for the commons pool, passed round like a hat at a festival, closes each session."
+  },
+  "curators": [
+    {
+      "id": "rok-kranjc",
+      "name": "Rok Kranjc",
+      "kind": "person",
+      "place": null,
+      "role": "Designer of Game-Changers. Is inviting Aksioma, Shu Lea Cheang and Yukiko Shikata to curate the opening session with him.",
+      "status": "confirmed",
+      "bio": "Designer of Game-Changers: The Game and initiator of the Game Commons.",
+      "links": []
+    },
+    {
+      "id": "shu-lea-cheang",
+      "name": "Shu Lea Cheang",
+      "kind": "person",
+      "place": null,
+      "role": "Being invited to co-curate the opening session.",
+      "status": "proposed",
+      "bio": "Artist and filmmaker working across net art, film, installation and performance. Her BRANDON (1998-99) was the first web artwork commissioned and collected by the Guggenheim. With Armin Medosch and Yukiko Shikata she initiated the Game Commons call in 2004.",
+      "links": [
+        {
+          "label": "Aksioma profile",
+          "url": "https://aksioma.org/from-commons-to-nfts/speaker/shu-lea-cheang/"
+        }
+      ]
+    },
+    {
+      "id": "yukiko-shikata",
+      "name": "Yukiko Shikata",
+      "kind": "person",
+      "place": "Tokyo",
+      "role": "Being invited to co-curate the opening session.",
+      "status": "proposed",
+      "bio": "Curator and critic of media art in Japan, visiting professor at Tama Art University and Tokyo Zokei University. Her work follows information flows across art and science. With Shu Lea Cheang and Armin Medosch she initiated the Game Commons call in 2004.",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://yukikoshikata.com/index_e.html"
+        }
+      ]
+    },
+    {
+      "id": "aksioma",
+      "name": "Aksioma - Institute for Contemporary Art, Ljubljana",
+      "kind": "organisation",
+      "place": "Ljubljana",
+      "role": "Being invited to co-curate the opening session. Hosted the From Commons to NFTs Edition.",
+      "status": "proposed",
+      "bio": "Institute for contemporary art in Ljubljana. Hosted a Game-Changers session as part of its From Commons to NFTs programme.",
+      "links": [
+        {
+          "label": "Session page",
+          "url": "https://aksioma.org/from-commons-to-nfts/session/game-changers-the-game/"
+        }
+      ]
+    },
+    {
+      "id": "panke-gallery",
+      "name": "panke.gallery",
+      "kind": "organisation",
+      "place": "Berlin",
+      "role": "Possible guest curator. Hosted the panke.gallery Edition.",
+      "status": "possible",
+      "bio": "Gallery in Berlin that hosted the stand-alone panke.gallery Edition of Game-Changers.",
+      "links": [
+        {
+          "label": "panke.gallery",
+          "url": "https://panke.gallery"
+        }
+      ]
+    },
+    {
+      "id": "ela-kagel",
+      "name": "Ela Kagel",
+      "kind": "person",
+      "place": "Berlin",
+      "role": "Possible guest curator. Also plays.",
+      "status": "possible",
+      "bio": "Digital strategist and cultural producer focused on commons-based economies, cooperativism and equitable digital infrastructures. From SUPERMARKT Berlin and Platform Cooperatives Germany.",
+      "links": []
+    },
+    {
+      "id": "ruth-catlow",
+      "name": "Ruth Catlow",
+      "kind": "person",
+      "place": "London",
+      "role": "Possible guest curator.",
+      "status": "possible",
+      "bio": "Artist, curator and researcher. Co-founder and co-director of Furtherfield and director of DECAL, its Decentralised Arts Lab. Co-leads the Serpentine Galleries' Blockchain Lab.",
+      "links": [
+        {
+          "label": "Furtherfield",
+          "url": "https://www.furtherfield.org"
+        }
+      ]
+    },
+    {
+      "id": "max-haiven",
+      "name": "Max Haiven",
+      "kind": "person",
+      "place": null,
+      "role": "Possible guest curator. Also plays.",
+      "status": "possible",
+      "bio": "Writer, teacher and Canada Research Chair in the Radical Imagination, working on culture, value and post-capitalist critique.",
+      "links": []
+    },
+    {
+      "id": "participatory-futures-global-swarm",
+      "name": "Participatory Futures Global Swarm",
+      "kind": "organisation",
+      "place": null,
+      "role": "Possible guest curator.",
+      "status": "possible",
+      "bio": "A cooperative and community platform for people practising participatory futures across the globe, supporting people-led futures.",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://www.globalswarm.in"
+        }
+      ]
+    },
+    {
+      "id": "keir-milburn",
+      "name": "Keir Milburn",
+      "kind": "person",
+      "place": null,
+      "role": "Possible guest curator. Also plays.",
+      "status": "possible",
+      "bio": "Writer, researcher and co-director of Abundance, working on economic democracy, organisation and political strategy.",
+      "links": []
+    },
+    {
+      "id": "jayne-engle",
+      "name": "Jayne Engle",
+      "kind": "person",
+      "place": null,
+      "role": "Possible guest curator.",
+      "status": "possible",
+      "bio": "Mission co-holder at Dark Matter Labs, where she co-leads 7GenCities with Indigenous communities and municipal partners. Works on civic systems change and participatory futures.",
+      "links": [
+        {
+          "label": "7GenCities",
+          "url": "https://www.7gencities.org"
+        }
+      ]
+    },
+    {
+      "id": "maja-kuzmanovic",
+      "name": "Maja Kuzmanović",
+      "kind": "person",
+      "place": "Brussels",
+      "role": "Possible guest curator.",
+      "status": "possible",
+      "bio": "Founder of FoAM, a laboratory for speculative culture between art, science, nature and everyday life. Prototypes possible futures as creative experiments.",
+      "links": [
+        {
+          "label": "FoAM",
+          "url": "https://fo.am/people/maja/"
+        }
+      ]
+    },
+    {
+      "id": "tatiana-bazzichelli",
+      "name": "Tatiana Bazzichelli",
+      "kind": "person",
+      "place": "Berlin",
+      "role": "Possible guest curator.",
+      "status": "possible",
+      "bio": "Founder and director of Disruption Network Lab in Berlin and director of the Disruption Network Institute. Works on hacktivism, network culture, art and whistleblowing.",
+      "links": [
+        {
+          "label": "Disruption Network Lab",
+          "url": "https://www.disruptionlab.org"
+        }
+      ]
+    },
+    {
+      "id": "bani-brusadin",
+      "name": "Bani Brusadin",
+      "kind": "person",
+      "place": null,
+      "role": "Possible guest curator. Also plays.",
+      "status": "possible",
+      "bio": "Curator, educator and researcher exploring critical technologies, digital culture and planetary infrastructures. Founder of The Influencers.",
+      "links": []
+    },
+    {
+      "id": "barbara-cueto",
+      "name": "Barbara Cueto",
+      "kind": "person",
+      "place": "Berlin",
+      "role": "Possible guest curator. Part of the Game-Changers Game Commons network.",
+      "status": "possible",
+      "bio": "Independent curator and researcher based in Berlin, working at the intersection of contemporary art, digital culture and emerging technologies.",
+      "links": []
+    },
+    {
+      "id": "brandon-rosenbluth",
+      "name": "Brandon Rosenbluth",
+      "kind": "person",
+      "place": "Ljubljana",
+      "role": "Possible guest curator.",
+      "status": "possible",
+      "bio": "Music curator and practitioner based in Ljubljana. Co-creator and curator of ARIA and curator of the music programme of the Indigo festival. Hosts the ŠUM and Cartogenesis podcasts.",
+      "links": [
+        {
+          "label": "Profile",
+          "url": "https://aujus.be/brandon-rosenbluth"
+        }
+      ]
+    },
+    {
+      "id": "tjasa-pogacar",
+      "name": "Tjaša Pogačar",
+      "kind": "person",
+      "place": "Ljubljana",
+      "role": "Possible guest curator.",
+      "status": "possible",
+      "bio": "Curator and editor-in-chief of ŠUM, a Ljubljana-based magazine and platform for art and theory-fiction. Her research looks at exhibitions and curating as world-building.",
+      "links": [
+        {
+          "label": "ŠUM",
+          "url": "https://www.sumrevija.si/si/collaborator/tjasa-pogacar/"
+        }
+      ]
+    }
+  ],
+  "layer_options": {
+    "theme": {
+      "curated": "The curator decides.",
+      "options": "The curator offers a few themes and the community votes.",
+      "proposed": "The community proposes themes, moderators filter them and everyone votes.",
+      "contextual": "The theme comes from an event or community the edition belongs to."
+    },
+    "players": {
+      "invited": "The curator invites everyone.",
+      "split": "The curator chooses some players and the community chooses the rest.",
+      "open-call": "An open call with a vote, balanced by the curator.",
+      "nominated": "Everyone nominates and votes on who plays and on which side."
+    },
+    "cards": {
+      "curated": "The curator and invited authors write the deck.",
+      "open-call": "An open call. The curator chooses from what is submitted.",
+      "open-call-vote": "An open call. The community upvotes and the top cards join the deck.",
+      "live": "The audience writes cards during play."
+    },
+    "commissions": {
+      "curated": "The curator picks the researcher and the artist.",
+      "shortlist-vote": "The curator proposes a shortlist and the community votes.",
+      "open": "The community nominates and votes."
+    }
+  },
+  "editions": [
+    {
+      "id": "opening-session",
+      "title": "The opening session",
+      "session_date": null,
+      "status": "planning",
+      "bundle": "Curated with a voice",
+      "layers": {
+        "theme": "curated",
+        "players": "split",
+        "cards": "open-call-vote",
+        "commissions": "shortlist-vote"
+      },
+      "players": {
+        "total": 6,
+        "from_curator": 4,
+        "from_community": 2,
+        "seats": [
+          {
+            "by": [
+              "aksioma"
+            ]
+          },
+          {
+            "by": [
+              "shu-lea-cheang"
+            ]
+          },
+          {
+            "by": [
+              "yukiko-shikata"
+            ]
+          },
+          {
+            "by": [
+              "rok-kranjc"
+            ]
+          }
+        ],
+        "brief": "At least two women, two men and one non-binary or gender-diverse person, and the sixth seat open to anyone. These are minimums, not quotas, and people describe their own gender. Sexual orientation is never asked or counted. Over a season the official series also aims for balance by region and by background, in totals and without asking anyone to speak for a group.",
+        "candidate_pool": "The player pool is everyone who has played so far, documented or not, the people the curators propose, and nominations from the community. After a first round of moderation nominations are shown in public, and each person is asked: nobody is listed without saying yes. People who have played before are marked. The four curators each choose one player and announce them first, so the community's two can complete the balance.",
+        "sides": "Which team each player plays on is settled once the table is set. A player can say which side they would prefer, and the curators can invite someone to a side for their experience or another reason. The community votes on the rest."
+      },
+      "theme_ids": [
+        "theme-green-degrowth",
+        "theme-vectoralists-hackers",
+        "theme-nature-rights",
+        "theme-creative-city"
+      ],
+      "deck": {
+        "community_cards_in_deck": 5,
+        "note": "Five of them join the deck, each with its creator's name."
+      },
+      "facilitation": "Rok Kranjc, Ela Kagel and Jeremy Akers (Liberating Structures, Regens Unite) are the facilitators, to be agreed with each of them. The facilitator is also the master of ceremonies. At least three commentators interpret the moves, chosen from the player pool and from people the curators invite, since not everything is put to a vote. All are paid from the commons pool.",
+      "session_fee_eur": {
+        "facilitator": 240,
+        "commentator": 150
+      },
+      "commission": {
+        "researcher": "One researcher of the theme writes the session's material: four challenges, four interventions, two regular wildcards, one scenario wildcard and eight modular playing fields, which may be inspired by existing ones. One of the prompts becomes the session's commissioned card, with new artwork by one artist, and the community's vote decides which. The other prompts stay as text cards. Researcher and artist are paid from the Game Commons pool.",
+        "artist": "One artist makes the artwork for the chosen prompt.",
+        "paid_from": "the Game Commons pool",
+        "fee_eur": {
+          "researcher": 300,
+          "artist": 360
+        }
+      },
+      "steps": [
+        {
+          "id": "curation",
+          "label": "Curation",
+          "text": "The curators set the theme, a title for the match and the names of the two teams, with a short description, and the theme is not put to a vote. Each of the four curators chooses one player, who can be someone who has not played yet. Announced when confirmed."
+        },
+        {
+          "id": "invitations",
+          "label": "Invitations",
+          "text": "Anyone can nominate a player who has not played yet, or a researcher or an artist, and the curators add a few names of their own. After a first round of moderation the nominations are shown in public, and the community can back them. Each nominee is asked and nobody is listed without saying yes. The vote on players starts only once the player pool is settled."
+        },
+        {
+          "id": "contributions",
+          "label": "Community contributions",
+          "text": "Anyone can submit challenge, intervention and wildcard cards for the theme, and moderators check them. The community then upvotes cards and chooses two players from the player pool and the nominees who said yes. Players say which side they would prefer, and the curators can invite someone to a side for their experience or another reason. The community votes on the rest. The deck and the table are then announced."
+        },
+        {
+          "id": "commissions",
+          "label": "Commissions",
+          "text": "The community chooses the researcher and the artist from the curators' shortlist, and both are paid from the Game Commons pool. The researcher writes three to five prompts on the theme. The community votes on which prompt gets the artwork, and the winner goes to the artist. The others stay as text cards."
+        },
+        {
+          "id": "play",
+          "label": "Play",
+          "text": "The session is played online. The date is announced with the players."
+        },
+        {
+          "id": "documentation",
+          "label": "Documentation",
+          "text": "With the consent of the players and everyone else involved, the recording goes straight onto the site, without a moderation step this time, and the moves, scores and credits follow. Each performance is tied to its cards and playing fields in the archive."
+        }
+      ],
+      "curators": [
+        "aksioma",
+        "shu-lea-cheang",
+        "yukiko-shikata",
+        "rok-kranjc"
+      ],
+      "funding": "The opening session goes ahead whether or not there is funding yet. If speakers need fees before the commons pool can pay them, Rok Kranjc covers them, personally or from funding he secures.",
+      "note": "This is the plan as it stands, a vision still being worked out with the people and institutions named here. Nothing is confirmed until they say so.",
+      "place": "Online. A mirror maps the game live as it is played."
+    },
+    {
+      "id": "second-session",
+      "title": "Second session",
+      "session_date": null,
+      "status": "open slot",
+      "bundle": "To be decided with the guest curator",
+      "curators": [],
+      "teaser": "Being planned with a curator from the wider commons network. To be announced."
+    },
+    {
+      "id": "third-session",
+      "title": "Third session",
+      "session_date": null,
+      "status": "open slot",
+      "bundle": "To be decided with the guest curator",
+      "curators": [],
+      "teaser": "Open. To be announced."
+    }
+  ],
+  "events": [
+    {
+      "id": "radical-liberal-abundance-2026-11-01",
+      "title": "Radical vs. Liberal Abundance Edition",
+      "venue": "Proposition Bethnal Green (Games Transformed 2026)",
+      "place": "London",
+      "date": "2026-11-01",
+      "time": "13:00",
+      "curators": [
+        "rok-kranjc"
+      ],
+      "with": "members of the Abundance team (Keir Milburn and Bertie Russell)",
+      "book": {
+        "title": "Radical Abundance",
+        "subtitle": "How to Win a Green Democratic Future",
+        "authors": [
+          "Kai Heron",
+          "Keir Milburn",
+          "Bertie Russell"
+        ],
+        "publisher": "Pluto Press",
+        "year": 2025,
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "cover": "assets/reference/radical-abundance-cover.jpg"
+      },
+      "text": "A live session of Game-Changers built on the book Radical Abundance, made with members of the Abundance team. Its recording will be processed and added to the archive as a showcase, with the metadata, the performances tied to their cards and fields, the audio, and the new cards that come out of play. Its set of 48 cards on eight playing fields is proposed: half of the cards are in the archive already and half are proposals from the book, for the Abundance team to confirm or change. Four of the cards from the book are in open patronage with existing photographs, and what is given there crowdfunds the Radical Abundance branch: by default a third goes into the branch's fund, which its co-stewards pass on to initiatives, a third to the platform and a third to the commons pool, and an artist or the initiative behind a picture can claim a share of their own.",
+      "edition": "radical-abundance",
+      "link": {
+        "label": "Games Transformed programme",
+        "url": "https://www.gamestransformed.org/"
+      }
+    },
+    {
+      "id": "another-world-is-playable-2026-12-11",
+      "title": "Another World Is Playable: a radical board game night",
+      "venue": "Halfway Cafe B1 (半路咖啡地下室)",
+      "place": "Taipei, Taiwan",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "curators": [],
+      "blurb": "An evening of board games with the game designers Max Haiven and Rok Kranjc, with three games you can download and print for your own game nights.",
+      "text": "Who decided the player with the most money wins? Pull up a chair for an evening of board games with the game designers Max Haiven and Rok Kranjc. Their games ask how you would sink a billionaire's yacht if you could only talk to your pod in orca calls, what story you would tell about changing the world if you were arguing for the other side, and whether it is time for a little tabletop revenge on the billionaire class. Between rounds, browse the Low Saturation Zine Library (低飽和小誌圖書館) for independent publications on resistance and counterculture from across the region. The event's Chinese name is 世界還有別的玩法 (There are other ways to play the game of life).",
+      "games": [
+        { "title": "Billionaires & Guillotines", "by": "Max Haiven", "url": "https://billionairesandguillotines.com" },
+        { "title": "Comrade Orca", "by": "Max Haiven", "url": "https://ourmove.itch.io/comradeorca" },
+        { "title": "Game-Changers: The Game", "by": "Rok Kranjc", "url": "https://gamechangers.wiki/game-commons-platform-prototype" }
+      ],
+      "credits": "Convened by Open Contemporary Art Center (OCAC), Halfway Cafe and Cloudscape Media Art Platform.",
+      "image": "assets/program/another-world-is-playable.jpg",
+      "image_alt": "The poster of the evening: illustrated billionaires with laser eyes, a Comrade Orca board with wooden orca tokens, and people playing around a table in a cafe.",
+      "link": {
+        "label": "Event page on Facebook",
+        "url": "https://www.facebook.com/events/1882505066513964"
+      }
+    }
+  ]
+}

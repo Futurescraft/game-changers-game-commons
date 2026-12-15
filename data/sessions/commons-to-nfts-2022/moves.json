@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "session": "commons-to-nfts-2022",
+  "moves": [
+    {
+      "id": "commons-to-nfts-2022-m01",
+      "order": 1,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 307,
+      "end_seconds": 349,
+      "card": null,
+      "card_hint": "No card: in this older version a team that lands on an unchallenged field claims it without a pitch.",
+      "card_unknown": true,
+      "field": {
+        "buzzword": "sharing",
+        "arena": "house-sharing"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "An automatic claim on an unchallenged field: no card, no vote, no roll.",
+          "The team rolled two movement dice and chose one of the two squares; the roll is not clear in the recording.",
+          "Whose voice speaks the claim is not certain, so no player is named."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m02",
+      "order": 2,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 559,
+      "end_seconds": 683,
+      "card": null,
+      "card_hint": "Peer-to-peer technology has gone from being a means to circumvent the attempted enforcement of scarcity and access control to instead become a means to radically advance new forms of scarcity and digital property.",
+      "field": {
+        "buzzword": "sharing",
+        "arena": "house-sharing"
+      },
+      "player": "Pekko Koskinen",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 5,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [
+          "card"
+        ],
+        "notes": [
+          "The card is read aloud, but it is not in the archive's list: it looks like a challenge from the edition's own deck. Please check which card it is.",
+          "Pekko was named by the facilitator when asking for the rating.",
+          "Rating 3, so the roll had to be 1 to 3; a 5 was rolled and the challenge failed."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m03",
+      "order": 3,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 859,
+      "end_seconds": 880,
+      "card": null,
+      "card_hint": "No card: in this older version a team that lands on an unchallenged field claims it without a pitch.",
+      "card_unknown": true,
+      "field": {
+        "buzzword": "collaborative",
+        "arena": "co-ownership"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "An automatic claim. The facilitator says no story is needed, because it is clearly one of Commonism's narratives.",
+          "The team chose the 5 of a 1 or a 5."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m04",
+      "order": 4,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 1033,
+      "end_seconds": 1112,
+      "card": "challenge-03",
+      "field": {
+        "buzzword": "sharing",
+        "arena": "ride-sharing"
+      },
+      "player": "Ela Kagel",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 4,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "The card is read aloud and then placed.",
+          "The facilitator names Ela's storyline when opening the vote.",
+          "Rating 3 and a roll of 4: failed."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m05",
+      "order": 5,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 1311,
+      "end_seconds": 1391,
+      "card": "intervention-02",
+      "field": {
+        "buzzword": "solidarity",
+        "arena": "ubs"
+      },
+      "player": "Filip Dobranić",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 5,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "Commonism landed on an intervention square and could answer any of the six fields Capitalism had taken before the game. It chose Universal Basic Something, which carried the challenge Fragmented Local Movements (challenge-05), read aloud at 00:21:43.",
+          "Player is the likely Muki: an automatic speaker label, to be checked by ear.",
+          "Rating 4 and a roll of 5: failed, so the field was not taken."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m06",
+      "order": 6,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 1586,
+      "end_seconds": 1813,
+      "card": "challenge-21",
+      "field": {
+        "buzzword": "collaborative",
+        "arena": "co-ownership"
+      },
+      "player": "Anja Blaj",
+      "team": "capitalism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [],
+        "notes": [
+          "The card is the book quote from Jaya Klara Brekke. Ela also quotes Democratic Exclusion (challenge-11) inside the pitch; whether it was a second card in play is not known.",
+          "The pitch ran long, so Commonism got an equal reply and the room voted for a team instead of rating the pitch: there is no rating and no roll. Commonism won, and the challenge failed (see the event at 00:30:41).",
+          "Anja is thanked after the pitch."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m07",
+      "order": 7,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 2078,
+      "end_seconds": 2093,
+      "card": null,
+      "card_hint": "No card: in this older version a team that lands on an unchallenged field claims it without a pitch.",
+      "card_unknown": true,
+      "field": {
+        "buzzword": "collaborative",
+        "arena": "something-dao"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "An automatic claim on the DAO field, chosen instead of challenging another field."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m08",
+      "order": 8,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 2252,
+      "end_seconds": 2334,
+      "card": "challenge-09",
+      "field": {
+        "buzzword": "sharing",
+        "arena": "ride-sharing"
+      },
+      "player": "Anja Blaj",
+      "team": "capitalism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.5,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "The rating was argued over between 2 and 3 (a sum divided by three is discussed) and the roll is not cleanly said, so neither is entered. The facilitator says better luck next time, so it apparently failed.",
+          "Anja is addressed by Ela just before the roll."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m09",
+      "order": 9,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 2583,
+      "end_seconds": 2650,
+      "card": "intervention-09",
+      "field": {
+        "buzzword": "solidarity",
+        "arena": "ubs"
+      },
+      "player": "Gregor Žavcer",
+      "team": "commonism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [],
+        "notes": [
+          "The card is read aloud. Fragmented Local Movements is read again as the challenge it answers.",
+          "Gregor is named when the card is handed over.",
+          "Rating 3; the facilitator says both teams are very unlucky, so it apparently failed. The roll is not said."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m10",
+      "order": 10,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 2777,
+      "end_seconds": 2915,
+      "card": "challenge-13",
+      "field": {
+        "buzzword": "collaborative",
+        "arena": "something-dao"
+      },
+      "player": "Ela Kagel",
+      "team": "capitalism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [],
+        "notes": [
+          "Ela starts and later confirms she pitched the card; Pekko and Anja add to the debate.",
+          "The facilitator let the other team reply after two minutes. The room voted for Capitalism at 00:53:47, so the challenge was established on DAOs while Commonism's red marker stays (see the event at 00:48:47)."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m11",
+      "order": 11,
+      "round": 6,
+      "recording": "main",
+      "start_seconds": 3550,
+      "end_seconds": 3691,
+      "card": "challenge-12",
+      "field": {
+        "buzzword": "solidarity",
+        "arena": "ubs"
+      },
+      "player": "Ela Kagel",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [],
+        "notes": [
+          "Ela starts; Pekko adds the basic-income argument.",
+          "Rating 4; the facilitator says luck was not on their side, so it failed. Only one resolution die was asked for. The roll is not said."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m12",
+      "order": 12,
+      "round": 8,
+      "recording": "main",
+      "start_seconds": 3965,
+      "end_seconds": 3983,
+      "card": null,
+      "card_hint": "No card: in this older version a team that lands on an unchallenged field claims it without a pitch.",
+      "card_unknown": true,
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "ecovillage"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "An automatic claim. The Discord outage is declared over here; with one movement die, a 4 was rolled."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m13",
+      "order": 13,
+      "round": 9,
+      "recording": "main",
+      "start_seconds": 4159,
+      "end_seconds": 4290,
+      "card": "challenge-07",
+      "field": {
+        "buzzword": "solidarity",
+        "arena": "community-currency"
+      },
+      "player": "Anja Blaj",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 6,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "Anja starts; Pekko and Ela add arguments.",
+          "A threshold of 3 and a roll of 6: failed."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m14",
+      "order": 14,
+      "round": 10,
+      "recording": "main",
+      "start_seconds": 4509,
+      "end_seconds": 4530,
+      "card": null,
+      "card_hint": "No card: in this older version a team that lands on an unchallenged field claims it without a pitch.",
+      "card_unknown": true,
+      "field": {
+        "buzzword": null,
+        "arena": null
+      },
+      "player": null,
+      "team": "commonism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.4,
+        "inferred": [
+          "field"
+        ],
+        "notes": [
+          "An automatic claim on an unchallenged field after Capitalism's failed currency challenge. The field is not named; it is probably Community Currency, which the next Commonism turn locks in. Please check."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m15",
+      "order": 15,
+      "round": 10,
+      "recording": "main",
+      "start_seconds": 4569,
+      "end_seconds": 4691,
+      "card": "challenge-15",
+      "field": {
+        "buzzword": "open-source",
+        "arena": "fairphone"
+      },
+      "player": "Pekko Koskinen",
+      "team": "capitalism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [],
+        "notes": [
+          "Pekko starts. The debate on Fairphone, ethical sourcing and scale ran on to 01:24:12 and both teams joined in.",
+          "No rating and no roll: the room voted for Commonism, and the challenge was rejected (see the event at 01:18:11)."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m16",
+      "order": 16,
+      "round": 11,
+      "recording": "main",
+      "start_seconds": 5261,
+      "end_seconds": 5329,
+      "card": "intervention-15",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "regenerative-finance"
+      },
+      "player": "Gregor Žavcer",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.5,
+        "inferred": [
+          "score",
+          "player"
+        ],
+        "notes": [
+          "A rating of 4 is inferred from the table's agreement at 01:30:38; the displayed mean is not said.",
+          "The move succeeded: a red marker was added next to the blue one, so the field is contested. Another success would lock it.",
+          "Gregor is named in an earlier handover."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m17",
+      "order": 17,
+      "round": 11,
+      "recording": "main",
+      "start_seconds": 5569,
+      "end_seconds": 5718,
+      "card": "challenge-10",
+      "field": {
+        "buzzword": "open-source",
+        "arena": "fablab"
+      },
+      "player": "Ela Kagel",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [],
+        "notes": [
+          "Ela starts; Pekko adds the open-source comparison.",
+          "Rating 3; the facilitator describes continuing bad luck, so it apparently failed. The roll is not said."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m18",
+      "order": 18,
+      "round": 12,
+      "recording": "main",
+      "start_seconds": 5828,
+      "end_seconds": 5847,
+      "card": null,
+      "card_hint": "No card: in this older version a team that lands on an unchallenged field claims it without a pitch.",
+      "card_unknown": true,
+      "field": {
+        "buzzword": "solidarity",
+        "arena": "community-currency"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "The facilitator confirms there is no active challenge, so the team consolidates Community Currency with no pitch."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m19",
+      "order": 19,
+      "round": 12,
+      "recording": "main",
+      "start_seconds": 6098,
+      "end_seconds": 6244,
+      "card": "challenge-02",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "ecovillage"
+      },
+      "player": "Pekko Koskinen",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [],
+        "notes": [
+          "Pekko supplies the card and the pitch; the destination was chosen after weighing Community Currency and other fields.",
+          "The rating was first read as 4, then corrected to 3. It succeeded, and a blue challenge marker went on Ecovillages. The roll is not said."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m20",
+      "order": 20,
+      "round": 13,
+      "recording": "main",
+      "start_seconds": 6874,
+      "end_seconds": 6971,
+      "card": "challenge-06",
+      "field": {
+        "buzzword": "sharing",
+        "arena": "ride-sharing"
+      },
+      "player": "Pekko Koskinen",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 4,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "The raw audience rating was about 3. Capitalism had just won the Wheel of Speculative Fortune, which gave +1, so the threshold applied was 4 (see the event at 01:51:29). The roll of 4 succeeded.",
+          "Pekko leads the pitch and the roll."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m21",
+      "order": 21,
+      "round": 14,
+      "recording": "main",
+      "start_seconds": 7171,
+      "end_seconds": 7183,
+      "card": null,
+      "card_hint": "No card: in this older version a team that lands on an unchallenged field claims it without a pitch.",
+      "card_unknown": true,
+      "field": {
+        "buzzword": "participatory",
+        "arena": "participatory-budgeting"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "An automatic claim, with a 3 chosen. The facilitator then explains the final count: an unchallenged claim is half a point, an argued claim is one."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m22",
+      "order": 22,
+      "round": 14,
+      "recording": "main",
+      "start_seconds": 7293,
+      "end_seconds": 7400,
+      "card": "challenge-18",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "ecovillage"
+      },
+      "player": "Ela Kagel",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [],
+        "notes": [
+          "Ela starts and Pekko adds a final image. Commonism disputes whether the card fits the argument; the facilitator leaves that to the audience.",
+          "Rating 3; it apparently failed, with talk of bad luck straight after the roll. The roll is not said."
+        ]
+      }
+    },
+    {
+      "id": "commons-to-nfts-2022-m23",
+      "order": 23,
+      "round": 15,
+      "recording": "main",
+      "start_seconds": 7609,
+      "end_seconds": 7724,
+      "card": "intervention-18",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "regenerative-finance"
+      },
+      "player": "Felix Fritsch",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "The team first reads the challenge it answers (DeFi and ReFi as a meme, abused by scams and Ponzis) and restates the climate-negotiations intervention as the status quo; neither counts as a new play. Then Hackathon is introduced.",
+          "Speaker 2 leads, probably Felix; Gregor adds the closing sentence.",
+          "Rating 4. It succeeded: Capitalism's challenge was removed and Regenerative Finance locked in for Commonism. The roll is not said."
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "lightning",
+      "round": 3,
+      "field": {
+        "buzzword": "collaborative",
+        "arena": "co-ownership"
+      },
+      "winner": "commonism",
+      "recording": "main",
+      "start_seconds": 1841,
+      "label": "Extended reply, decided by a team vote",
+      "effect": "Capitalism's challenge ran long, so Commonism answered for the same time and the room voted for a team instead of rating the pitch. Commonism won, and the challenge failed. Not a separately announced lightning round."
+    },
+    {
+      "type": "lightning",
+      "round": 5,
+      "field": {
+        "buzzword": "collaborative",
+        "arena": "something-dao"
+      },
+      "winner": "capitalism",
+      "recording": "main",
+      "start_seconds": 2927,
+      "label": "Extended debate, decided by a team vote",
+      "effect": "Gregor's interjection stretched the pitch, so Commonism replied and the debate ran on to 00:53:43, longer than planned because DAOs were the conference's subject. The room voted for Capitalism: the challenge stands, the red marker stays and the field is contested."
+    },
+    {
+      "type": "wheel",
+      "after_round": 6,
+      "label": "Wildcard: Discord servers are down",
+      "effect": "Round 6, Commonism. \"Commoners need time to transition to a new and preferably open source communication platform.\" In this older version it meant that for the next two turns the team could not complete each other's pitches. The facilitator lifted it at 01:06:17.",
+      "recording": "main",
+      "start_seconds": 3309
+    },
+    {
+      "type": "wheel",
+      "after_round": 7,
+      "label": "Wildcard: Reduced working time",
+      "effect": "Round 7, Commonism. \"People have more time to co-create new economies.\" Commonism got 30 extra seconds of storytelling time for three turns. Treated as over from 01:14:51.",
+      "recording": "main",
+      "start_seconds": 3802
+    },
+    {
+      "type": "wheel",
+      "after_round": 7,
+      "label": "Wildcard: What goes up must come down",
+      "effect": "Round 7, Capitalism. \"This hype cycle is over, and the market is declared dead once again.\" Both teams lost one of their two movement dice for two turns; two dice came back at 01:14:45.",
+      "recording": "main",
+      "start_seconds": 3930
+    },
+    {
+      "type": "wheel",
+      "after_round": 8,
+      "label": "Wildcard: Wash trade",
+      "effect": "Round 8, Capitalism. \"You produce and buy your own NFTs in order to drive their price up.\" Capitalism may keep the card once, to veto a later card that stops collaborative pitching, such as the Discord outage. Whether it was ever used is not known.",
+      "recording": "main",
+      "start_seconds": 4012
+    },
+    {
+      "type": "lightning",
+      "round": 10,
+      "field": {
+        "buzzword": "open-source",
+        "arena": "fairphone"
+      },
+      "winner": "commonism",
+      "recording": "main",
+      "start_seconds": 4691,
+      "label": "Extended debate, decided by a team vote",
+      "effect": "The debate on Fairphone, ethical sourcing and scale ran on to 01:24:12. The room voted for Commonism and Capitalism's challenge was rejected; the exact marker change is not clearly said."
+    },
+    {
+      "type": "wheel",
+      "after_round": 13,
+      "label": "Wildcard: Innovation Olympiad",
+      "effect": "Round 13, Commonism. A scenario wildcard: \"a radical turn to glocal solution co-creation\". In this older version the team chose one extra card, picked from the top three, for one player, instead of 30 extra seconds. An audience-submitted card was among the options; what was picked is not known.",
+      "recording": "main",
+      "start_seconds": 6437
+    },
+    {
+      "type": "wheel",
+      "after_round": 13,
+      "roll": 2,
+      "label": "Wheel of Speculative Fortune",
+      "effect": "Capitalism chose the Wheel instead of a square on the board. The odds were 1 to 3 for Capitalism and 4 to 6 for Commonism. A 2 (heard less clearly) won it: a +1 bonus on the rating of Capitalism's next challenge, which a pitch on ride-sharing then used.",
+      "recording": "main",
+      "start_seconds": 6689
+    }
+  ]
+}

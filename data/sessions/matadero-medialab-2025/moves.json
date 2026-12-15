@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "session": "matadero-medialab-2025",
+  "moves": [
+    {
+      "id": "matadero-medialab-2025-m01",
+      "order": 1,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 721,
+      "end_seconds": 777,
+      "card": null,
+      "card_hint": "Algorithmic governance pitch (\"saving time\"); no card is named or read.",
+      "field": {
+        "buzzword": "smart",
+        "arena": "algorithmic-governance"
+      },
+      "player": "Mac Andre Arboleda",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.5,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "Success announced at 00:13:33 (\"You got algorithmic governance\"); the die value is not clear.",
+          "Player is the first in the Capitalism lead order, which opened the game.",
+          "Card unknown: it may be recoverable from the video."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m02",
+      "order": 2,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 871,
+      "end_seconds": 951,
+      "card": "intervention-08",
+      "field": {
+        "buzzword": "smart",
+        "arena": "algorithmic-governance"
+      },
+      "player": "Esben Holk",
+      "team": "commonism",
+      "score": 5,
+      "dice_roll": 4,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [
+          "card"
+        ],
+        "notes": [
+          "The spoken prompt matches Translocal Solidarity Network, and the card is on the field in the board photo; the speaker does not announce the card.",
+          "The facilitator names player one (Esben) for this turn.",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m03",
+      "order": 3,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 1448,
+      "end_seconds": 1507,
+      "card": "challenge-13",
+      "field": {
+        "buzzword": "care",
+        "arena": "civic-protocol-economies"
+      },
+      "player": "Pablo Somonte Ruano",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "The card is named and read aloud. The facilitator calls on Pablo for this turn.",
+          "Success announced (\"a perfect score\"); the die value is not clear.",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m04",
+      "order": 4,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 1614,
+      "end_seconds": 1662,
+      "card": "intervention-24",
+      "field": {
+        "buzzword": "care",
+        "arena": "civic-protocol-economies"
+      },
+      "player": "Nadia J. Armstrong",
+      "team": "commonism",
+      "score": 3,
+      "dice_roll": 6,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [
+          "card",
+          "player"
+        ],
+        "notes": [
+          "The spoken text matches Institutional Trojan Horse (\"it's just art\"); the card is not named.",
+          "Player follows from the Commonism lead order (second turn).",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m05",
+      "order": 5,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 1771,
+      "end_seconds": 1846,
+      "card": "challenge-12",
+      "field": {
+        "buzzword": null,
+        "arena": null
+      },
+      "player": "Steffen Kohn",
+      "team": "capitalism",
+      "score": 2,
+      "dice_roll": 6,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [
+          "card",
+          "player"
+        ],
+        "notes": [
+          "The pitch opens with the text of Reality Fragmentation; the card is not named.",
+          "The field is not stated, and the move failed, so no field was claimed.",
+          "Player follows from the Capitalism lead order (third turn)."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m06",
+      "order": 6,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 1986,
+      "end_seconds": 2137,
+      "card": "intervention-25",
+      "field": {
+        "buzzword": "new-urbanism",
+        "arena": "new-convenience"
+      },
+      "player": "Nestor Sire",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 6,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [
+          "card"
+        ],
+        "notes": [
+          "The card text read aloud matches Local Sharing Networks, and the card sits on New Convenience in the board photo.",
+          "The facilitator speaks of \"one of Nestor's cards\" for this turn.",
+          "The die was first heard as five, then six.",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m07",
+      "order": 7,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 2323,
+      "end_seconds": 2443,
+      "card": "challenge-07",
+      "field": {
+        "buzzword": "new-urbanism",
+        "arena": "urban-eco-futurism"
+      },
+      "player": "Mac Andre Arboleda",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": 3,
+      "quote": "Let's suspend all of our political ideologies for a moment and think about our mothers.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "The card text is read aloud. The field was transcribed as \"urban legal futurism\" and is taken to be Urban Eco-Futurism, which the later moves name.",
+          "The score was first announced as five, then corrected to four after another vote.",
+          "The facilitator settles the active player as player one.",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m08",
+      "order": 8,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 2550,
+      "end_seconds": 2662,
+      "card": "intervention-15",
+      "field": {
+        "buzzword": "new-urbanism",
+        "arena": "urban-eco-futurism"
+      },
+      "player": "Esben Holk",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 1,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [
+          "card",
+          "player"
+        ],
+        "notes": [
+          "Not read aloud. The pitch is about taking the stage at the climate summit, which matches Alternative Climate Negotiations, and the card lies on the field in the board photo.",
+          "Player follows from the Commonism lead order (fourth turn, player one again).",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m09",
+      "order": 9,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 2897,
+      "end_seconds": 3020,
+      "card": "intervention-16",
+      "field": {
+        "buzzword": "care",
+        "arena": "civic-protocol-economies"
+      },
+      "player": "Esben Holk",
+      "team": "commonism",
+      "score": 5,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "Played with a Trojan horse token: an extra turn on a field Capitalism holds.",
+          "The card was read aloud as \"a transitioner's wiki\", which is Transitioners' Wikileaks.",
+          "Taken the field: \"We also have civic protocol economies now.\" The die value is not clear.",
+          "The facilitator speaks of the active player's card (transcribed \"Athens\", probably Esben).",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m10",
+      "order": 10,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 3152,
+      "end_seconds": 3233,
+      "card": "intervention-09",
+      "field": {
+        "buzzword": "care",
+        "arena": "ubs"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [
+          "card"
+        ],
+        "notes": [
+          "Not read aloud. The pitch describes pop-up spaces for diverse economies, music and art, which is Futures Festivals; the field is named as universal basic care, later in the debate.",
+          "Player not set: the facilitator said player three, the lead order points to player two.",
+          "\"It was a one\" is said among overlapping talk; the die value is not clear. The move succeeded."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m11",
+      "order": 11,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 3293,
+      "end_seconds": 3350,
+      "card": "challenge-16",
+      "field": {
+        "buzzword": "care",
+        "arena": "ubs"
+      },
+      "player": "Pablo Somonte Ruano",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": 4,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.8,
+        "inferred": [],
+        "notes": [
+          "The card text is read aloud. A player says \"it was Mac and I have not done it, so it's me\".",
+          "Confirmed from the transcript at the owner's request, 2026-10-24."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m12",
+      "order": 12,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 3781,
+      "end_seconds": 3887,
+      "card": null,
+      "card_hint": "Pitch against local cooperative markets and small-scale communities; no card is named or read.",
+      "field": {
+        "buzzword": null,
+        "arena": null
+      },
+      "player": null,
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.4,
+        "inferred": [],
+        "notes": [
+          "Played with a co-optation token. The attempt failed (\"did not land\"). Field and card are not stated."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m13",
+      "order": 13,
+      "round": 6,
+      "recording": "main",
+      "start_seconds": 4057,
+      "end_seconds": 4164,
+      "card": "intervention-12",
+      "field": {
+        "buzzword": null,
+        "arena": null
+      },
+      "player": null,
+      "team": "commonism",
+      "score": 5,
+      "dice_roll": 6,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [
+          "card"
+        ],
+        "notes": [
+          "The pitch repeats the text of Planetary Boundary Monitoring; the card is not named.",
+          "The field is not stated. The pitch failed on the die despite a score of five, so Capitalism could take any free field.",
+          "Player not set."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m14",
+      "order": 14,
+      "round": 6,
+      "recording": "main",
+      "start_seconds": 4240,
+      "end_seconds": 4313,
+      "card": "challenge-22",
+      "field": {
+        "buzzword": "imagination-infrastructure",
+        "arena": "institutional-fiction"
+      },
+      "player": null,
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.7,
+        "inferred": [],
+        "notes": [
+          "The field is named (\"institutional fiction under imagination infrastructure\") and the card text is read aloud, then called the challenge.",
+          "The die is not stated; the facilitator's later remarks treat the claim as successful.",
+          "Player not set: the Capitalism lead order points to player three, but the spoken labels disagree."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m15",
+      "order": 15,
+      "round": 6,
+      "recording": "main",
+      "start_seconds": 4383,
+      "end_seconds": 4434,
+      "card": "challenge-08",
+      "field": {
+        "buzzword": "new-urbanism",
+        "arena": "urban-eco-futurism"
+      },
+      "player": null,
+      "team": "capitalism",
+      "score": null,
+      "dice_roll": null,
+      "quote": null,
+      "quote_source": null,
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.5,
+        "inferred": [],
+        "notes": [
+          "Played with a co-optation token on Urban Eco-Futurism. The card text is read aloud. Score and die are not stated, and the result is not announced before Commonism answers on the same field."
+        ]
+      }
+    },
+    {
+      "id": "matadero-medialab-2025-m16",
+      "order": 16,
+      "round": 6,
+      "recording": "main",
+      "start_seconds": 4543,
+      "end_seconds": 4640,
+      "card": "intervention-19",
+      "field": {
+        "buzzword": "new-urbanism",
+        "arena": "urban-eco-futurism"
+      },
+      "player": null,
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": "Mushrooms are people too.",
+      "quote_source": "transcript",
+      "status": "draft",
+      "provenance": {
+        "source": "descript-transcript",
+        "confidence": 0.6,
+        "inferred": [
+          "card",
+          "score"
+        ],
+        "notes": [
+          "Played with a Trojan horse token on the field Capitalism had just contested. The pitch uses \"the image of the mushroom, of the mycelium\", which is the artwork of Parallel Commons Infrastructure.",
+          "A four is announced at 01:17:37 and is taken as the score. The die and the result are not stated."
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "lightning",
+      "round": 1,
+      "field": {
+        "buzzword": "smart",
+        "arena": "algorithmic-governance"
+      },
+      "winner": "commonism",
+      "recording": "main",
+      "start_seconds": 1004,
+      "label": "Lightning round",
+      "effect": "Both teams held a foot in the field. The audience chose Commonism, which holds it."
+    },
+    {
+      "type": "wheel",
+      "after_round": 1,
+      "roll": 3,
+      "label": "Extra shared card",
+      "effect": "Capitalism draws one more shared card at random.",
+      "recording": "main",
+      "start_seconds": 1390
+    },
+    {
+      "type": "wheel",
+      "after_round": 2,
+      "roll": 5,
+      "label": "Trojan horse token",
+      "effect": "Commonism gets a Trojan horse token: an extra turn to win back a field Capitalism holds, played after both regular turns of a round.",
+      "recording": "main",
+      "start_seconds": 1722
+    },
+    {
+      "type": "wheel",
+      "after_round": 3,
+      "roll": 2,
+      "label": "Co-optation token",
+      "effect": "Capitalism gets a co-optation token, the inverse of the Trojan horse. The roll is not audible in the recording; a 2 gave this token later in the game, so it is entered as a 2.",
+      "recording": "main",
+      "start_seconds": 2253
+    },
+    {
+      "type": "lightning",
+      "round": 4,
+      "field": {
+        "buzzword": "new-urbanism",
+        "arena": "urban-eco-futurism"
+      },
+      "winner": "commonism",
+      "recording": "main",
+      "start_seconds": 2722,
+      "label": "Lightning round",
+      "effect": "Commonism won the audience vote."
+    },
+    {
+      "type": "wheel",
+      "after_round": 4,
+      "roll": 2,
+      "label": "Co-optation token",
+      "effect": "Capitalism gets another co-optation token. Commonism opens the next round.",
+      "recording": "main",
+      "start_seconds": 3114
+    },
+    {
+      "type": "lightning",
+      "round": 5,
+      "field": {
+        "buzzword": "care",
+        "arena": "ubs"
+      },
+      "winner": null,
+      "recording": "main",
+      "start_seconds": 3390,
+      "label": "Active contestation",
+      "effect": "Not called a lightning round on the recording, but the same kind of debate. It ended as a draw and both teams kept their points."
+    },
+    {
+      "type": "wheel",
+      "after_round": 5,
+      "roll": 5,
+      "label": "Trojan horse token",
+      "effect": "Commonism gets a Trojan horse token, usable from the next round, one token per round. The recording does not say so, but a 5 gave this token after round 2.",
+      "recording": "main",
+      "start_seconds": 3941
+    },
+    {
+      "type": "wheel",
+      "after_round": 6,
+      "roll": 5,
+      "label": "No change",
+      "effect": "A 5 gave a Trojan horse token earlier in the game. At the end of the last round the facilitator said it changed nothing.",
+      "recording": "main",
+      "start_seconds": 4707
+    }
+  ]
+}

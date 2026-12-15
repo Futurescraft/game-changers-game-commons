@@ -1,0 +1,97 @@
+[
+  {
+    "kind": "arena",
+    "alias": "Universal Basic Something",
+    "target": "ubs",
+    "status": "needs_review",
+    "note": "The app now shows this arena by its printed name, Universal Basic Something."
+  },
+  {
+    "kind": "arena",
+    "alias": "Doughnut Economics",
+    "target": "doughnut",
+    "status": "confirmed"
+  },
+  {
+    "kind": "arena",
+    "alias": "Platform Cooperative",
+    "target": "platform-coop",
+    "status": "confirmed"
+  },
+  {
+    "kind": "arena",
+    "alias": "Skill-Sharing Platform",
+    "target": "skill-sharing",
+    "status": "needs_review",
+    "note": "Vocabulary has 'Skill Sharing'; may be a distinct arena."
+  },
+  {
+    "kind": "arena",
+    "alias": "Self-Care",
+    "target": "self-care",
+    "status": "proposed_new"
+  },
+  {
+    "kind": "arena",
+    "alias": "Renewable Energy",
+    "target": "renewable-energy",
+    "status": "proposed_new"
+  },
+  {
+    "kind": "arena",
+    "alias": "Balanced Job Complex",
+    "target": "balanced-job-complex",
+    "status": "proposed_new"
+  },
+  {
+    "kind": "arena",
+    "alias": "DAO",
+    "target": "something-dao",
+    "status": "needs_review",
+    "note": "Printed as DAO on the 2022 board."
+  },
+  {
+    "kind": "arena",
+    "alias": "DAOs",
+    "target": "something-dao",
+    "status": "needs_review",
+    "note": "Spoken as DAOs in the 2022 session."
+  },
+  {
+    "kind": "arena",
+    "alias": "ReFi",
+    "target": "regenerative-finance",
+    "status": "needs_review",
+    "note": "Short for regenerative finance."
+  },
+  {
+    "kind": "arena",
+    "alias": "Workers' council",
+    "target": "workers-council",
+    "status": "needs_review"
+  },
+  {
+    "kind": "arena",
+    "alias": "Ride-sharing platforms",
+    "target": "ride-sharing",
+    "status": "needs_review"
+  },
+  {
+    "kind": "arena",
+    "alias": "House-sharing platform",
+    "target": "house-sharing",
+    "status": "needs_review"
+  },
+  {
+    "kind": "arena",
+    "alias": "Fab Labs",
+    "target": "fablab",
+    "status": "needs_review"
+  },
+  {
+    "kind": "arena",
+    "alias": "Ecovillages",
+    "target": "ecovillage",
+    "status": "needs_review"
+  }
+]

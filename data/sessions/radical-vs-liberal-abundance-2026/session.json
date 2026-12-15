@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "slug": "radical-vs-liberal-abundance-2026",
+  "title": "Radical vs. Liberal Abundance Edition",
+  "status": "published",
+  "date": "2026-11-01",
+  "format": "in_person",
+  "location": "Proposition Bethnal Green, London, Games Transformed 2026",
+  "blurb": "Played at Games Transformed in London with members of the Abundance team, on a board inspired by the contents of the book Radical Abundance. Team Liberal Abundance (Pekko Koskinen and Sarah Stein Lubrano) against Team Radical Abundance (Keir Milburn and a local councillor).",
+  "summary": "Played at Games Transformed 2026 at Proposition Bethnal Green in London, in front of an audience of peerticipants who scored every pitch by raised hands. The board and the cards come from the book Radical Abundance (Kai Heron, Keir Milburn and Bertie Russell, Pluto Press, 2025): four buzzwords, Development, Participatory, Abundance and Wealth, with eight fields. Team Liberal Abundance, played by Pekko Koskinen and Sarah Stein Lubrano, opened, against Team Radical Abundance, played by Keir Milburn and an anonymous local councillor. Team Radical Abundance took Decision-Making Power, Co-design and Housing and Land, and Team Liberal Abundance countered in Housing and Land. Rok Kranjc facilitated.",
+  "notes": "Moves, times and the transcript come from the platform's own record, kept with the facilitator's clock, and a transcript of the audio. They were checked against each other. One mistake in the platform's record was corrected from the recording: in Move 3 the die roll of 6 was entered as the audience score (it was 4), and the platform could not go back. It therefore treated Co-design as claimed, which forced Liberal Abundance to respond there in Move 4, and showed the claim of Move 6 under Transition. The fields in the moves are the ones the players named, and the score and field of Moves 3, 4, 6 and 9 differ from the platform's record. The die of Move 4 is not clear on the recording. The Radical Abundance player who is not Keir Milburn is a local councillor who asked not to be named, and the transcript says Councillor where it had a name. The recording is on open.audio.",
+  "book": {
+    "title": "Radical Abundance",
+    "subtitle": "How to Win a Green Democratic Future",
+    "authors": [
+      "Kai Heron",
+      "Keir Milburn",
+      "Bertie Russell"
+    ],
+    "publisher": "Pluto Press",
+    "year": 2025,
+    "url": "https://www.plutobooks.com/product/radical-abundance",
+    "cover": "assets/reference/radical-abundance-cover.jpg"
+  },
+  "board": {
+    "size_wedges": 4,
+    "wedges": [
+      {
+        "buzzword": "development",
+        "arenas": [
+          "transition",
+          "housing-and-land"
+        ]
+      },
+      {
+        "buzzword": "participatory",
+        "arenas": [
+          "co-design",
+          "decision-making-power"
+        ]
+      },
+      {
+        "buzzword": "abundance",
+        "arenas": [
+          "de-risking",
+          "growth"
+        ]
+      },
+      {
+        "buzzword": "wealth",
+        "arenas": [
+          "cwb",
+          "social-values"
+        ]
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "liberal-abundance",
+      "name": "Liberal Abundance",
+      "players": [
+        {
+          "name": "Pekko Koskinen",
+          "aliases": [
+            "Pekko"
+          ]
+        },
+        {
+          "name": "Sarah Stein Lubrano",
+          "aliases": [
+            "Sarah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radical-abundance",
+      "name": "Radical Abundance",
+      "players": [
+        {
+          "name": "Keir Milburn",
+          "aliases": [
+            "Keir"
+          ]
+        },
+        {
+          "name": "Anonymous local councillor",
+          "aliases": []
+        }
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "main",
+      "platform": "funkwhale",
+      "url": "https://open.audio/library/tracks/527680/",
+      "video_id": "f4c30793-be80-49b1-bc30-00166c5e099b",
+      "offset_seconds": 0,
+      "transcript": "transcript.vtt"
+    }
+  ],
+  "assets": {
+    "event_image": "event.jpg"
+  },
+  "links": {
+    "event": "https://www.gamestransformed.org/"
+  },
+  "provenance": {
+    "tool": "gc-session init, corrected by hand",
+    "sources": [
+      "the platform's session record (facilitator's clock), 1 November 2026",
+      "Game-Changers-London-Transcript.docx and Game-Changers-London-Captions.srt, from the recording"
+    ],
+    "note": "Move times count from the start of the recording."
+  },
+  "credits": "Facilitated by Rok Kranjc. Played at Games Transformed 2026. The new cards of the edition were created and selected with Keir Milburn and Bertie Russell of the Abundance team. Cover photograph by Nika Mahnič."
+}

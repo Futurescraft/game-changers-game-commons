@@ -1,0 +1,4529 @@
+[
+  {
+    "id": "challenge-02",
+    "type": "challenge",
+    "title": "Consumer Behaviour Framing",
+    "text": "Environmental action is being framed exclusively as an issue of consumer behaviour change.",
+    "tags": [
+      "consumerism",
+      "behavioural economics",
+      "policy",
+      "ideology",
+      "media"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "'Weak' or 'Strong' Sustainable Consumption? Efficiency, Degrowth, and the 10 Year Framework of Programmes",
+        "url": "https://journals.sagepub.com/doi/10.1068/c12279",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-02.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-03",
+    "type": "challenge",
+    "title": "Bullshit Job Exhaustion",
+    "text": "Having a \"bullshit job\" and working for hours on end leaves little time to seek out, connect or engage.",
+    "tags": [
+      "labour",
+      "burnout",
+      "alienation",
+      "economy",
+      "neoliberalism"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "On the Phenomenon of Bullshit Jobs: A Work Rant",
+        "url": "https://davidgraeber.org/wp-content/uploads/2013-On-the-phenomenon-of-bullshit-jobs-A-work-rant.pdf",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-03.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-04",
+    "type": "challenge",
+    "title": "Homo Economicus Myth",
+    "text": "Homo economicus: never-ending stories about humans as self-interested gain-maximisers.",
+    "tags": [
+      "ideology",
+      "economy",
+      "behavioural economics",
+      "neoliberalism"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Homo cooperans",
+        "url": "https://dspace.library.uu.nl/handle/1874/349372",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-04.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-05",
+    "type": "challenge",
+    "title": "Fragmented Local Movements",
+    "text": "Marginalised local initiatives are having a hard time connecting to broader social change movements.",
+    "tags": [
+      "activism",
+      "coordination",
+      "community",
+      "governance",
+      "systems-thinking"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Time to ignite the power of translocal social movements",
+        "url": "https://www.thebrokeronline.eu/time-to-ignite-the-power-of-translocal-social-movements-d22/",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-05.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-06",
+    "type": "challenge",
+    "title": "Innovation Lockout",
+    "text": "Lack of deregulated spaces for inclusive innovation and testing of community-led economies.",
+    "tags": [
+      "innovation",
+      "institutions",
+      "policy",
+      "economy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Buiksloterham",
+        "url": "https://www.metabolic.nl/projects/circular-buiksloterham/",
+        "type": "other"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-06.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-07",
+    "type": "challenge",
+    "title": "Localism Trap",
+    "text": "People are too focused on local resilience rather than systemic drivers of global change.",
+    "tags": [
+      "community",
+      "systems-thinking",
+      "governance",
+      "economy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Recognizing the dark side of sustainability transitions",
+        "url": "https://ideas.repec.org/a/spr/jenvss/v13y2023i2d10.1007_s13412-023-00813-0.html",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-07.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-08",
+    "type": "challenge",
+    "title": "Technological Solutionism",
+    "text": "Technological solutionism for all kinds of social and environmental problems is proving very resilient.",
+    "tags": [
+      "technology",
+      "innovation",
+      "ideology",
+      "neoliberalism"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Techno-Utopianism, Counterfeit and Real",
+        "url": "https://c4ss.org/content/43515",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-08.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-09",
+    "type": "challenge",
+    "title": "Growth Lock-In",
+    "text": "Sustainability policy is dominated by a one-way future consisting only of growth.",
+    "tags": [
+      "growth",
+      "economy",
+      "policy",
+      "neoliberalism",
+      "sustainability"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Degrowth: A Vocabulary for a New Era",
+        "url": "https://vocabulary.degrowth.org/",
+        "type": "book"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-09.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-10",
+    "type": "challenge",
+    "title": "Design Elite Capture",
+    "text": "Capture of innovation space by \"design elites\" with stakes vested in the status quo.",
+    "tags": [
+      "elitism",
+      "innovation",
+      "institutions",
+      "technology"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "MICHIEL DE LANGE: Strengthening public values through collaborative citymaking",
+        "url": "https://www.sharedcities.eu/material/michiel-de-lange_interview/index.html",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-10.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-11",
+    "type": "challenge",
+    "title": "Democratic Exclusion",
+    "text": "Future generations and non-humans are excluded from established political processes.",
+    "tags": [
+      "democracy",
+      "institutions",
+      "inequality",
+      "policy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-11.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-12",
+    "type": "challenge",
+    "title": "Reality Fragmentation",
+    "text": "Fake news, alternative facts and social media conspiracies lead to a fracturing of reality.",
+    "tags": [
+      "media",
+      "misinformation",
+      "ideology",
+      "technology"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-12.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-13",
+    "type": "challenge",
+    "title": "Institutional Fragmentation",
+    "text": "Institutional fragmentation: there is no synergistic multi-sectoral regulatory framework in sight.",
+    "tags": [
+      "institutions",
+      "governance",
+      "policy",
+      "coordination"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-13.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-14",
+    "type": "challenge",
+    "title": "Short-Termism",
+    "text": "Short-termism of electoral cycles is not conducive to sustained long-term visioning and planning.",
+    "tags": [
+      "policy",
+      "governance",
+      "economy",
+      "sustainability"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-14.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-15",
+    "type": "challenge",
+    "title": "Corporate Influence",
+    "text": "Lobbying power and media sway of \"too-big-to-fail\" companies and transnational conglomerates.",
+    "tags": [
+      "corporations",
+      "policy",
+      "institutions",
+      "economy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-15.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-16",
+    "type": "challenge",
+    "title": "NGO Patchwork",
+    "text": "NGOs are so good at patching market inadequacies that systemic change seems almost unnecessary.",
+    "tags": [
+      "activism",
+      "coordination",
+      "community",
+      "institutions"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-16.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-17",
+    "type": "challenge",
+    "title": "Dystopian Futures",
+    "text": "Public images of the future are bombarded by dystopias and survivalist apocalypses.",
+    "tags": [
+      "dystopia",
+      "futures",
+      "technology",
+      "ideology"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-17.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-18",
+    "type": "challenge",
+    "title": "Governance Discontent",
+    "text": "General displeasure with governance, stemming partly from economic inequality, leads to cascades of protest votes, creating a wave of dysfunctional nations.",
+    "tags": [
+      "governance",
+      "democracy",
+      "economy",
+      "inequality",
+      "policy"
+    ],
+    "author": "Pekko Koskinen",
+    "origin_edition": "From Commons to NFTs Edition",
+    "sources": [],
+    "source_note": "event-based player submission",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-18.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-20",
+    "type": "challenge",
+    "title": "Analytical Vocabulary Gap",
+    "text": "The virtualisation of a growing number of economic activities signals a control crisis in the making, one for which we lack an analytical vocabulary.",
+    "tags": [
+      "technology",
+      "economy",
+      "governance",
+      "systems-thinking",
+      "innovation"
+    ],
+    "author": "Jaromil",
+    "origin_edition": "From Commons to NFTs Edition",
+    "sources": [
+      {
+        "title": "The Real Crypto Movement",
+        "url": "https://www.makery.info/en/2022/04/30/english-the-real-crypto-movement/",
+        "type": "article"
+      }
+    ],
+    "source_note": "From Commons to NFTs book (Aksioma, 2022)",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-20.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-21",
+    "type": "challenge",
+    "title": "Commons Imaginary Critique",
+    "text": "Philosophers, lawyers and economists in the West have engaged in a kind of intellectual willing-into-existence of an outside of capital that might exist elsewhere. This cosmology of the commons has always felt constructed and abstract, never full.",
+    "tags": [
+      "commons",
+      "ideology",
+      "institutions",
+      "systems-thinking",
+      "community"
+    ],
+    "author": "Jaya Klara Brekke",
+    "origin_edition": "From Commons to NFTs Edition",
+    "sources": [
+      {
+        "title": "It is getting harder to have fun while staying poor",
+        "url": "https://www.makery.info/en/2022/06/30/il-est-de-plus-en-plus-difficile-de-samuser-en-etant-pauvre/",
+        "type": "article"
+      }
+    ],
+    "source_note": "From Commons to NFTs book (Aksioma, 2022)",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-21.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-22",
+    "type": "challenge",
+    "title": "Open Source Burnout",
+    "text": "Free and open source technologies lead to massive self-exploitation of developers.",
+    "tags": [
+      "technology",
+      "labour",
+      "commons",
+      "burnout",
+      "economy"
+    ],
+    "author": "Joram Schwartzmann",
+    "origin_edition": "panke.gallery Edition",
+    "sources": [],
+    "source_note": "event-based online submission",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-22.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-23",
+    "type": "challenge",
+    "title": "Democratic Stagnation",
+    "text": "Western so-called democracies have embraced representative democracy as a given and have not invested in innovating governance capabilities.",
+    "tags": [
+      "democracy",
+      "governance",
+      "policy",
+      "innovation",
+      "institutions"
+    ],
+    "author": "Erdemmino",
+    "origin_edition": "panke.gallery Edition",
+    "sources": [],
+    "source_note": "event-based online submission",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-23.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-24",
+    "type": "challenge",
+    "title": "Self-Optimisation Culture",
+    "text": "Change-makers have ceased seeking political change at large, but instead pursue a triple bottom line or focus on personal growth.",
+    "tags": [
+      "labour",
+      "activism",
+      "neoliberalism",
+      "ideology",
+      "consumerism"
+    ],
+    "author": "Erdemmino",
+    "origin_edition": "panke.gallery Edition",
+    "sources": [],
+    "source_note": "event-based online submission",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-24.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-26",
+    "type": "challenge",
+    "title": "Connected World Peace Narrative",
+    "text": "The connected world as a vector for peace.",
+    "tags": [
+      "technology",
+      "futures",
+      "utopianism",
+      "coordination",
+      "community"
+    ],
+    "author": "fuckgoogleaskmeanything (IG)",
+    "origin_edition": "panke.gallery Edition",
+    "sources": [],
+    "source_note": "event-based online submission",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Challenge/CARDS_CHALLENGE-26.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-02",
+    "type": "intervention",
+    "title": "Anticipedia Futures Library",
+    "text": "Anticipedia: a library of capitalist and post-capitalist visions of the future from around the world.",
+    "tags": [
+      "futures",
+      "knowledge",
+      "commons",
+      "culture"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Open Futures Library",
+        "url": "https://actionforesight.net/open-futures-library/",
+        "type": "other"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-02.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-03",
+    "type": "intervention",
+    "title": "AR/VR Future Pre-Experiences",
+    "text": "AR/VR movement bringing to life pre-experiences of real-utopian possibilities in the here-and-now.",
+    "tags": [
+      "technology",
+      "futures",
+      "experimentation",
+      "culture"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Glimpse: Utopian Fiction Could Help Us Unlock the Bright Future We Never Imagined",
+        "url": "https://futurism.com/glimpse-utopia-dystopia-science-fiction",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-03.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-04",
+    "type": "intervention",
+    "title": "Open Innovation Crowdfunding",
+    "text": "A crowdfunding platform for radical open source innovation and e-participatory budgeting.",
+    "tags": [
+      "economy",
+      "technology",
+      "commons",
+      "governance"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "E-Participatory Budgeting: E-Democracy from Theory to Success?",
+        "url": "https://www.agora-parl.org/resources/library/e-participatory-budgeting-e-democracy-theory-success",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-04.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-05",
+    "type": "intervention",
+    "title": "Citizen Science Mapping",
+    "text": "Citizen science project mapping social and ecological initiatives, their ambitions and challenges.",
+    "tags": [
+      "science",
+      "community",
+      "data",
+      "commons"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Collaboratively mapping alternative economies",
+        "url": "https://wiki.p2pfoundation.net/Mutualizing_Urban_Provisioning_Systems",
+        "type": "other"
+      },
+      {
+        "title": "Atlas of Utopias",
+        "url": "https://transformativecities.org/atlas-of-utopias/",
+        "type": "other"
+      },
+      {
+        "title": "Seeds of Good Anthropocenes",
+        "url": "https://goodanthropocenes.net/",
+        "type": "other"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-05.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-06",
+    "type": "intervention",
+    "title": "Collaboration Camp",
+    "text": "Collaboration camp fostering synergies between grassroots initiatives and municipal government.",
+    "tags": [
+      "governance",
+      "community",
+      "experimentation",
+      "policy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Co-City Bologna",
+        "url": "https://www.opendemocracy.net/democraciaabierta/mara-balestrini-valeria-righi/citizenship-and-democratic-production",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-06.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-07",
+    "type": "intervention",
+    "title": "Futures Town Halls",
+    "text": "Establish a tradition of town-hall style meetings for futures visioning and deliberative democracy.",
+    "tags": [
+      "democracy",
+      "governance",
+      "community",
+      "futures"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Foresight in a Network Era: Peer-producing Alternative Futures",
+        "url": "https://jfsdigital.org/articles-and-essays/2012-2/vol-17-no-1-september-2012/article/foresight-in-a-network-era-peer-producing-alternative-futures/",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-07.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-08",
+    "type": "intervention",
+    "title": "Translocal Solidarity Network",
+    "text": "Establish a translocal solidarity network of initiatives from around the world, relevant to yours.",
+    "tags": [
+      "community",
+      "commons",
+      "network",
+      "activism"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Time to ignite the power of translocal social movements",
+        "url": "https://www.thebrokeronline.eu/time-to-ignite-the-power-of-translocal-social-movements-d22/",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-08.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-09",
+    "type": "intervention",
+    "title": "Futures Festivals",
+    "text": "Futures Festivals: pop-up spaces where diverse economic practices are co-created and performed.",
+    "tags": [
+      "culture",
+      "economy",
+      "experimentation",
+      "community"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Feminist Futures Festival",
+        "url": "https://www.tndm.pt/en/calendar/feminist-futures-festival/",
+        "type": "other"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-09.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-10",
+    "type": "intervention",
+    "title": "Game Democracy",
+    "text": "Game design initiative promoting critical public engagement with diverse alternative economies.",
+    "tags": [
+      "culture",
+      "economy",
+      "experimentation",
+      "democracy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Le Grand Jeu",
+        "url": "https://chamberofcommons.waag.org/games/le-grand-jeu/",
+        "type": "other"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-10.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-11",
+    "type": "intervention",
+    "title": "Guerilla Theatre",
+    "text": "Guerilla theatre group performing radical alternatives to alienated neoliberal societies on city streets.",
+    "tags": [
+      "culture",
+      "activism",
+      "art",
+      "community"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Theatre of the Oppressed",
+        "url": "https://imaginaction.org/media/our-methods/theatre-of-the-oppressed-2/",
+        "type": "other"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-11.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-12",
+    "type": "intervention",
+    "title": "Planetary Boundary Monitoring",
+    "text": "Invent new ways to define, assess or monitor transformations within planetary boundaries.",
+    "tags": [
+      "science",
+      "ecology",
+      "data",
+      "governance"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Doughnut Economics by Kate Raworth",
+        "url": "https://www.penguin.co.uk/books/429710/doughnut-economics-by-kate-raworth/9781847941398",
+        "type": "book"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-12.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-13",
+    "type": "intervention",
+    "title": "Scientific Open Letter",
+    "text": "Open letter signed by hundreds of scientists pointing the way to a post-capitalist transformation.",
+    "tags": [
+      "science",
+      "policy",
+      "activism",
+      "economy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Post-Growth Open Letter to EU institutions signed by over 200 scientists: \"Europe, It's Time to End the Growth Dependency\"",
+        "url": "https://degrowth.org/2018/09/06/post-growth-open-letter/",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-13.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-14",
+    "type": "intervention",
+    "title": "Post-Capitalist Sci-Fi",
+    "text": "You and Kim Stanley Robinson write the best post-capitalist fiction novel ever.",
+    "tags": [
+      "culture",
+      "futures",
+      "literature",
+      "imagination"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "New York 2140",
+        "url": "https://www.kimstanleyrobinson.info/content/new-york-2140",
+        "type": "book"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-14.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-15",
+    "type": "intervention",
+    "title": "Alternative Climate Negotiations",
+    "text": "You present alternatives to neoliberal policies at discussion tables at the next climate negotiations.",
+    "tags": [
+      "policy",
+      "climate",
+      "governance",
+      "activism"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Post-Growth 2018 Conference in Brussels",
+        "url": "https://www.postgrowth2018.eu/why/",
+        "type": "other"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-15.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-16",
+    "type": "intervention",
+    "title": "Transitioners' Wikileaks",
+    "text": "A Transitioners' Wikileaks exposes the underbelly of behind-the-scenes affairs.",
+    "tags": [
+      "governance",
+      "transparency",
+      "activism",
+      "media"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "WikiLeaks cables reveal how US manipulated climate accord",
+        "url": "https://www.theguardian.com/environment/2010/dec/03/wikileaks-us-manipulated-climate-accord",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-16.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-17",
+    "type": "intervention",
+    "title": "Parliament Direct Action",
+    "text": "You team up with Extinction Rebellion, glueing your nude selves onto the parliament building.",
+    "tags": [
+      "activism",
+      "climate",
+      "direct action",
+      "politics"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [
+      {
+        "title": "Extinction Rebellion protesters dressed as canaries glue themselves to Walkie Talkie building entrance in central London",
+        "url": "https://www.thesun.co.uk/news/10129635/extinction-rebellion-london-walkie-talkie/",
+        "type": "article"
+      }
+    ],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-17.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-18",
+    "type": "intervention",
+    "title": "Commons Hackathon",
+    "text": "Hackathon: a cross-disciplinary platform where members exchange ideas and develop projects.",
+    "tags": [
+      "technology",
+      "commons",
+      "experimentation",
+      "community"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-18.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-19",
+    "type": "intervention",
+    "title": "Parallel Commons Infrastructure",
+    "text": "A structure parallel to or a parasite of the economy/governance that people can opt into and that activates with a sufficient number of participants.",
+    "tags": [
+      "commons",
+      "governance",
+      "economy",
+      "experimentation"
+    ],
+    "author": "Pekko Koskinen",
+    "origin_edition": "From Commons to NFTs Edition",
+    "sources": [
+      {
+        "title": "event-based player submission",
+        "url": null,
+        "type": "other"
+      }
+    ],
+    "source_note": "event-based player submission",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-19.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-20",
+    "type": "intervention",
+    "title": "Bioregional Network",
+    "text": "An emerging network of ecovillages and hubs establishing bioregional food networks, thus reaching millions of people and infusing them with the spirit of the commons.",
+    "tags": [
+      "commons",
+      "ecology",
+      "community",
+      "economy"
+    ],
+    "author": "Felix Fritsch",
+    "origin_edition": "From Commons to NFTs Edition",
+    "sources": [
+      {
+        "title": "event-based player submission",
+        "url": null,
+        "type": "other"
+      }
+    ],
+    "source_note": "event-based player submission",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-20.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-22",
+    "type": "intervention",
+    "title": "Crypto Commons Funding",
+    "text": "While it might still be \"easier to imagine the end of the world than the end of capitalism\", crypto tokens and NFTs make it just a little bit easier to tap the end of capitalism for those funds you will need in order to build new worlds.",
+    "tags": [
+      "crypto",
+      "economy",
+      "technology",
+      "commons"
+    ],
+    "author": "Jaya Klara Brekke",
+    "origin_edition": "From Commons to NFTs Edition",
+    "sources": [
+      {
+        "title": "It is getting harder to have fun while staying poor",
+        "url": "https://www.makery.info/en/2022/06/30/il-est-de-plus-en-plus-difficile-de-samuser-en-etant-pauvre/",
+        "type": "article"
+      }
+    ],
+    "source_note": "From Commons to NFTs book (Aksioma, 2022)",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-22.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-24",
+    "type": "intervention",
+    "title": "Institutional Trojan Horse",
+    "text": "You utilise cultural institutions to shield yourselves behind the motto of \"it's just art\" while proceeding to experiment with real applications for postcapitalist economic infrastructure and social coordination.",
+    "tags": [
+      "art",
+      "experimentation",
+      "economy",
+      "commons"
+    ],
+    "author": "Pablo Somonte Ruano",
+    "origin_edition": "Commons Hub Edition",
+    "sources": [],
+    "source_note": "Best card idea winner for Commons Hub Edition",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-24.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-25",
+    "type": "intervention",
+    "title": "Local Sharing Networks",
+    "text": "Communities spontaneously develop local cooperation by sharing goods and services outside of financial systems.",
+    "tags": [
+      "community",
+      "commons",
+      "economy",
+      "cooperation"
+    ],
+    "author": "Joram Schwartzmann",
+    "origin_edition": "Panke Gallery Edition",
+    "sources": [],
+    "source_note": "Online submission for panke.gallery Edition",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-25.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "intervention-26",
+    "type": "intervention",
+    "title": "Viral Protest Song",
+    "text": "You write a viral song about bringing down the patriarchy that is played at the president's inauguration.",
+    "tags": [
+      "culture",
+      "activism",
+      "media",
+      "feminism"
+    ],
+    "author": "Joram Schwartzmann",
+    "origin_edition": "Panke Gallery Edition",
+    "sources": [],
+    "source_note": "Online submission for panke.gallery Edition",
+    "in_game_effect": null,
+    "artworks": [
+      {
+        "image": "assets/cards/Intervention/CARDS_INTERVENTION-26.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-02",
+    "type": "wildcard",
+    "title": "Solar Flare Blackout",
+    "text": "Solar flare: all internet and telecommunication infrastructure is fried.",
+    "tags": [
+      "technology",
+      "infrastructure",
+      "crisis",
+      "communications",
+      "blackout"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": "For the next 3 rounds, all teams must build their stories without collaboration.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-02.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-03",
+    "type": "wildcard",
+    "title": "Infrastructure Collapse",
+    "text": "Integral tech infrastructure crumbles under lack of maintenance by unpaid developers and brings down all chat communication.",
+    "tags": [
+      "technology",
+      "infrastructure",
+      "labour",
+      "crisis",
+      "communications"
+    ],
+    "author": "Joram Schwartzmann",
+    "origin_edition": "Panke Gallery Edition",
+    "sources": [],
+    "source_note": "Online submission for panke.gallery Edition",
+    "in_game_effect": "For the next 2 rounds, the team that drew this card loses 20 seconds from its storytelling timer.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-03.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-04",
+    "type": "wildcard",
+    "title": "Discord Outage",
+    "text": "Discord servers are down. Activists need time to switch to another (open source) communication tool.",
+    "tags": [
+      "technology",
+      "activism",
+      "communications",
+      "open-source",
+      "disruption"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": "For the next round, the transformation team must build its story without collaboration.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-04.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-05",
+    "type": "wildcard",
+    "title": "Alien Supply Coup",
+    "text": "The aliens have finally unmasked themselves and taken over the world's strategic supplies by force.",
+    "tags": [
+      "futures",
+      "crisis",
+      "resources",
+      "speculation",
+      "supply chains"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": "For the next 2 rounds, choose one project field. Both teams get -1 to their average score there.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-05.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-06",
+    "type": "wildcard",
+    "title": "Oligarchy Complete",
+    "text": "Oligarchy complete. Envisioning futures is now an outlawed activity.",
+    "tags": [
+      "governance",
+      "oligarchy",
+      "repression",
+      "futures",
+      "authoritarianism"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": "For the next 2 rounds, the transformation team may not play cards on one chosen project field.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-06.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-07",
+    "type": "wildcard",
+    "title": "Homo Technicus",
+    "text": "Homo Technicus: a new promising genus spawned by the advent of free markets.",
+    "tags": [
+      "technology",
+      "economy",
+      "futures",
+      "ideology",
+      "posthuman"
+    ],
+    "author": "fuckgoogleaskmeanything (IG)",
+    "origin_edition": "Panke Gallery Edition",
+    "sources": [],
+    "source_note": "Online submission for panke.gallery Edition",
+    "in_game_effect": "For the next 2 rounds, tech-related interventions and challenges get +1 to their average score.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-07.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-08",
+    "type": "wildcard",
+    "title": "Mass Youth Uprising",
+    "text": "For months on end, a lone girl protests in front of the national parliament. This year, she is joined by millions. Apparently they are not stopping.",
+    "tags": [
+      "activism",
+      "youth",
+      "democracy",
+      "uprising",
+      "climate"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": "For the next 2 rounds, the transformation team gains 20 extra seconds of storytelling time.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-08.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-09",
+    "type": "wildcard",
+    "title": "Rights of Nature Breakthrough",
+    "text": "The Rights of Nature have received a substantial boost in legislation, resulting in profound ripple effects.",
+    "tags": [
+      "ecology",
+      "law",
+      "governance",
+      "rights",
+      "policy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "sources": [],
+    "source_note": null,
+    "in_game_effect": "For the next 2 rounds, ecology-related interventions may not be co-opted or challenged.",
+    "artworks": [
+      {
+        "image": "assets/cards/Wildcard/CARDS_WILDCARD-09.png",
+        "artist": null,
+        "kind": "placeholder"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "challenge-27",
+    "type": "challenge",
+    "title": "Make-or-Break Scale",
+    "text": "While there are many grassroots projects, there is always a make-or-break moment when it comes to scale, and most of the time, they break.",
+    "tags": [
+      "community",
+      "commons",
+      "coordination",
+      "activism"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Matadero Medialab Edition",
+    "sources": [],
+    "source_note": "Written by hand for the Pocas team at Matadero Medialab (LAB 4 Weird Futures, Madrid, November 2025).",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "challenge-28",
+    "type": "challenge",
+    "title": "Cohort Psyop",
+    "text": "Psyop breaks up the cohort. What even is real anymore?",
+    "tags": [
+      "misinformation",
+      "knowledge",
+      "media",
+      "ideology"
+    ],
+    "author": "Esben Holk (KTown team)",
+    "origin_edition": "Matadero Medialab Edition",
+    "sources": [],
+    "source_note": "Written by hand at Matadero Medialab (LAB 4 Weird Futures, Madrid, November 2025) by the KTown team, Future Epistemologies in Intelogenesis, with Esben Holk leading the effort.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "intervention-27",
+    "type": "intervention",
+    "title": "Alternative Economies LARP",
+    "text": "A LARP that lets people rehearse alternative economies, spreading post-capitalist literacy and organising capacity.",
+    "tags": [
+      "experimentation",
+      "culture",
+      "commons",
+      "imagination"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Matadero Medialab Edition",
+    "sources": [],
+    "source_note": "Written by hand for the Pocas team at Matadero Medialab (LAB 4 Weird Futures, Madrid, November 2025).",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "intervention-28",
+    "type": "intervention",
+    "title": "Plastikov v2 Workshop",
+    "text": "Print Plastikov v2 workshop.",
+    "tags": [
+      "technology",
+      "open-source",
+      "direct action",
+      "art"
+    ],
+    "author": "Esben Holk (KTown team)",
+    "origin_edition": "Matadero Medialab Edition",
+    "sources": [],
+    "source_note": "Written by hand at Matadero Medialab (LAB 4 Weird Futures, Madrid, November 2025) by the KTown team, Future Epistemologies in Intelogenesis, with Esben Holk leading the effort. The card carries a drawing of a plastic Kalashnikov.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-10",
+    "type": "wildcard",
+    "title": "Epstein Files",
+    "text": "Release the Epstein files!!!!",
+    "tags": [
+      "transparency",
+      "elitism",
+      "politics",
+      "media"
+    ],
+    "author": "Esben Holk (KTown team)",
+    "origin_edition": "Matadero Medialab Edition",
+    "sources": [],
+    "source_note": "Written by hand at Matadero Medialab (LAB 4 Weird Futures, Madrid, November 2025) by the KTown team, Future Epistemologies in Intelogenesis, with Esben Holk leading the effort.",
+    "in_game_effect": "Once, the team that drew this card looks at one opponent's hand.",
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "wildcard-11",
+    "type": "wildcard",
+    "title": "Total Predictability",
+    "text": "There is so much data collected that each person becomes fully predictable from birth to death.",
+    "tags": [
+      "data",
+      "technology",
+      "dystopia"
+    ],
+    "author": "Mark Cinkevich (Navigating Militarized Urban Futures team)",
+    "origin_edition": "Matadero Medialab Edition",
+    "sources": [],
+    "source_note": "Written by hand at Matadero Medialab (LAB 4 Weird Futures, Madrid, November 2025) for the team Navigating Militarized Urban Futures. The author is believed to be Mark Cinkevich, to be confirmed.",
+    "in_game_effect": "Held. Once, after the other team has chosen a card and a field, the team that drew this card may make them tell the story of the same card on a different field of its choosing.",
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c01",
+    "type": "challenge",
+    "title": "Uninsurable Start",
+    "text": "Your shared service cannot start until someone works out how to insure it.",
+    "tags": [
+      "sharing",
+      "economy",
+      "cooperation",
+      "governance"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “Personal contact crucial for the success of car sharing in the neighborhood” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c02",
+    "type": "challenge",
+    "title": "Growing Apart",
+    "text": "As an initiative grows, members risk losing the personal relationships that let them work things out informally.",
+    "tags": [
+      "community",
+      "coordination",
+      "governance",
+      "commons"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “Personal contact crucial for the success of car sharing in the neighborhood” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c05",
+    "type": "challenge",
+    "title": "The Bank Says No",
+    "text": "A bank turns away your cooperative because it finds the structure too complicated.",
+    "tags": [
+      "economy",
+      "institutions",
+      "law",
+      "governance"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “People come for the shared car, but they stay because it is sociable” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i01",
+    "type": "intervention",
+    "title": "Small Circles",
+    "text": "Manage shared resources in small groups whose members know one another and agree their use through direct conversation.",
+    "tags": [
+      "community",
+      "commons",
+      "cooperation",
+      "governance"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “Personal contact crucial for the success of car sharing in the neighborhood” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i04",
+    "type": "intervention",
+    "title": "A Network That Helps You Start",
+    "text": "Ask an experienced cooperative network to help new groups with the practical and administrative work of getting started.",
+    "tags": [
+      "community",
+      "coordination",
+      "institutions",
+      "cooperation"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “People come for the shared car, but they stay because it is sociable” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i06",
+    "type": "intervention",
+    "title": "A Test-Drive Day",
+    "text": "Let people try a shared service at a relaxed neighbourhood event, with refreshments and time to meet.",
+    "tags": [
+      "community",
+      "experimentation",
+      "sharing"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “People come for the shared car, but they stay because it is sociable” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n19",
+    "type": "challenge",
+    "title": "Free Work Expected",
+    "text": "Your project asks people to join in and learn. They expect you to do the work for them.",
+    "tags": [
+      "labour",
+      "community",
+      "commons",
+      "economy"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with the managers of a community DIY repair workshop, Rotterdam (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c12",
+    "type": "challenge",
+    "title": "Routines Locked In",
+    "text": "Daily routines are hard to change when available services, infrastructure and time keep old habits in place.",
+    "tags": [
+      "infrastructure",
+      "behavioural economics",
+      "technology",
+      "policy"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "“Conceptualizing consumption: from theoretical turns towards practical” (review), pp. 3–4",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c13",
+    "type": "challenge",
+    "title": "The Costly Green Option",
+    "text": "The greener option costs more, adding pressure to households already struggling to make ends meet.",
+    "tags": [
+      "inequality",
+      "economy",
+      "climate",
+      "policy"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "“Conceptualizing consumption: from theoretical turns towards practical” (review), p. 7",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i10",
+    "type": "intervention",
+    "title": "Repair Together",
+    "text": "Open a workshop with shared tools where people learn to repair things together.",
+    "tags": [
+      "community",
+      "commons",
+      "experimentation",
+      "ecology"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “Learn to repair together in the DIY workshop in Rotterdam-North” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i20",
+    "type": "intervention",
+    "title": "Alternatives Before Penalties",
+    "text": "Pair measures that discourage polluting activities with practical alternatives people can actually use.",
+    "tags": [
+      "policy",
+      "climate",
+      "technology",
+      "sustainability"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "“Conceptualizing consumption: from theoretical turns towards practical” (review), p. 8, summarising KiM (2024)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c08",
+    "type": "challenge",
+    "title": "More In Than Out",
+    "text": "Your project accepts all donated goods. More arrives than leaves, but you do not want to throw anything away.",
+    "tags": [
+      "resources",
+      "community",
+      "economy",
+      "commons"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “Using radical kindness for a more circular neighborhood” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n20",
+    "type": "challenge",
+    "title": "Unpaid Organising Time",
+    "text": "Running a neighbourhood service takes unpaid organising time that people with jobs and care responsibilities do not always have.",
+    "tags": [
+      "labour",
+      "community",
+      "economy",
+      "governance"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with an organiser of a giveaway shop (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i13",
+    "type": "intervention",
+    "title": "Radical Kindness",
+    "text": "Welcome everyone and invite them to contribute. Talk through problems directly, without judging the people involved.",
+    "tags": [
+      "community",
+      "commons",
+      "cooperation",
+      "governance"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with an organiser of a giveaway shop (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i43",
+    "type": "intervention",
+    "title": "Surplus Finds a Home",
+    "text": "Arrange for materials one project cannot use to reach another that can put them to work.",
+    "tags": [
+      "community",
+      "commons",
+      "resources",
+      "coordination"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with the managers of a community DIY repair workshop, Rotterdam (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n01",
+    "type": "challenge",
+    "title": "Forms You Cannot Read",
+    "text": "Flood aid is available, but forms use a language some residents cannot read and digital services they struggle to use.",
+    "tags": [
+      "crisis",
+      "inequality",
+      "communications",
+      "technology"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, p. 40, case 1: recovery after the Limburg floods",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n02",
+    "type": "intervention",
+    "title": "Help Matched to Need",
+    "text": "Match recovery support to what each household needs, rather than giving everyone the same help.",
+    "tags": [
+      "governance",
+      "community",
+      "inequality",
+      "crisis"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, p. 40, case 1: rehousing and compensating displaced households",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n04",
+    "type": "intervention",
+    "title": "Map Risk and Disadvantage",
+    "text": "Map climate risks alongside income and other disadvantages, then invest more where high risk and low resources overlap.",
+    "tags": [
+      "climate",
+      "inequality",
+      "data",
+      "policy"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, pp. 44–45, case 2: combining climate data with social indicators",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n22",
+    "type": "challenge",
+    "title": "Shared Roof, Shared Veto",
+    "text": "You want to change a shared building, but need agreement from others, even to install solar panels.",
+    "tags": [
+      "cooperation",
+      "governance",
+      "technology",
+      "commons"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n23",
+    "type": "intervention",
+    "title": "Solar for the Roofless",
+    "text": "Let people without a suitable roof invest together in solar panels on a school or sports hall.",
+    "tags": [
+      "technology",
+      "commons",
+      "cooperation",
+      "inequality"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n24",
+    "type": "intervention",
+    "title": "One Member, One Vote",
+    "text": "Give every cooperative member an equal vote, whether they have invested a little money or a lot.",
+    "tags": [
+      "cooperation",
+      "democracy",
+      "governance",
+      "commons"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c06",
+    "type": "challenge",
+    "title": "Space Promised, Not Given",
+    "text": "The council promises space for your project, but most of it is still unavailable.",
+    "tags": [
+      "community",
+      "governance",
+      "resources",
+      "policy"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with an organiser of a neighbourhood car-sharing group, Rotterdam (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n03",
+    "type": "challenge",
+    "title": "Advice You Cannot Follow",
+    "text": "Extreme-weather advice is hard to follow without enough money, suitable housing or flexibility at work.",
+    "tags": [
+      "climate",
+      "inequality",
+      "labour",
+      "policy"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, p. 44, case 2: lessons from the Rotterdam climate justice wheel",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i07",
+    "type": "intervention",
+    "title": "Parking Space to Rain Garden",
+    "text": "Use space freed by sharing for another local need, such as gardens that collect rainwater on former parking spaces.",
+    "tags": [
+      "ecology",
+      "community",
+      "sharing",
+      "infrastructure"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Published interview article, “Car sharing in Rotterdam: petrol cars out, green in” (English translation)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c23",
+    "type": "challenge",
+    "title": "Cards Only",
+    "text": "A shared service accepts only card payments. People who rely on cash cannot use it.",
+    "tags": [
+      "technology",
+      "inequality",
+      "economy",
+      "community"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a municipal mobility team member (unpublished)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c21",
+    "type": "challenge",
+    "title": "A Language Not Yours",
+    "text": "People are invited to take part, but the discussion uses a language they struggle to speak.",
+    "tags": [
+      "communications",
+      "democracy",
+      "community",
+      "knowledge"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, pp. 10–11 of the PDF",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c18",
+    "type": "challenge",
+    "title": "The Average User",
+    "text": "Planning around an ‘average user’ leaves out people whose needs and circumstances differ.",
+    "tags": [
+      "policy",
+      "inequality",
+      "technology",
+      "systems-thinking"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Verlinghieri and Schwanen (2020), “Transport and mobility justice: Evolving discussions”, p. 6",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i40",
+    "type": "intervention",
+    "title": "A Mobility Coach",
+    "text": "Give people personal guidance to help them use unfamiliar services, such as public transport or shared vehicles.",
+    "tags": [
+      "community",
+      "infrastructure",
+      "communications",
+      "technology"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a municipal mobility team member (unpublished)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i27",
+    "type": "intervention",
+    "title": "Make It Possible to Attend",
+    "text": "Offer translation, childcare and payment for people’s time, and hold meetings when they can attend.",
+    "tags": [
+      "democracy",
+      "community",
+      "inequality",
+      "governance"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, “Feeling heard in invited spaces”, p. 90",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i25",
+    "type": "intervention",
+    "title": "Everyday Journeys",
+    "text": "Collect detailed accounts of everyday life, such as people’s journeys, to uncover needs that broad statistics can miss.",
+    "tags": [
+      "community",
+      "science",
+      "data",
+      "knowledge"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Verlinghieri and Schwanen (2020), “Transport and mobility justice: Evolving discussions”, section 5.3",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c19",
+    "type": "challenge",
+    "title": "The Loudest Voice",
+    "text": "Confident, persistent speakers dominate a discussion, while other people’s knowledge goes unheard.",
+    "tags": [
+      "democracy",
+      "governance",
+      "inequality",
+      "community"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, pp. 2–3 of the PDF",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c20",
+    "type": "challenge",
+    "title": "Decided Before You Arrive",
+    "text": "People are invited to discuss a plan whose main decisions have already been made.",
+    "tags": [
+      "democracy",
+      "governance",
+      "policy",
+      "community"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, p. 4 of the PDF",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c31",
+    "type": "challenge",
+    "title": "Many Meetings, One Group",
+    "text": "Different public departments arrange separate meetings with the same group, without knowing what the others are doing.",
+    "tags": [
+      "institutions",
+      "coordination",
+      "governance",
+      "community"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a municipal circular-economy officer (unpublished)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-c32",
+    "type": "challenge",
+    "title": "No Group, No Funding",
+    "text": "Funding goes to organised neighbourhood groups. People without an active group risk missing out on support.",
+    "tags": [
+      "community",
+      "economy",
+      "governance",
+      "inequality"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a municipal circular-economy officer (unpublished)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i33",
+    "type": "intervention",
+    "title": "Next Action, Named",
+    "text": "For each local concern, name the next action, who is responsible and what residents can decide.",
+    "tags": [
+      "governance",
+      "policy",
+      "democracy",
+      "community"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Oud-Mathenesse and Witte Dorp mobility presentation (municipal), p. 48",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i35",
+    "type": "intervention",
+    "title": "The Council Backs Residents",
+    "text": "Give projects run by residents funding, practical help and contacts inside the council.",
+    "tags": [
+      "community",
+      "governance",
+      "resources",
+      "institutions"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with a municipal circular-economy officer (unpublished)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-n15",
+    "type": "intervention",
+    "title": "Think Aloud in Small Groups",
+    "text": "Discuss ideas in small groups so people can think aloud and contribute without presenting a finished argument.",
+    "tags": [
+      "community",
+      "democracy",
+      "communications",
+      "knowledge"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, “Feeling heard in invited spaces”, p. 90",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "act-i16",
+    "type": "intervention",
+    "title": "Everyone Around One Table",
+    "text": "Bring together those who use, run and own a place, and the council, to compare needs and find ways to cooperate.",
+    "tags": [
+      "community",
+      "commons",
+      "cooperation",
+      "governance"
+    ],
+    "author": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+    "origin_edition": "Accelerating Just Climate Transitions Edition",
+    "sources": [],
+    "source_note": "Interview with an organiser of a giveaway shop (unpublished transcript, in Dutch)",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c01",
+    "type": "challenge",
+    "title": "Win-Win-Win Promise",
+    "text": "The platform promises everyone benefits: producers, customers, founders. This win-win-win story numbs people’s suspicion.",
+    "tags": [
+      "economy",
+      "corporations",
+      "consumerism",
+      "technology"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c02",
+    "type": "challenge",
+    "title": "Hypergrowth Lottery",
+    "text": "Venture capital seeks hypergrowth in the shortest amount of time. While very few will become billionaires, the lottery aspect of the ruthless Darwinist strategy still attracts many.",
+    "tags": [
+      "economy",
+      "speculation",
+      "corporations",
+      "technology"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c03",
+    "type": "challenge",
+    "title": "Private Profits, Shared Costs",
+    "text": "The core of the capitalist rationale remains socializing costs while privatizing profits under the banner of personal choice and convenience. Externalities are a feature, not a bug.",
+    "tags": [
+      "economy",
+      "inequality",
+      "corporations",
+      "consumerism"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c04",
+    "type": "challenge",
+    "title": "Resigned to Tracking",
+    "text": "Out of resignation and frustration, consumers accept being tracked and surrender their personal data, even if ideally they would prefer not to.",
+    "tags": [
+      "data",
+      "technology",
+      "communications",
+      "governance"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c05",
+    "type": "challenge",
+    "title": "Platform Realism",
+    "text": "Big tech, in a few short years, has managed to instill within the public a state of platform realism. So many are unable to imagine how global communication, media, search, etc. could ever function without it.",
+    "tags": [
+      "technology",
+      "media",
+      "communications",
+      "ideology"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c06",
+    "type": "challenge",
+    "title": "Invisible Governance",
+    "text": "The explicit task of companies is to remain invisible and thus unaccountable. Their guidance is felt as abstract “algorithmic governance,” the rule of AI and big data.",
+    "tags": [
+      "governance",
+      "technology",
+      "institutions",
+      "data"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c07",
+    "type": "challenge",
+    "title": "Regulating the Regulated",
+    "text": "How can regulators and governance structures have any teeth when their internet is heavily reliant on the very products and services they are supposed to regulate?",
+    "tags": [
+      "governance",
+      "policy",
+      "institutions",
+      "corporations"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c08",
+    "type": "challenge",
+    "title": "Diagnosis Overload",
+    "text": "Too much hand-wringing and theoretical diagnosis overload may block the action that is needed. There are too many scandals and not enough stories about alternatives and their progress.",
+    "tags": [
+      "media",
+      "activism",
+      "communications",
+      "knowledge"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c09",
+    "type": "challenge",
+    "title": "Cacophony and Burnout",
+    "text": "The chattering multitudes create an unintelligible cacophony. Without a coherent and stabilizing narrative, movements remain reactive, disaggregated and precarious, always at risk of burnout and disillusion.",
+    "tags": [
+      "activism",
+      "communications",
+      "community",
+      "burnout"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c10",
+    "type": "challenge",
+    "title": "Room for Minor Networks",
+    "text": "Minor networks cannot come into being in the bright spotlights of a platform. Applied autonomy is both a skill and a basic right. Without it, self-organization becomes random, short-lived and reactive.",
+    "tags": [
+      "community",
+      "commons",
+      "technology",
+      "cooperation"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c11",
+    "type": "challenge",
+    "title": "Decentralisation for Whom?",
+    "text": "Decentralization on its own is not a panacea. We only need to look at speculative finance and libertarian crypto dreams to find clues about who feels most excited about decentralization and why.",
+    "tags": [
+      "crypto",
+      "economy",
+      "technology",
+      "commons"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-c12",
+    "type": "challenge",
+    "title": "Software That Exhausts",
+    "text": "The “good” software exists, but it breaks, confuses, and exhausts even its own makers. Ordinary users bounce back to Big Tech out of sheer functionality.",
+    "tags": [
+      "technology",
+      "open-source",
+      "burnout",
+      "community"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i01",
+    "type": "intervention",
+    "title": "Meeting Points",
+    "text": "Instead of platforms, build meeting points. Such hubs or nodes can be designed as points of aggregation, temporary centers of activity. While the platform is aimed at economic exchange and (data) extraction, your aim is to create commonality.",
+    "tags": [
+      "community",
+      "commons",
+      "infrastructure",
+      "coordination"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i02",
+    "type": "intervention",
+    "title": "From Likes to Decisions",
+    "text": "Create a social media app that is goal-driven and not for sharing for the sake of sharing. In this way, we move from profiles to projects, from likes to decisions.",
+    "tags": [
+      "democracy",
+      "governance",
+      "technology",
+      "community"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i03",
+    "type": "intervention",
+    "title": "Public Digital Infrastructure",
+    "text": "Deplatform the platform paradigm - place public digital infrastructure at the core of each sovereignty strategy and migrate from a platform to a protocol economy",
+    "tags": [
+      "infrastructure",
+      "technology",
+      "policy",
+      "commons"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i04",
+    "type": "intervention",
+    "title": "Data Prevention, Not Protection",
+    "text": "Alternatives to Airbnb or Uber can be based on data prevention, not protection. Give P2P a chance. Create other ways of searching for information, and each other.",
+    "tags": [
+      "data",
+      "technology",
+      "community",
+      "cooperation"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i05",
+    "type": "intervention",
+    "title": "Exodus from Big Tech",
+    "text": "Campaign for exodus and migration from Big Tech to already-existing alternatives. (Optional) Use powerful memes to your advantage.",
+    "tags": [
+      "activism",
+      "media",
+      "technology",
+      "communications"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i06",
+    "type": "intervention",
+    "title": "Offline Matters",
+    "text": "An “offline matters” campaign that concentrates on the poetry and aesthetics of (self)organization that goes beyond political parties, local initiatives, coops, and the traditional model of trade unions.",
+    "tags": [
+      "culture",
+      "community",
+      "media",
+      "activism"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i07",
+    "type": "intervention",
+    "title": "Slow Media",
+    "text": "Create \"slow media\" that actively and intentionally works against the platform capitalist idea that speed and efficiency is always desirable and productive.",
+    "tags": [
+      "media",
+      "culture",
+      "technology",
+      "imagination"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i08",
+    "type": "intervention",
+    "title": "Turning Platforms Against Themselves",
+    "text": "Projects that infiltrate Big Tech platforms and help users turn themselves away from them.",
+    "tags": [
+      "activism",
+      "technology",
+      "communications",
+      "disruption"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i09",
+    "type": "intervention",
+    "title": "Bandung Protocols",
+    "text": "Bandung Protocols - organized networks that develop and implement internet alternatives beyond Silicon Valley and Beijing.",
+    "tags": [
+      "infrastructure",
+      "cooperation",
+      "technology",
+      "politics"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i10",
+    "type": "intervention",
+    "title": "A Public Stack",
+    "text": "How does one fix a broken internet? By making the Internet Sexy Again. Make a \"Public Stack\", a collection of open, fair, and safe alternatives.",
+    "tags": [
+      "technology",
+      "commons",
+      "infrastructure",
+      "open-source"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i11",
+    "type": "intervention",
+    "title": "Socialise the Infrastructure",
+    "text": "Reverse Big Tech's silent takeover of internet governance bodies and socialize vital infrastructures such as cloud services, data centers, and fiber networks, including undersea cables.",
+    "tags": [
+      "infrastructure",
+      "commons",
+      "policy",
+      "technology"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "sotp-i12",
+    "type": "intervention",
+    "title": "Many Worlds of Technology",
+    "text": "Break the “global governance” consensus. From Lagos to Lahore and Bandung to Berlin, we need to come together and collectively create a future cosmotechnics that is able to sabotage planetary destiny.",
+    "tags": [
+      "technology",
+      "culture",
+      "politics",
+      "futures"
+    ],
+    "author": "Geert Lovink, adapted by Rok Kranjc",
+    "origin_edition": "Stuck on the Platform Edition",
+    "sources": [],
+    "source_note": "Adapted from Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022), for the edition played at University Cafe in Taipei in January 2026, on the occasion of the book's Traditional Chinese translation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i01",
+    "type": "intervention",
+    "title": "Community Futures LARP",
+    "text": "Invent a radically different society together. Role-play daily life there, revise its world and rules from experience, and repeat.",
+    "tags": [
+      "futures",
+      "imagination",
+      "community",
+      "culture"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "2050 Fugitive Planning",
+        "url": "https://creatures-eu.org/productions/the-hologram/index.html",
+        "type": "other"
+      },
+      {
+        "title": "The Feast",
+        "url": "https://vimeo.com/772029670",
+        "type": "other"
+      },
+      {
+        "title": "FoAM on prehearsals",
+        "url": "https://doi.org/10.1016/j.futures.2016.05.007",
+        "type": "article"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Precedents: The Hologram's 2050 Fugitive Planning, Alicja Rogalska's The Feast and FoAM's prehearsals.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i02",
+    "type": "intervention",
+    "title": "Political Party as an Open Protocol",
+    "text": "Devise a partly fictional political party anyone can convene to write radical policies and design public or online performances showing how they could work.",
+    "tags": [
+      "politics",
+      "democracy",
+      "governance",
+      "art"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "Theatre NO99",
+        "url": "https://doi.org/10.7146/nts.v25i1.110900",
+        "type": "article"
+      },
+      {
+        "title": "Iceland's Best Party",
+        "url": "https://doi.org/10.1111/amet.12020",
+        "type": "article"
+      },
+      {
+        "title": "The Last Party, episode guide",
+        "url": "https://worldplay.art/last-party/#part-06",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Precedents: Theatre NO99's staged Estonian political convention and Iceland's Best Party.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i03",
+    "type": "intervention",
+    "title": "Radio from a Parallel Present",
+    "text": "Researchers, artists and practitioners co-produce news from an imagined postcapitalist society. Listeners call in as inhabitants to question reports and shape events.",
+    "tags": [
+      "media",
+      "communications",
+      "culture",
+      "imagination"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "Born in Flames",
+        "url": "https://www.walkerart.org/reader/interview-lizzie-borden-born-in-flames",
+        "type": "other"
+      },
+      {
+        "title": "Radio Alice",
+        "url": "https://www.radioalice.org/voci",
+        "type": "other"
+      },
+      {
+        "title": "The Last Party, closing",
+        "url": "https://worldplay.art/last-party/#closing",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Precedents: Lizzie Borden's Born in Flames and Radio Alice in Bologna, which The Last Party draws on.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i04",
+    "type": "intervention",
+    "title": "Protocolitos for Mutual Provision",
+    "text": "Organise mutual aid through small, voluntary agreements that groups can try, revise and combine.",
+    "tags": [
+      "community",
+      "cooperation",
+      "commons",
+      "coordination"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "pocas",
+        "url": "https://pocas.store/",
+        "type": "other"
+      },
+      {
+        "title": "The Last Party, small agreements",
+        "url": "https://worldplay.art/last-party/#part-04",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Builds on Pablo Somonte Ruano's pocas, where a protocolito governs a single activity.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i05",
+    "type": "intervention",
+    "title": "Mutualist Economy Simulator",
+    "text": "Simulate founding a self-organised economy. Let players negotiate how to sustain it through shortages, growth and changing needs.",
+    "tags": [
+      "economy",
+      "experimentation",
+      "cooperation",
+      "futures"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "pocas",
+        "url": "https://pocas.store/",
+        "type": "other"
+      },
+      {
+        "title": "Medialab Matadero project",
+        "url": "https://www.medialab-matadero.es/proyectos/pocas-poca-organizacion-colaborativa-de-auto-servicio",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Builds on Pablo Somonte Ruano's game in development, Collective Speculations of Convenient Mutualisms, set in the pocas universe.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i06",
+    "type": "intervention",
+    "title": "Balanced Job Complex Simulator",
+    "text": "Build a website where people sketch the working week they’d choose beyond capitalism. Pool their proposed hours and skills to see which projects they could sustain together.",
+    "tags": [
+      "labour",
+      "economy",
+      "community",
+      "technology"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "Michael Albert on balanced job complexes",
+        "url": "https://znetwork.org/znetarticle/socialism-who-does-what/",
+        "type": "other"
+      },
+      {
+        "title": "The Last Party, 25:55 to 28:18",
+        "url": "https://worldplay.art/last-party/#part-05",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Builds on Michael Albert's balanced job complexes.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i07",
+    "type": "intervention",
+    "title": "Postcapitalist Flash Mob",
+    "text": "Organise a flash mob that goes about its everyday business as if postcapitalism were already here.",
+    "tags": [
+      "culture",
+      "direct action",
+      "imagination",
+      "community"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "The Last Party, café and conference scene",
+        "url": "https://worldplay.art/last-party/#part-04",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Described in The Last Party as friends in a café with passes from a fictional conference.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i08",
+    "type": "intervention",
+    "title": "Worldplay Missions",
+    "text": "Post daily short-video dares to do something odd in public that makes perfect sense in a postcapitalist economy.",
+    "tags": [
+      "media",
+      "culture",
+      "imagination",
+      "direct action"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "Today's Mission",
+        "url": "https://freakbait.store/products/todays-mission-the-book",
+        "type": "other"
+      },
+      {
+        "title": "The Last Party, 40:23 to 41:59",
+        "url": "https://worldplay.art/last-party/#part-07",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Borrows the format of FREAKBAiT's Today's Mission.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i09",
+    "type": "intervention",
+    "title": "Hyperstitional Merch Cooperative",
+    "text": "Sell merchandise from events and organisations that don’t exist but perhaps should. Pay makers and fund grassroots speculative design with any surplus.",
+    "tags": [
+      "economy",
+      "art",
+      "cooperation",
+      "culture"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "Mabubu at People's Prop Department",
+        "url": "https://www.peoplespropdept.com/product/mabubu-keychain",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Precedent: the People's Prop Department, which finances collective work through merchandise.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pw-i10",
+    "type": "intervention",
+    "title": "Wayforward Machine",
+    "text": "Build a portal linking websites from imagined postcapitalist futures and transitions. Find existing sites and commission new ones.",
+    "tags": [
+      "media",
+      "futures",
+      "technology",
+      "imagination"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Peerticipatory Worldplay Edition",
+    "sources": [
+      {
+        "title": "New York Times Special Edition",
+        "url": "https://theyesmen.org/project/nytimes",
+        "type": "other"
+      },
+      {
+        "title": "Account of the website",
+        "url": "https://www.latimes.com/archives/la-xpm-2009-may-15-et-galleries15-story.html",
+        "type": "other"
+      },
+      {
+        "title": "The Last Party, 46:25",
+        "url": "https://worldplay.art/last-party/#part-09",
+        "type": "other"
+      }
+    ],
+    "source_note": "From Rok Kranjc's essay for ISSUES, the yearly publication of School of Commons, written for the Peerticipatory Worldplay project with Pablo Somonte Ruano. The essay is also the basis of the radio show The Last Party, on Radio WORM. Precedent: the website of the future-dated New York Times Special Edition, by Steve Lambert, the Yes Men and collaborators.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c07",
+    "type": "challenge",
+    "title": "Cheap Here Costly Elsewhere",
+    "text": "Cheap goods in your economy rely on low-paid labour and restricted worker mobility elsewhere. Local abundance shifts its costs across borders.",
+    "tags": [
+      "economy",
+      "policy",
+      "infrastructure"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 8, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i02",
+    "type": "intervention",
+    "title": "Common Ownership of Infrastructure",
+    "text": "Transfer essential infrastructure into public-common ownership, with workers and residents sharing binding control.",
+    "tags": [
+      "economy",
+      "policy",
+      "infrastructure"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, pp. 97 and 124, a proposed response to a diagnosis in the book, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i10",
+    "type": "intervention",
+    "title": "Community Energy",
+    "text": "Form a public-community energy cooperative to develop rooftop power under democratic social control.",
+    "tags": [
+      "economy",
+      "policy",
+      "infrastructure"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 73, and the questions about what energy is for on p. 224, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c04",
+    "type": "challenge",
+    "title": "Asset Manager Rule",
+    "text": "Asset managers control essential infrastructure while residents have little democratic power over their decisions.",
+    "tags": [
+      "economy",
+      "policy",
+      "infrastructure"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 97, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c09",
+    "type": "challenge",
+    "title": "Housing Supply Held Back",
+    "text": "Developers in your area slow new housebuilding to protect sale prices, even while people need homes.",
+    "tags": [
+      "economy",
+      "policy",
+      "infrastructure"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 146, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i08",
+    "type": "intervention",
+    "title": "Socialise Housing",
+    "text": "Win a housing referendum and organise the transfer of a corporate portfolio into democratic social ownership.",
+    "tags": [
+      "economy",
+      "policy",
+      "infrastructure"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, pp. 74 to 75, a proposed campaign and transfer, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i05",
+    "type": "intervention",
+    "title": "Lock Assets into Common Ownership",
+    "text": "Protect communal land, infrastructure and intellectual property with an enforceable asset lock designed to block privatisation and private extraction.",
+    "tags": [
+      "economy",
+      "policy",
+      "infrastructure"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 128, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c03",
+    "type": "challenge",
+    "title": "Technocratic Consultation",
+    "text": "Residents are invited to discuss the transition, but cannot decide what happens or ensure decisions are carried out.",
+    "tags": [
+      "democracy",
+      "governance",
+      "community"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 51, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i07",
+    "type": "intervention",
+    "title": "Democratic Territorial Planning",
+    "text": "Link democratic councils for food, energy, housing and care to a shared territorial plan and public budget.",
+    "tags": [
+      "democracy",
+      "governance",
+      "community"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, pp. 72 to 73, a combined mechanism, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c06",
+    "type": "challenge",
+    "title": "Public Ownership Without Popular Power",
+    "text": "An enterprise is nationalised, but managers still make the decisions. Workers and residents gain no governing power.",
+    "tags": [
+      "democracy",
+      "governance",
+      "community"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 55, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i01",
+    "type": "intervention",
+    "title": "Power to Decide",
+    "text": "Give residents binding power to decide collective plans and hold implementing bodies accountable for carrying them out.",
+    "tags": [
+      "democracy",
+      "governance",
+      "community"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 51, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c02",
+    "type": "challenge",
+    "title": "Public Risk Private Returns",
+    "text": "Public money makes green investment safer for private investors, while the returns remain privately controlled.",
+    "tags": [
+      "economy",
+      "growth",
+      "policy"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, pp. 30 to 31, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c10",
+    "type": "challenge",
+    "title": "The Public Pays Twice",
+    "text": "The public finances drug research, then pays monopoly prices for medicines whose production and distribution it cannot control.",
+    "tags": [
+      "economy",
+      "growth",
+      "policy"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 171, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i04",
+    "type": "intervention",
+    "title": "Finance the Commons Transition",
+    "text": "Redirect public guarantees and transition finance toward enterprises governed by workers and communities.",
+    "tags": [
+      "economy",
+      "growth",
+      "policy"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 90, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i12",
+    "type": "intervention",
+    "title": "Public Common Medicines",
+    "text": "Create public-common manufacturers of generic medicines to address chronic shortages.",
+    "tags": [
+      "economy",
+      "growth",
+      "policy"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 178, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c12",
+    "type": "challenge",
+    "title": "The Rebound Trap",
+    "text": "Efficiency lowers production costs, but expanding demand now raises total resource use.",
+    "tags": [
+      "economy",
+      "growth",
+      "policy"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, pp. 224 to 225, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i09",
+    "type": "intervention",
+    "title": "Food Sovereignty Infrastructure",
+    "text": "Create a community-governed food system linking agroecological producers, shared distribution and local food provision.",
+    "tags": [
+      "economy",
+      "growth",
+      "policy"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 73, and the food governance context on p. 206, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c05",
+    "type": "challenge",
+    "title": "The Cooperative Market Trap",
+    "text": "Your worker cooperative faces pressure to compete with private firms, pushing members to work harder and reinvest surplus just to survive.",
+    "tags": [
+      "economy",
+      "inequality",
+      "commons"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 46, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c08",
+    "type": "challenge",
+    "title": "Security Tied to Asset Prices",
+    "text": "Pensions, care and household security depend on financial assets. A transition that reduces asset values risks harming ordinary households unless their security is protected.",
+    "tags": [
+      "economy",
+      "inequality",
+      "commons"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 96, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i03",
+    "type": "intervention",
+    "title": "Democratic Commons Surplus",
+    "text": "Place common-enterprise surpluses under a democratic Common Association that funds collective needs and further commons.",
+    "tags": [
+      "economy",
+      "inequality",
+      "commons"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, pp. 119 to 120, a combined mechanism, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c01",
+    "type": "challenge",
+    "title": "Profit Before Need",
+    "text": "The profit motive decides what is produced, how and by whom, while workers and communities lack control over those decisions.",
+    "tags": [
+      "economy",
+      "inequality",
+      "commons"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 3, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-c11",
+    "type": "challenge",
+    "title": "Seeds Under Patent",
+    "text": "Seed patents restrict saving and sharing. Growers lose control over how seeds circulate.",
+    "tags": [
+      "economy",
+      "inequality",
+      "commons"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 197, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i06",
+    "type": "intervention",
+    "title": "Strike Support Infrastructure",
+    "text": "Organise shared food, housing, care and energy provision so workers can sustain a prolonged strike.",
+    "tags": [
+      "economy",
+      "inequality",
+      "commons"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, pp. 56 to 57, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "ra-i11",
+    "type": "intervention",
+    "title": "Care Commons",
+    "text": "Socialise a disused shopping centre and convert it into a democratically governed care centre.",
+    "tags": [
+      "economy",
+      "inequality",
+      "commons"
+    ],
+    "author": "Radical Abundance (Pluto Press, 2025)",
+    "origin_edition": "Radical vs. Liberal Abundance Edition",
+    "sources": [
+      {
+        "title": "Radical Abundance: How to Win a Green Democratic Future",
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "type": "book"
+      }
+    ],
+    "source_note": "Proposed from the book Radical Abundance, p. 76, a proposed conversion, for the edition played at Games Transformed in November 2026.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "lc-i01",
+    "type": "intervention",
+    "title": "Army of Grannies",
+    "text": "You organise an army of grannies with nothing to lose. Wherever billionaires go, they get slapped, spat on or hit in the face with a pie. Pairs well with a billionaire tracker app.",
+    "tags": [
+      "activism",
+      "direct action",
+      "inequality",
+      "oligarchy"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Loose Cards",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Vincent Bolloré slapped as he arrived at court for his corruption trial, Paris, 7 December 2026 (Euronews, in French)",
+        "url": "https://fr.euronews.com/2026/12/07/vincent-bollore-gifle-a-son-arrivee-au-tribunal-pour-son-proces-pour-corruption",
+        "type": "article"
+      },
+      {
+        "title": "Raging Grannies sing at the Tax Billionaires demonstration, Palo Alto, 14 February 2026 (Indybay)",
+        "url": "https://www.indybay.org/newsitems/2026/02/15/18884124.php",
+        "type": "article"
+      },
+      {
+        "title": "The Woman with the Handbag: Hans Runesson's photograph of Danuta Danielsson, Växjö, 13 April 1985, and the statues it led to (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/The_Woman_with_the_Handbag",
+        "type": "article"
+      }
+    ],
+    "source_note": "A spontaneous idea of Rok Kranjc's from about a year ago, in the old protest tradition of pieing and glitterbombing the powerful. A recent case is the slap that French billionaire Vincent Bolloré received on 7 December 2026, as he arrived at a Paris court for his corruption trial. No openly licensed photograph of it exists, so the card does not show it. Max Haiven recommended the handbag statue in Alingsås as a picture; the famous photograph it stands for is not openly licensed either and is only a reference.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-c01",
+    "type": "challenge",
+    "title": "Rules by Update",
+    "text": "A software update brings in rules people would fight if the government proposed them. It’s harder to organise a protest when you don’t know who made the decision.",
+    "tags": [
+      "technology",
+      "governance",
+      "labour"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      },
+      {
+        "title": "Driver organisers’ demands",
+        "url": "https://www.teamsters117.org/uber_and_lyft_drivers_to_caravan_through_seattle_neighborhoods",
+        "type": "other"
+      },
+      {
+        "title": "Seattle City Council’s report",
+        "url": "https://council.seattle.gov/2019/05/30/councilmember-sawant-on-app-based-driver-report/",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Langdon Winner, quoted by Nathan Schneider, Introduction, Democracy in the Wild, p. 12. Schneider quotes Langdon Winner on changes people accept in the name of innovation and gives the example of governments allowing ride-hailing apps to get around labour law. The update and the difficulty of identifying whom to challenge are the card’s adaptation.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-c03",
+    "type": "challenge",
+    "title": "Accountability Inside the Group",
+    "text": "A community can hold a member to account for abuse. Who do you turn to when the group itself encourages the behaviour?",
+    "tags": [
+      "community",
+      "governance",
+      "rights"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Nathan Schneider, Chapter 3, Democratic Mediums, p. 68. Schneider draws on transformative justice organisers. In the Ojibway village described in the film Hollow Water, addressing widespread sexual abuse took pressure from other First Nations communities and the Canadian legal system.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-c04",
+    "type": "challenge",
+    "title": "Craft Without a Voice",
+    "text": "The government promotes local crafts while closing the councils that give craftspeople a say.",
+    "tags": [
+      "policy",
+      "institutions",
+      "democracy"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      },
+      {
+        "title": "Context only: Modi photographed at a charkha in 2016 (separate image licence)",
+        "url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Narendra_Modi_spinning_a_Charkha_at_Punjab_Agricultural_University,_Ludhiana.png",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Nathan Schneider, Chapter 4, Governable Stacks, p. 91. India’s prime minister Narendra Modi posed for photographs at a spinning wheel, a symbol of self-rule. His government also closed the boards through which artisans could influence policy.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-c05",
+    "type": "challenge",
+    "title": "Sold With the Platform",
+    "text": "When a platform is sold, the community that made it valuable comes with the deal.",
+    "tags": [
+      "technology",
+      "corporations",
+      "community"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Nathan Schneider, Chapter 5, Governable Spaces, p. 122. Schneider describes the options open to a venture-backed company when its investors want to cash out. The users who helped build the business have little say over who buys it.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-c06",
+    "type": "challenge",
+    "title": "Climate Fortress",
+    "text": "The government’s plan for surviving climate change is to keep other people out.",
+    "tags": [
+      "climate",
+      "politics",
+      "policy"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Nathan Schneider, Epilogue, Metagovernance, p. 127. Schneider sees the turn to nationalism as a sign of how little a state can do alone about a shared climate. A government can still make a show of strength at the border.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-i03",
+    "type": "intervention",
+    "title": "The Rights Shop",
+    "text": "Make a spoof shopping app where people can see which human rights they can afford.",
+    "tags": [
+      "technology",
+      "rights",
+      "art",
+      "activism"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://designjustice.org/news-1/2022/5/1/member-feature-rubina-singh-bhawna-parmar5",
+        "type": "other"
+      },
+      {
+        "title": "Museum image policy",
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Nathan Schneider, Profile, Excavations, p. 83. The New Delhi art collective Barabar made The Rights Market for the online exhibition Excavations. Its fictional app put human rights on sale one by one. The card borrows the artists’ satirical premise.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-i05",
+    "type": "intervention",
+    "title": "Return to the Source",
+    "text": "When a project creates value from a community’s insights, royalties or reparations go back to that community.",
+    "tags": [
+      "community",
+      "knowledge",
+      "rights"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://knowledgegateway.ohchr.org/upr/practices/pjid1co754ij6yiyh257ncmx",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Nathan Schneider, Chapter 4, Governable Stacks, p. 103. Schneider asks what designers owe communities whose ways of making decisions they borrow. His example is a team adapting an older voting system. Descendants of the people who developed it could have a say in its use and a share of what it produces.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "gs-i06",
+    "type": "intervention",
+    "title": "Shadow Assembly",
+    "text": "A shadow assembly of platform users draws up the rules it would adopt if the users owned the platform.",
+    "tags": [
+      "democracy",
+      "technology",
+      "governance",
+      "community"
+    ],
+    "author": "Nathan Schneider, adapted by Rok Kranjc",
+    "origin_edition": "Governable Spaces",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Governable Spaces: Democratic Design for Online Life",
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://labo.societenumerique.gouv.fr/en/articles/decidim-a-digital-community-for-citizen-participation/",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Governable Spaces (University of California Press, 2024). Nathan Schneider, Profile, A People’s History of Twitter, p. 57. After Elon Musk bought Twitter, Schneider and his collaborators considered convening a representative assembly of users. They began with a public oral history, inviting former workers and users to talk about the platform they had known.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-c06",
+    "type": "challenge",
+    "title": "Compensation Offer",
+    "text": "The company offers full compensation for the forest it plans to clear. The people who live there get to name their price.",
+    "tags": [
+      "ecology",
+      "corporations",
+      "rights"
+    ],
+    "author": "Mario Blaser, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Mario Blaser, Life Projects, p. 236. Drawing on his work with the Yshiro people of Paraguay, Blaser imagines compensation for damming a river that people count as kin. His grandfather example asks what a payment could possibly replace. The card moves the offer to a forest and gives the company’s case to the team defending the project.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-c07",
+    "type": "challenge",
+    "title": "Orders After Victory",
+    "text": "A movement can depend on women to win independence and still expect them to take orders after the victory.",
+    "tags": [
+      "feminism",
+      "politics",
+      "uprising"
+    ],
+    "author": "Betty Ruth Lozano Lerma, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://www.penguinrandomhouse.com/books/10970/the-country-under-my-skin-by-gioconda-belli/",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Betty Ruth Lozano Lerma, Latin American and Caribbean Feminisms, p. 229. Lozano Lerma follows women’s participation in Latin American and Caribbean independence struggles and revolutions. Some of the women who helped overthrow colonial rule still had to fight for a voice within the movements they had built.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-i10",
+    "type": "intervention",
+    "title": "Developed Towards What?",
+    "text": "What point is there in development, if there is no country that can be called ‘sustainably developed’?",
+    "tags": [
+      "sustainability",
+      "policy",
+      "growth"
+    ],
+    "author": "Wolfgang Sachs, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Wolfgang Sachs, Foreword, “The Development Dictionary Revisited”, pp. xiii–xiv. Sachs returns to the promise that poorer countries could catch up with the rich. Once sustainability goals apply to every country, he asks which one anyone should be trying to catch up with. Players can put his question directly to someone proposing a model of development.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-i02",
+    "type": "intervention",
+    "title": "Seeds Returned Double",
+    "text": "A seed library where growers borrow at sowing time and return twice as much after harvest.",
+    "tags": [
+      "ecology",
+      "sharing",
+      "commons",
+      "community"
+    ],
+    "author": "Farhad Mazhar, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://ubinig.org/pdf/102.pdf",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Farhad Mazhar, Nayakrishi Andolon, p. 249. In Bangladesh, members of Nayakrishi Andolon can draw on Community Seed Wealth, a network of seed collections. Women growers gather and document local varieties. Returning double the seed gives other growers something to sow.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-i03",
+    "type": "intervention",
+    "title": "Citizens' Jury for Companies",
+    "text": "Every five years, companies must answer to a citizens’ jury. People affected by their business anywhere in the world get to testify.",
+    "tags": [
+      "corporations",
+      "law",
+      "democracy"
+    ],
+    "author": "Rabbi Michael Lerner, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://www.oas.org/en/iachr/media_center/preleases/2016/049a.asp",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Rabbi Michael Lerner, Judaic Tikkun Olam, p. 218. Lerner proposes a US constitutional amendment. Any corporation selling goods or services in the country would periodically have to demonstrate responsible conduct before ordinary citizens. Workers and communities affected overseas could give evidence.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-i04",
+    "type": "intervention",
+    "title": "Flat Wage for Housework",
+    "text": "Pay a flat state wage to whoever does the housework. You can claim it without pricing each task or proving how many hours you worked at home.",
+    "tags": [
+      "feminism",
+      "labour",
+      "economy",
+      "policy"
+    ],
+    "author": "Silvia Federici, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://www.bibliotechecivichepadova.it/it/collezioni-biblioteca/dalla-costa",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Silvia Federici, Wages for Housework, pp. 329–331. Federici recounts the demand for state wages and the debate over whether paying women for housework would keep them in the home. She argues for sharing the work. The flat rate and the right to claim it without accounting for each task or hour are conditions added for the game.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-i05",
+    "type": "intervention",
+    "title": "Advertising Pause",
+    "text": "Suspend advertising. Let consumer associations publish product information and see what people still want to buy.",
+    "tags": [
+      "consumerism",
+      "economy",
+      "media"
+    ],
+    "author": "Michael Löwy, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://www.flickr.com/photos/wagnertamanaha/633596381/",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Michael Löwy, Eco-Socialism, p. 174. Löwy proposes trying life without commercial advertising as part of an eco-socialist transition. Consumer associations would provide information about goods and services. What people kept buying would tell them something about what they actually wanted.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "pl-i07",
+    "type": "intervention",
+    "title": "Citizens' Debt Audit",
+    "text": "A citizens’ audit of the national debt to uncover corrupt loans and challenge their repayment.",
+    "tags": [
+      "economy",
+      "law",
+      "transparency",
+      "policy"
+    ],
+    "author": "Oscar Ugarteche Galarza, adapted by Rok Kranjc",
+    "origin_edition": "Pluriverse",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Pluriverse: A Post-Development Dictionary",
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "type": "book"
+      },
+      {
+        "title": "Related project or context",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2017/11/07/cdh-debate-operacao-de-venda-de-dividas-publicas",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Pluriverse (Tulika Books and AuthorsUpFront, 2019). Oscar Ugarteche Galarza, Arbitration for Sovereign Debt, p. 97. Ugarteche Galarza and Alberto Acosta proposed an international board for countries in debt. Independent auditors, lawyers, accountants and civic groups would examine how the loans were obtained and take their findings directly to the board.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-c06",
+    "type": "challenge",
+    "title": "More Oil to Sell",
+    "text": "Switching to renewables at home leaves an oil-exporting country with more oil and gas to sell abroad.",
+    "tags": [
+      "climate",
+      "economy",
+      "resources"
+    ],
+    "author": "Adam Hanieh, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      },
+      {
+        "title": "Source chapter • Adam Hanieh",
+        "url": "https://www.plutobooks.com/wp-content/uploads/2024/01/9780745349190.pdf",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Adam Hanieh, Chapter 11, A Transition to Where? The Gulf Arab States and the New “East-East” Axis of World Oil, p. 248. Hanieh describes the Saudi government’s case for using renewable energy at home. The energy minister counted higher oil exports among the advantages, alongside lower domestic bills and the prestige of meeting emissions targets.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-c07",
+    "type": "challenge",
+    "title": "The Threat of a Lawsuit",
+    "text": "Investors don’t have to win a lawsuit to change government policy. Sometimes it’s enough to threaten one.",
+    "tags": [
+      "law",
+      "corporations",
+      "policy"
+    ],
+    "author": "Chafik Ben Rouine and Flavie Roche, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      },
+      {
+        "title": "Case record • Vermilion and the French phase-out bill",
+        "url": "https://isds.bilaterals.org/vermilion-vs-france-blocking?lang=fr",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Chafik Ben Rouine and Flavie Roche, Chapter 9, Renewable Energy in Tunisia: An Unjust Transition, p. 206. Writing about pressure on Tunisia to join the Energy Charter Treaty, Ben Rouine and Roche describe how a government might change a policy for fear of a claim by a foreign investor. Their point concerns the threat itself.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-i01",
+    "type": "intervention",
+    "title": "Land Records Come Home",
+    "text": "Bring the land records home from the archives so people can trace how their land was taken and who profited.",
+    "tags": [
+      "transparency",
+      "knowledge",
+      "resources"
+    ],
+    "author": "Karen Rignall, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      },
+      {
+        "title": "Archival example • Morocco’s 1919 decree on collective land",
+        "url": "https://archive.gazettes.africa/archive/ma/1919/ma-bulletin-officiel-dated-1919-04-28-no-340.pdf#page=3",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Karen Rignall, Chapter 4, What Can an Old Mine Tell Us about a Just Energy Transition? Lessons from Social Mobilization across Mining and Renewable Energy in Morocco, p. 92. Rignall describes contracts and decrees that transferred Moroccan mining lands and their wealth to outside interests. The records are in French and Moroccan archives. Many residents of the mining region have never seen them.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-i03",
+    "type": "intervention",
+    "title": "Price Drops After Payback",
+    "text": "An electricity contract with a lower price once the investors have recovered the cost of the plant.",
+    "tags": [
+      "economy",
+      "infrastructure",
+      "policy"
+    ],
+    "author": "Asmaa Mohammad Amin, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      },
+      {
+        "title": "Project disclosure • IFC on the 20-year electricity contract",
+        "url": "https://disclosures.ifc.org/project-detail/ESRS/31627/tafila-wind",
+        "type": "other"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Asmaa Mohammad Amin, Chapter 8, The Energy Sector in Jordan: Crises Caused by Dysfunctional and Unjust Policies, p. 188. Jordan’s government agreed to buy electricity at a fixed price for 20 to 25 years. Amin contrasts this with contracts elsewhere that lower what the buyer pays the producer once the project costs have been recovered.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-i04",
+    "type": "intervention",
+    "title": "Boycott the Powerful's Brands",
+    "text": "Boycott the brands closest to the people in power, from the petrol station to the dairy aisle.",
+    "tags": [
+      "activism",
+      "direct action",
+      "economy"
+    ],
+    "author": "Jawad Moustakbal, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Jawad Moustakbal, Chapter 10, The Moroccan Energy Sector: A Permanent Dependence, p. 224. Moustakbal describes a 2018 boycott in Morocco. Campaigners targeted fuel, bottled water and dairy products because the companies’ owners had ties to the royal family.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-i05",
+    "type": "intervention",
+    "title": "Union Refuses the Grid",
+    "text": "An electricity union fighting privatisation refuses to connect a new power plant to the grid.",
+    "tags": [
+      "labour",
+      "infrastructure",
+      "activism"
+    ],
+    "author": "Chafik Ben Rouine and Flavie Roche, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Chafik Ben Rouine and Flavie Roche, Chapter 9, Renewable Energy in Tunisia: An Unjust Transition, p. 208. The Tunisian trade union UGTT blocked the connection of a solar plant at Tataouine. Its electricity and gas federation had already opposed opening up power generation to private investors. STEG is Tunisia’s public electricity and gas utility.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-i06",
+    "type": "intervention",
+    "title": "Adaptation Bill to the Polluters",
+    "text": "Send the bill for adapting to climate change to the countries that did most to cause it.",
+    "tags": [
+      "climate",
+      "inequality",
+      "policy"
+    ],
+    "author": "Saker El Nour, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Saker El Nour, Chapter 5, Towards a Just Agricultural Transition in North Africa, p. 119. El Nour traces the demand to the 2010 World People’s Conference in Cochabamba, Bolivia. Delegates distinguished the debt for excessive emissions from the cost of adapting to the damage those emissions had already caused.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "dg-i07",
+    "type": "intervention",
+    "title": "Free Electricity Abroad",
+    "text": "If electricity from our land is going abroad, let it go free to people who can’t afford to light their homes.",
+    "tags": [
+      "infrastructure",
+      "inequality",
+      "resources"
+    ],
+    "author": "Zrug, interviewed by Joanna Allan, Hamza Lakhal and Mahmoud Lemaadel, adapted by Rok Kranjc",
+    "origin_edition": "Dismantling Green Colonialism",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Dismantling Green Colonialism: Energy and Climate Justice in the Arab Region",
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "type": "book"
+      }
+    ],
+    "source_note": "Adapted from Dismantling Green Colonialism (Pluto Press, 2023). Zrug, interviewed by Joanna Allan, Hamza Lakhal and Mahmoud Lemaadel, Chapter 2, An Unjust Transition: Energy, Colonialism and Extractivism in Occupied Western Sahara, p. 57. Zrug, a Saharawi interviewee speaking under a pseudonym, knew people living without electricity near large energy projects. Although he opposed Morocco’s occupation of Western Sahara, he could accept exports that gave poor people elsewhere free electricity.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  },
+  {
+    "id": "lc-i02",
+    "type": "intervention",
+    "title": "I’m with you!",
+    "text": "You play your opponents’ biggest supporter. Say what they leave unsaid. Push their argument to its extreme, or put it more clearly than they could themselves. Keep a straight face.",
+    "tags": [
+      "art",
+      "activism",
+      "politics",
+      "media"
+    ],
+    "author": "Rok Kranjc",
+    "origin_edition": "Loose Cards",
+    "added": "2026-12-08",
+    "sources": [
+      {
+        "title": "Direct inspiration: Walter Masterson's January 2023 post",
+        "url": "https://x.com/waltermasterson/status/1616106935245328389",
+        "type": "other"
+      },
+      {
+        "title": "Direct inspiration: Masterson at an anti-abortion march, in The Majority Report's replay",
+        "url": "https://www.youtube.com/watch?v=Ra7ab_xfwCw",
+        "type": "video"
+      },
+      {
+        "title": "Direct inspiration: Masterson, Giving Adoption Papers to Pro-Lifers that Block Planned Parenthood",
+        "url": "https://www.youtube.com/watch?v=ibSJ0a7NGRs",
+        "type": "video"
+      },
+      {
+        "title": "Related practice: Laibach's history of its 1982 performance",
+        "url": "https://www.laibach.org/bio/",
+        "type": "article"
+      },
+      {
+        "title": "Related practice: Slavoj Žižek on Laibach and overidentification",
+        "url": "https://nskstate.com/article/why-are-laibach-and-nsk-not-fascists/",
+        "type": "article"
+      },
+      {
+        "title": "Related practice: IRWIN, NSK Embassy Moscow",
+        "url": "https://www.irwin-nsk.org/works-and-projects/nsk-embassy-moscow/",
+        "type": "article"
+      },
+      {
+        "title": "Related practice: NSK State on its founding and citizenship",
+        "url": "https://passport.nsk.si/en/about_us",
+        "type": "article"
+      },
+      {
+        "title": "Further example: The Yes Men's Vivoleum pitch in Calgary, 2007 (DeSmog)",
+        "url": "https://www.desmog.com/2007/06/19/viva-vivoleum/",
+        "type": "article"
+      },
+      {
+        "title": "Further example: Rise and Resist's Resistance Red Carpet outside the 2026 Met Gala",
+        "url": "https://commons.wikimedia.org/wiki/File:Resistance_Red_Carpet_at_the_2026_Met_Gala_24.jpg",
+        "type": "other"
+      }
+    ],
+    "source_note": "Overidentification: speaking from inside a position you oppose, so that what it implies becomes audible. The card is directly inspired by two stunts of the comedian Walter Masterson. At an anti-abortion march he chants “I hate women” as if it were a rallying cry, and he offers adoption papers to protesters blocking Planned Parenthood. The references also list related practices (Laibach and NSK) and further examples (the Yes Men and a performer at the 2026 Met Gala protest). No direct historical influence on Masterson is claimed. There is no openly licensed footage of the stunts, so they are linked and not shown.",
+    "in_game_effect": null,
+    "artworks": [],
+    "status": "published"
+  }
+]

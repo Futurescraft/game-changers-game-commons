@@ -1,0 +1,102 @@
+{
+  "session_type": "documented_session",
+  "identity": {
+    "slug": "panke-gallery-edition",
+    "title": "panke.gallery Edition"
+  },
+  "timing": {
+    "date_display": "October 28th, 2023",
+    "date_iso": "2023-10-28"
+  },
+  "location": {
+    "context": "Berlin, stand-alone event at panke.gallery"
+  },
+  "board": {
+    "size_wedges": 6,
+    "wedges": [
+      {
+        "buzzword": "SOLIDARITY",
+        "transition_arenas": [
+          "Universal Basic Something",
+          "Community Currency"
+        ]
+      },
+      {
+        "buzzword": "REGENERATIVE",
+        "transition_arenas": [
+          "Doughnut Economics",
+          "Ecovillage"
+        ]
+      },
+      {
+        "buzzword": "PARTICIPATORY",
+        "transition_arenas": [
+          "Something DAO",
+          "Participatory Budgeting"
+        ]
+      },
+      {
+        "buzzword": "WELLBEING",
+        "transition_arenas": [
+          "Happiness",
+          "Self-Care"
+        ]
+      },
+      {
+        "buzzword": "SHARING",
+        "transition_arenas": [
+          "Time Bank",
+          "Skill-Sharing Platform"
+        ]
+      },
+      {
+        "buzzword": "COOPERATIVE",
+        "transition_arenas": [
+          "Co-Ownership",
+          "Balanced Job Complex"
+        ]
+      }
+    ]
+  },
+  "participants": {
+    "teams": [
+      {
+        "name": "Capitalism",
+        "players": [
+          "Max Haiven",
+          "Philip Horst",
+          "Beth McCarthy"
+        ]
+      },
+      {
+        "name": "Commonism",
+        "players": [
+          "Ela Kagel",
+          "Yael Sherill",
+          "Laura Lotti"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "short_description": "A playthrough curated by Ela Kagel and Rok Kranjc, with the support of Aksioma, U30+ SUPERMARKT Berlin, Platform Coops, Weird Economies, and panke.gallery",
+    "notes": "Highly memorable edition, performances are superb. The dream in terms of putting “alternative economy frontrunners” on the hot seats, and be at the whims of the audience. A first public event experimenting with hybrid format (not the most successfully)."
+  },
+  "assets": {
+    "board_image_file": "panke gallery board.png",
+    "event_image_file": "panke gallery edition event thumbnail.jpg",
+    "transcript_file": "panke gallery edition transcript.rtf"
+  },
+  "links": {
+    "event_url": "https://www.panke.gallery/event/game-changers-the-game",
+    "extras_url": "https://gamechangers.wiki/editions/panke-gallery"
+  },
+  "credits": {
+    "extras_note": "A prototype documentation format created in collaboration with artist and media designer Pablo Somonte Ruano."
+  },
+  "documented_play": {
+    "card_use_records_embedded": false,
+    "card_use_records_source": "linked_elsewhere_in_project",
+    "notes": "Card-level documented use in play records are maintained outside this session file."
+  }
+}

@@ -1,0 +1,39 @@
+# Works with `docker compose` and `podman compose`.
+#   App only (you already run a reverse proxy):  compose up -d --build
+#   App plus Caddy with automatic HTTPS:          compose --profile proxy up -d --build
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Containerfile
+    image: game-commons:latest
+    restart: unless-stopped
+    environment:
+      ORIGIN: ${ORIGIN:?set ORIGIN in .env}
+      PROTOCOL_HEADER: x-forwarded-proto
+      HOST_HEADER: x-forwarded-host
+    ports:
+      - "127.0.0.1:${GC_PORT:-3000}:3000"
+    volumes:
+      - gc-state:/var/lib/gc
+
+  caddy:
+    profiles: ["proxy"]
+    image: docker.io/library/caddy:2
+    restart: unless-stopped
+    depends_on: [app]
+    environment:
+      GC_DOMAIN: ${GC_DOMAIN:?set GC_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  gc-state:
+  caddy-data:
+  caddy-config:

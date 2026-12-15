@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "slug": "regen-alliances-edition",
+  "title": "Regen Alliances Edition",
+  "status": "published",
+  "date": "2024-12-14",
+  "format": "online",
+  "location": "Online, Regen Alliances unconference",
+  "summary": "A quick game versioning sprint and playtest, with surprisingly good performances from the players, all but one of whom were new to the game. Team Capitalism won by a hair. A rare perfect 6 score by Team Commonism on the tagline: “All I got to say is you know where you can stick those carbon credits” by Suneraga.",
+  "notes": "A first more proper online playthrough using a combination of miro (for board and cards) and zoom (for participant voting capability). It’s an experiment, one step toward virtual tabletop sims and open source video conferencing solutions.",
+  "board": {
+    "size_wedges": 3,
+    "wedges": [
+      {
+        "buzzword": "regenerative",
+        "arenas": [
+          "doughnut",
+          "ecovillage"
+        ]
+      },
+      {
+        "buzzword": "cooperative",
+        "arenas": [
+          "co-ownership",
+          "platform-coop"
+        ]
+      },
+      {
+        "buzzword": "post-carbon",
+        "arenas": [
+          "carbon-credits",
+          "renewable-energy"
+        ]
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "capitalism",
+      "name": "Capitalism",
+      "players": [
+        {
+          "name": "Jeff Emmett",
+          "aliases": [
+            "Jeff"
+          ]
+        },
+        {
+          "name": "Yinesy Mota",
+          "aliases": [
+            "Yinesy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commonism",
+      "name": "Commonism",
+      "notes": "second half stand-in for Max",
+      "players": [
+        {
+          "name": "Max Semenchuk",
+          "aliases": [
+            "Max"
+          ]
+        },
+        {
+          "name": "Sune",
+          "aliases": [
+            "gral",
+            "gralal"
+          ]
+        },
+        {
+          "name": "Luiz Fernando",
+          "aliases": [
+            "Luiz"
+          ]
+        }
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "main",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=JY7u11yxd7c",
+      "video_id": "JY7u11yxd7c",
+      "offset_seconds": 0,
+      "transcript": "transcript.vtt"
+    }
+  ],
+  "assets": {
+    "board_image": "board.png",
+    "event_image": "event.jpg"
+  },
+  "provenance": {
+    "tool": "gc-session migrate-legacy",
+    "sources": [
+      "assets/edition/past editions/regen alliances edition/regen-alliances-edition.json",
+      "legacy/src/app.js (STRUCTURED_SESSION_FILES, REGEN_MOVE_MAPPING, REGEN_QUOTE_MAP)",
+      "edited transcript.rtf"
+    ]
+  },
+  "credits": "Facilitated by Rok Kranjc (Futurescraft), with Robin Sverd (Thrivbe)."
+}

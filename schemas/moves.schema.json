@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gamechangers.example/schemas/moves.schema.json",
+  "title": "Game-Changers moves (moves.json in a session bundle)",
+  "type": "object",
+  "required": ["schema_version", "session", "moves"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "session": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "moves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "order", "recording", "start_seconds", "card", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "order": { "type": "integer", "minimum": 1, "description": "Position in the session, by start time." },
+          "round": { "type": ["integer", "null"], "minimum": 1, "description": "Game round; both teams play once per round." },
+          "recording": { "type": "string", "description": "Recording id from session.json." },
+          "start_seconds": { "type": ["number", "null"], "minimum": 0, "description": "Null when the move happened but its video time is not known yet." },
+          "end_seconds": { "type": ["number", "null"], "minimum": 0 },
+          "card": { "type": ["string", "null"], "description": "Card id from data/cards/cards.json; null when unresolved." },
+          "card_hint": { "type": "string", "description": "Text the move was matched or should be matched on, when card is null." },
+          "card_unknown": { "type": "boolean", "description": "True when nobody can say which card was played; it will stay unidentified." },
+          "field": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "buzzword": { "type": ["string", "null"] },
+              "arena": { "type": ["string", "null"] }
+            }
+          },
+          "player": { "type": ["string", "null"] },
+          "team": { "type": ["string", "null"] },
+          "score": { "type": ["number", "null"], "minimum": 0, "maximum": 6, "description": "Audience (peer) score." },
+          "dice_roll": { "type": ["integer", "null"], "minimum": 1, "maximum": 6, "description": "The d6 rolled against the score; success when roll <= score." },
+          "used_seconds": { "type": ["integer", "null"], "minimum": 0, "description": "How long the performance took, as measured by the table timer. A reference, not a limit." },
+          "failure_story": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["by", "text"],
+            "properties": {
+              "by": { "type": "string", "description": "Who told it: an audience member, a player or the facilitator." },
+              "text": { "type": "string", "description": "Why the move failed, drawn from what was said. A feedback for the players." }
+            },
+            "description": "Told after a failed roll, whether the score was high (compelling but unlucky) or low (not convincing)."
+          },
+          "comments": {
+            "type": "array",
+            "description": "Comments on the move from anyone, whether it landed or not: a peerticipant, a commentator, or a player speaking in character.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["by", "kind", "text"],
+              "properties": {
+                "by": { "type": "string" },
+                "kind": { "enum": ["peerticipant", "player", "commentator"] },
+                "text": { "type": "string" }
+              }
+            }
+          },
+          "quote": { "type": ["string", "null"] },
+          "quote_source": { "enum": ["manual", "transcript", null] },
+          "status": { "enum": ["draft", "confirmed"] },
+          "provenance": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source": { "type": "string", "description": "e.g. legacy-js, legacy-json, detect, human" },
+              "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+              "inferred": { "type": "array", "items": { "type": "string" }, "description": "Names of fields whose value was inferred, not observed." },
+              "notes": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "description": "Things that happen between or around moves.",
+      "items": {
+        "type": "object",
+        "required": ["type"],
+        "additionalProperties": false,
+        "properties": {
+          "type": { "enum": ["lightning", "wheel"] },
+          "round": { "type": "integer", "minimum": 1, "description": "Round a lightning round belongs to." },
+          "after_round": { "type": "integer", "minimum": 1, "description": "Round after which a wheel spin happened." },
+          "field": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": { "buzzword": { "type": ["string", "null"] }, "arena": { "type": ["string", "null"] } }
+          },
+          "winner": { "type": ["string", "null"], "description": "Team id, or null for a tie." },
+          "roll": { "type": ["integer", "null"], "minimum": 1, "maximum": 6 },
+          "label": { "type": "string" },
+          "effect": { "type": "string" },
+          "recording": { "type": "string" },
+          "start_seconds": { "type": ["number", "null"], "minimum": 0 }
+        }
+      }
+    }
+  }
+}

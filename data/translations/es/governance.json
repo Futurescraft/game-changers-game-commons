@@ -1,0 +1,839 @@
+{
+ "themes": [
+  {
+   "id": "theme-degrowth",
+   "title": "Futuros del decrecimiento",
+   "description": "Ensayar caminos que hagan deseable la suficiencia."
+  },
+  {
+   "id": "theme-platform",
+   "title": "Cooperativismo de plataforma",
+   "description": "Ser copropietarias de la infraestructura en lugar de alquilarla."
+  },
+  {
+   "id": "theme-crypto",
+   "title": "Comunes cripto",
+   "description": "Gobernar tokens y libros de cuentas en beneficio colectivo."
+  },
+  {
+   "id": "theme-regencities",
+   "title": "Ciudades regenerativas",
+   "description": "Metabolismos urbanos que regeneran en lugar de extraer."
+  },
+  {
+   "id": "theme-publishing",
+   "title": "Edición poscapitalista",
+   "description": "Repensar la circulación, la atribución y los ingresos de quienes crean."
+  },
+  {
+   "id": "theme-capitalism-commonism",
+   "title": "Capitalismo vs. comunalismo",
+   "teams": [
+    "Capitalismo",
+    "Comunalismo"
+   ],
+   "topic": "Propiedad",
+   "description": "¿Debería lo que todo el mundo necesita ser de propiedad privada o estar en común?"
+  },
+  {
+   "id": "theme-green-degrowth",
+   "title": "Crecimiento verde vs. decrecimiento",
+   "teams": [
+    "Crecimiento verde",
+    "Decrecimiento"
+   ],
+   "topic": "Ecología",
+   "description": "¿Puede una economía volverse verde y seguir creciendo?"
+  },
+  {
+   "id": "theme-crypto-libertarians",
+   "title": "Libertarios cripto vs. comunalistas cripto",
+   "teams": [
+    "Libertarios cripto",
+    "Comunalistas cripto"
+   ],
+   "topic": "Cripto",
+   "description": "¿Es un libro de cuentas un mercado para jugar en él o una institución para compartir?"
+  },
+  {
+   "id": "theme-vectoralists-hackers",
+   "title": "Vectorialistas vs. hackers",
+   "teams": [
+    "Vectorialistas",
+    "Hackers"
+   ],
+   "topic": "Clase y datos",
+   "description": "¿Quién es dueño de los datos, del código y de los canales en los que ahora funciona la producción?"
+  },
+  {
+   "id": "theme-gig-coops",
+   "title": "Plataformas de trabajo por encargo vs. cooperativas de plataforma",
+   "teams": [
+    "Plataformas de trabajo por encargo",
+    "Cooperativas de plataforma"
+   ],
+   "topic": "Trabajo",
+   "description": "¿Deberían ser dueñas de la app las personas que hacen el trabajo?"
+  },
+  {
+   "id": "theme-care",
+   "title": "Mercado de cuidados vs. comunes de cuidados",
+   "teams": [
+    "Mercado de cuidados",
+    "Comunes de cuidados"
+   ],
+   "topic": "Feminismo",
+   "description": "¿Quién hace el trabajo que sostiene la vida y a quién se le paga por él?"
+  },
+  {
+   "id": "theme-nature-rights",
+   "title": "Capital natural vs. derechos de la naturaleza",
+   "teams": [
+    "Capital natural",
+    "Derechos de la naturaleza"
+   ],
+   "topic": "Multiespecie",
+   "description": "¿Es un río una persona jurídica o un activo en un balance?"
+  },
+  {
+   "id": "theme-ai",
+   "title": "Cercamiento de la IA vs. comunes de la IA",
+   "teams": [
+    "Cercamiento de la IA",
+    "Comunes de la IA"
+   ],
+   "topic": "Tecnología",
+   "description": "¿De quién son los modelos entrenados con los textos y el arte de todo el mundo?"
+  },
+  {
+   "id": "theme-reparations",
+   "title": "Ayuda climática vs. reparaciones climáticas",
+   "teams": [
+    "Ayuda climática",
+    "Reparaciones climáticas"
+   ],
+   "topic": "Decolonialidad",
+   "description": "¿El dinero climático de los países ricos es un regalo o una deuda?"
+  },
+  {
+   "id": "theme-creative-city",
+   "title": "Ciudad creativa vs. comunes culturales",
+   "teams": [
+    "Ciudad creativa",
+    "Comunes culturales"
+   ],
+   "topic": "Arte y sociedad",
+   "description": "¿Quién se beneficia cuando el arte vuelve deseable un barrio?"
+  },
+  {
+   "id": "theme-open-knowledge",
+   "title": "Conocimiento tras un muro de pago vs. conocimiento abierto",
+   "teams": [
+    "Conocimiento tras un muro de pago",
+    "Conocimiento abierto"
+   ],
+   "topic": "Código abierto",
+   "description": "¿Quién paga por lo que sabemos y quién puede leerlo y reutilizarlo?"
+  }
+ ],
+ "pairings": [
+  {
+   "id": "pair-green-vs-degrowth",
+   "title": "Crecimiento verde vs. decrecimiento",
+   "description": "Narrativas de eficiencia frente a argumentos de suficiencia."
+  },
+  {
+   "id": "pair-capitalism-commonism",
+   "title": "Capitalismo vs. comunalismo",
+   "description": "La acumulación extractiva se encuentra con el aprovisionamiento cooperativo."
+  },
+  {
+   "id": "pair-vectoralists-hackers",
+   "title": "Vectorialistas vs. hackers",
+   "description": "Infraestructura propietaria frente a infraestructura liberada."
+  },
+  {
+   "id": "pair-civic-tech",
+   "title": "Estado plataforma vs. tecnología cívica",
+   "description": "Lógica centralizada de plataforma frente a protocolos dirigidos por la ciudadanía."
+  }
+ ],
+ "proposals": [
+  {
+   "id": "prop-localization-batch",
+   "title": "Lote de localización: interfaz y mazo básico",
+   "description": "Traducir y localizar la interfaz y un mazo jugable para una nueva comunidad lingüística."
+  },
+  {
+   "id": "prop-artwork-commission",
+   "title": "Encargo de ilustraciones: un juego de 6 cartas",
+   "description": "Encargar un lote ilustrado para sustituir las imágenes provisionales de las cartas por imágenes hechas por artistas."
+  },
+  {
+   "id": "prop-community-edition",
+   "title": "Capital semilla para una edición dirigida por la comunidad",
+   "description": "Apoyo inicial para que un grupo socio cocure y prototipe una edición en torno a sus propias luchas y su propio vocabulario."
+  },
+  {
+   "id": "prop-platform-maintenance",
+   "title": "Mantenimiento de la plataforma y custodia técnica",
+   "description": "Corrección de errores, alojamiento, actualizaciones y mantener estable el archivo. Cualquier cantidad recaudada este mes se asigna directamente."
+  },
+  {
+   "id": "prop-documentation",
+   "title": "Documentación y moderación de los comunes",
+   "description": "El trabajo invisible de mantener legibles los comunes: editar notas, revisar envíos, mantener los metadatos."
+  },
+  {
+   "id": "prop-subtitles-es",
+   "title": "Subtítulos y una transcripción en español de la grabación de Abundancia radical vs. liberal",
+   "description": "Subtítulos en inglés, una transcripción en español y subtítulos en español de la grabación de la sesión del 1 de noviembre, cada uno revisado por una persona.",
+   "breakdown": [
+    {
+     "label": "Subtítulos en inglés y revisión"
+    },
+    {
+     "label": "Transcripción en español"
+    },
+    {
+     "label": "Subtítulos en español"
+    }
+   ],
+   "who": "Propuesta por el grupo de documentación",
+   "returns": "Los subtítulos y la transcripción entran en el archivo con la licencia de los comunes.",
+   "deadline": "La votación cierra el 21 de diciembre"
+  },
+  {
+   "id": "prop-mandarin",
+   "title": "Interfaz y mazo básico en mandarín, para el evento de Taipéi",
+   "description": "La interfaz y el mazo básico en chino tradicional, listos para el evento del 11 de diciembre.",
+   "breakdown": [
+    {
+     "label": "Traducción y revisión de la interfaz"
+    },
+    {
+     "label": "Traducción y revisión del mazo básico"
+    },
+    {
+     "label": "Diez juegos de prueba impresos"
+    }
+   ],
+   "who": "Propuesta por el grupo de traductores",
+   "returns": "Ambas traducciones se publican en los comunes, libres para imprimir.",
+   "deadline": "Decidida. Se paga conforme se entrega el trabajo"
+  },
+  {
+   "id": "prop-slovenian",
+   "title": "Una traducción al esloveno del mazo básico",
+   "description": "Todas las cartas del mazo básico en esloveno, con una segunda persona que las lee de principio a fin.",
+   "breakdown": [
+    {
+     "label": "Traducción"
+    },
+    {
+     "label": "Segunda lectura"
+    }
+   ],
+   "who": "Propuesta por una persona traductora de la comunidad",
+   "returns": "El mazo en esloveno se publica en los comunes, libre para imprimir.",
+   "deadline": "Decidida. Se paga conforme se entrega el trabajo"
+  },
+  {
+   "id": "prop-green-party",
+   "title": "Juegos impresos y una persona facilitadora para un partido verde local",
+   "description": "Una iniciativa de la rama Radical Abundance, con un taller para un partido verde local que trabaja en su programa y juegos que se queda.",
+   "breakdown": [
+    {
+     "label": "Veinte juegos de cartas impresos"
+    },
+    {
+     "label": "Una persona facilitadora para un taller"
+    },
+    {
+     "label": "Lugar y viaje"
+    }
+   ],
+   "who": "Propuesta por quienes custodian la rama Radical Abundance",
+   "returns": "El taller queda documentado en el archivo y lo que el grupo haga se comparte bajo la licencia.",
+   "deadline": "La votación cierra el 21 de diciembre"
+  },
+  {
+   "id": "prop-opening-fees",
+   "title": "Honorarios de la sesión de apertura",
+   "description": "Una persona facilitadora, tres comentaristas, una persona investigadora y una persona artista, para una sesión oficial. Los honorarios de quienes juegan, el subtitulado y el alojamiento no entran en esta cifra.",
+   "breakdown": [
+    {
+     "label": "Persona facilitadora"
+    },
+    {
+     "label": "Tres comentaristas, 150 cada una"
+    },
+    {
+     "label": "Persona investigadora"
+    },
+    {
+     "label": "Persona artista"
+    }
+   ],
+   "who": "Propuesta por las curadurías",
+   "returns": "La sesión queda documentada en el archivo, con el consentimiento de quienes juegan y de las demás personas involucradas.",
+   "deadline": "La votación cierra el 21 de diciembre"
+  },
+  {
+   "id": "prop-prompt-artwork",
+   "title": "La ilustración para el texto que elija la comunidad",
+   "description": "Paga a la persona artista una vez que la comunidad haya elegido el texto. Es la línea de la artista dentro de los honorarios de la sesión, votada aparte para que pueda empezar pronto.",
+   "breakdown": [
+    {
+     "label": "Una persona artista, una ilustración, lista para imprimir"
+    }
+   ],
+   "who": "Propuesta por las curadurías",
+   "returns": "La carta y su ilustración se liberan para todo el mundo bajo la licencia.",
+   "deadline": "La votación cierra el 21 de diciembre"
+  },
+  {
+   "id": "prop-seed-school",
+   "title": "Capital semilla para que una escuela o un grupo juvenil construya su propia edición",
+   "description": "Un pequeño impulso para un grupo que quiere una edición en torno a sus propias luchas y palabras.",
+   "breakdown": [
+    {
+     "label": "Facilitación de tres talleres"
+    },
+    {
+     "label": "Juegos impresos y materiales"
+    },
+    {
+     "label": "Documentación"
+    }
+   ],
+   "who": "Propuesta por una persona docente de la comunidad",
+   "returns": "La edición se comparte bajo la licencia y se documenta, para que otros grupos puedan partir de ella.",
+   "deadline": "La votación cierra el 21 de diciembre"
+  }
+ ],
+ "fundedLastMonth": [
+  {
+   "id": "last-docs-moderation",
+   "title": "Ciclo de documentación y moderación",
+   "outcome": "Se editaron, etiquetaron y publicaron las notas de las sesiones con metadatos actualizados."
+  },
+  {
+   "id": "last-artwork-prototype",
+   "title": "Encargo de ilustraciones de prueba",
+   "outcome": "Se entregó un juego piloto de tres cartas para sustituir las imágenes provisionales."
+  },
+  {
+   "id": "last-platform-sprint",
+   "title": "Sprint de mantenimiento de la plataforma",
+   "outcome": "Se entregaron mejoras de alojamiento y correcciones de errores."
+  },
+  {
+   "id": "last-captioning",
+   "title": "Subtitulado de una sesión grabada",
+   "outcome": "Los subtítulos y la limpieza de la transcripción cubrieron una sesión grabada."
+  }
+ ],
+ "patronage": [
+  {
+   "id": "pat-atmospheric-relay",
+   "title": "Cometas sobre el estuario",
+   "artist": {
+    "bio": "Grabadora que trabaja con datos meteorológicos y risografía."
+   },
+   "ask_note": "Dos semanas de tiempo de estudio para la obra, con crédito y un archivo listo para imprimir.",
+   "text": "Personas voluntarias hacen volar cometas que llevan sensores baratos de calidad del aire sobre el estuario. Sus lecturas se hacen públicas y las cifras de la propia fábrica quedan de pronto en disputa.",
+   "prompt": {
+    "by": "Una persona investigadora",
+    "label": "Encargado para la sesión de apertura"
+   },
+   "showcase": {
+    "title": "Grassroot Balloon Mapping",
+    "creator": "Muse Fablab",
+    "licence": "CC BY-SA 2.0"
+   },
+   "effect": {
+    "mechanic": "filtración",
+    "name": "Filtración",
+    "params": {
+     "target": "el equipo que saca"
+    },
+    "text": "Una vez, el equipo que sacó esta carta mira la mano de un oponente.",
+    "why": "Las lecturas de los sensores hacen público lo que debía quedar oculto."
+   }
+  },
+  {
+   "id": "pat-climate-shock-window",
+   "title": "Un día de aviso",
+   "artist": {
+    "bio": "Ilustradora que se inspira en historias de la radio comunitaria."
+   },
+   "ask_note": "Dos semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "La alerta de inundación llega con solo un día de antelación. Cada actor tiene que improvisar una respuesta mientras los pronósticos siguen cambiando.",
+   "prompt": {
+    "by": "Una persona de la comunidad",
+    "label": "Convocatoria abierta para la sesión de apertura"
+   },
+   "showcase": {
+    "title": "Equipo de predicción de inundaciones de NASA Space Apps, Kumasi",
+    "creator": "Pnlarbi",
+    "licence": "CC BY-SA 4.0"
+   },
+   "effect": {
+    "name": "Presión de tiempo",
+    "params": {
+     "target": "ambos"
+    },
+    "text": "Durante las próximas 2 rondas, ambos equipos pierden 20 segundos del temporizador de narración en cada jugada.",
+    "why": "Un día no alcanza para preparar una historia."
+   }
+  },
+  {
+   "id": "pat-cooperative-threshold",
+   "title": "Umbral cooperativo",
+   "artist": {
+    "bio": "Diseñadora textil en una cooperativa de trabajo."
+   },
+   "ask_note": "Una semana de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "Personas trabajadoras y vecinas forman cooperativas y centros comunitarios, hasta que ser dueñas en común es una forma corriente de ganarse la vida.",
+   "prompt": {
+    "by": "Las curadurías de una sesión",
+    "label": "Encargo de las curadurías"
+   },
+   "showcase": {
+    "title": "Centro comunitario solarpunk",
+    "creator": "The.lemonaut.ukr",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pat-crisis-rehearsal",
+   "title": "Ensayo de crisis",
+   "artist": {
+    "bio": "Artista conceptual y enfermero de turno de noche."
+   },
+   "ask_note": "Tres semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "Se monta un simulacro de crisis en público. La gente representa la emergencia e intercambia papeles hasta que se ven los puntos débiles del plan.",
+   "prompt": {
+    "by": "Una persona del público",
+    "label": "Propuesto en una sesión"
+   },
+   "showcase": {
+    "title": "Taller de Teatro del Oprimido, New York",
+    "creator": "Jonathan McIntosh (Thehero)",
+    "licence": "CC BY-SA 3.0"
+   },
+   "effect": {
+    "name": "Pasar el micrófono",
+    "params": {
+     "target": "ambos"
+    },
+    "text": "Durante las próximas 2 rondas, cada jugada de ambos equipos debe contarla una jugadora o jugador distinto del que contó la anterior.",
+    "why": "En el simulacro todo el mundo pasa por todos los papeles."
+   }
+  },
+  {
+   "id": "pat-extractive-lock-in",
+   "title": "Encierro extractivo",
+   "artist": {
+    "bio": "Muralista que trabaja sobre conflictos por la tierra y el agua."
+   },
+   "ask_note": "Dos semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "Las minas, los oleoductos y las centrales eléctricas que ya están pagados mantienen en pie la política que los protege.",
+   "prompt": {
+    "by": "Una persona investigadora",
+    "label": "Encargado para la sesión de apertura"
+   },
+   "showcase": {
+    "title": "Mina a cielo abierto de Garzweiler, excavadora de rueda de cangilones",
+    "creator": "Arne Müseler",
+    "licence": "CC BY-SA 3.0 DE"
+   }
+  },
+  {
+   "id": "pat-growth-dependency",
+   "title": "Dependencia del crecimiento",
+   "artist": {
+    "bio": "Autora de cómics y organizadora de fanzines."
+   },
+   "ask_note": "Dos semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "Los presupuestos, las pensiones y los empleos dependen del crecimiento, así que cada institución corre más rápido solo para quedarse donde está.",
+   "prompt": {
+    "by": "Una persona de la comunidad",
+    "label": "Convocatoria abierta para la sesión de apertura"
+   },
+   "showcase": {
+    "title": "Hámster de pie en su rueda de ejercicio",
+    "creator": "Rlicul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pat-meshwork-remedies",
+   "title": "Personal médico de calle",
+   "artist": {
+    "bio": "Ilustradora y estudiante de permacultura."
+   },
+   "ask_note": "Tres semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "Quienes atienden la salud del barrio se capacitan entre sí, comparten lo que funciona y dejan sus apuntes abiertos para que cualquiera los copie.",
+   "prompt": {
+    "by": "Una persona del público",
+    "label": "Propuesto en una sesión"
+   },
+   "showcase": {
+    "title": "Personal médico de calle, Paris",
+    "creator": "Thomon",
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pat-mutual-aid-infrastructures",
+   "title": "Infraestructuras de ayuda mutua",
+   "artist": {
+    "bio": "Pintora que trabaja con cocinas de barrio."
+   },
+   "ask_note": "Lienzo, pintura y un mes de trabajo.",
+   "text": "Vecinas y vecinos montan redes de alimentos, cuidados y transporte que funcionan fuera del mercado.",
+   "prompt": {
+    "by": "Una persona de la comunidad",
+    "label": "Convocatoria abierta para la sesión de apertura"
+   },
+   "showcase": {
+    "title": "Solo nos tenemos unos a otros: ayuda mutua",
+    "creator": "N.O. Bonzo",
+    "licence": "Dominio público"
+   }
+  },
+  {
+   "id": "pat-narrative-breakdown",
+   "title": "Colapso narrativo",
+   "artist": {
+    "bio": "Artista de collage digital."
+   },
+   "ask_note": "Dos semanas de trabajo de collage.",
+   "text": "Cada grupo lee titulares distintos, así que no hay un relato compartido de lo que ocurre sobre el que actuar.",
+   "prompt": {
+    "by": "Las curadurías de una sesión",
+    "label": "Encargo de las curadurías"
+   },
+   "showcase": {
+    "title": "Quiosco de periódicos de Athens",
+    "creator": "athenswalk",
+    "licence": "CC0"
+   }
+  },
+  {
+   "id": "pat-platform-capture",
+   "title": "Captura por las plataformas",
+   "artist": {
+    "bio": "Ilustradora y colaboradora de código abierto."
+   },
+   "ask_note": "Dos semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "Unas pocas empresas de plataformas compran la infraestructura digital que podría servir a los comunes y la cierran con barreras.",
+   "prompt": {
+    "by": "El fondo común de Game Commons",
+    "label": "Texto encargado"
+   },
+   "showcase": {
+    "title": "Centro de datos de Google, The Dalles, Oregon",
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pat-post-growth-signal",
+   "title": "Brújula poscrecimiento",
+   "artist": {
+    "bio": "Grabadora y encuadernadora."
+   },
+   "ask_note": "Una semana de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "text": "Una ciudad sustituye su cifra de PIB por una brújula, con una base social en la que todas las personas se apoyan y un techo ecológico que nadie rompe.",
+   "prompt": {
+    "by": "Una persona de la comunidad",
+    "label": "Convocatoria abierta para la sesión de apertura"
+   },
+   "showcase": {
+    "title": "La dona de los límites sociales y planetarios",
+    "creator": "Kate Raworth / DoughnutEconomics",
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pat-parallel-commons-infrastructure",
+   "title": "Infraestructura de Comunes Paralelos",
+   "for_card_title": "Infraestructura de Comunes Paralelos",
+   "text": "Una estructura paralela a la economía o la gobernanza, o parásita de ellas, a la que las personas pueden sumarse voluntariamente y que se activa con un número suficiente de participantes.",
+   "prompt": {
+    "label": "Envío de un jugador, edición De los comunes a los NFT"
+   },
+   "commissioned_by": "Rok Kranjc, para sustituir la ilustración provisional hecha con IA",
+   "note": "Una ilustración hecha por una persona para sustituir la provisional. Si se financia, se une a la carta como una versión, y la versión con más votos es la que se muestra por defecto. El patrocinio funciona como la propia carta: las personas se suman, y se activa cuando se han sumado suficientes.",
+   "artist": {
+    "bio": "Ilustradora que trabaja con hongos y redes miceliales."
+   },
+   "ask_note": "Dos semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "showcase": {
+    "title": "El micelio con forma de raíz de un hongo",
+    "creator": "FungiFriendly",
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pat-platform-outage",
+   "title": "Caída de la plataforma",
+   "text": "La plataforma a través de la cual todo el mundo se coordina se queda a oscuras durante una semana. Quien vaya liderando debe explicar qué resistió y qué se vino abajo.",
+   "prompt": {
+    "label": "Convocatoria abierta para la sesión de apertura"
+   },
+   "artist": {
+    "bio": "Impresora de risografía y creadora de fanzines."
+   },
+   "ask_note": "Dos semanas de tiempo de estudio para la ilustración, con crédito y un archivo listo para imprimir.",
+   "effect": {
+    "name": "Hilo del suceso",
+    "params": {
+     "target": "ambos",
+     "variant": "carta"
+    },
+    "text": "La plataforma se queda a oscuras. Nada más cambia, pero durante las próximas 2 jugadas cada historia tiene que decir qué resistió y qué se vino abajo.",
+    "why": "La narrativa hace el trabajo, como pide la carta, y las reglas se quedan como están."
+   },
+   "showcase": {
+    "title": "Sala de servidores del PDC, Royal Institute of Technology, Stockholm",
+    "creator": "Johan Fredriksson (Esquilo)",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pat-invisible-ledger",
+   "title": "El libro de cuentas invisible",
+   "text": "Lo que no se puede poner precio no aparece en el libro de cuentas, así que tampoco aparece en el argumento.",
+   "prompt": {
+    "by": "Una persona investigadora",
+    "label": "Investigadora encargada con cargo al fondo común de Game Commons para la sesión de apertura"
+   },
+   "commissioned_by": "el fondo común de Game Commons",
+   "artist": {
+    "bio": "Diseñadora de información e ilustradora."
+   },
+   "ask_note": "Dibujo lineal final y color.",
+   "showcase": {
+    "title": "Libro de cuentas de sombrerería, página 105",
+    "creator": "William Samuel Clark",
+    "licence": "Dominio público"
+   }
+  },
+  {
+   "id": "pat-care-strike-fund",
+   "title": "Fondo de huelga de cuidados",
+   "text": "Reunir dinero en común para que las personas cuidadoras puedan parar juntas un día sin perder el sueldo de ese día.",
+   "prompt": {
+    "by": "Encargo de las curadurías",
+    "label": "Encargado por las curadurías para una sesión"
+   },
+   "commissioned_by": "las curadurías de una sesión",
+   "artist": {
+    "bio": "Grabadora que trabaja con patrones textiles."
+   },
+   "ask_note": "Planchas y papel.",
+   "showcase": {
+    "title": "Personal de enfermería en huelga frente al University Medical Center, New Orleans, Primero de Mayo",
+    "creator": "Infrogmation",
+    "licence": "CC BY-SA 4.0"
+   },
+   "claim_note": "Quien tomó la fotografía aceptó que el 20% de cada aporte vaya a un fondo de huelga de las personas que aparecen en la imagen."
+  },
+  {
+   "id": "pat-technocratic-consultation",
+   "title": "Consulta tecnocrática",
+   "edition": "Edición Abundancia radical vs. liberal, Games Transformed 2026",
+   "text": "La participación ciudadana se reduce a una consulta tecnocrática, sin poder para tomar decisiones ni asegurar que se cumplan.",
+   "prompt": {
+    "by": "Propuesto para la edición",
+    "location": "Inspirado en este pasaje de Radical Abundance, p. 51",
+    "note": "Una propuesta del libro. Se pide al equipo de Abundance (Keir Milburn y Bertie Russell) que la confirme o la cambie."
+   },
+   "commissioned_by": "Rok Kranjc con el equipo de Abundance",
+   "artist": {
+    "bio": "Serígrafa que trabaja con gráfica de campañas."
+   },
+   "ask_note": "Lo que necesita el fondo de Radical Abundance para las iniciativas que usen esta carta.",
+   "showcase": {
+    "title": "Audiencia pública de la Mississippi River Commission, Alton, Illinois",
+    "creator": "U.S. Army Corps of Engineers",
+    "licence": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pat-asset-manager-rule",
+   "title": "El dominio de los gestores de activos",
+   "edition": "Edición Abundancia radical vs. liberal, Games Transformed 2026",
+   "text": "Los gestores de activos gobiernan el agua, la energía, el transporte, las tierras de cultivo y los cuidados sin rendir cuentas democráticamente.",
+   "prompt": {
+    "by": "Propuesto para la edición",
+    "location": "Inspirado en este pasaje de Radical Abundance, p. 97",
+    "note": "Una propuesta del libro. Se pide al equipo de Abundance (Keir Milburn y Bertie Russell) que la confirme o la cambie."
+   },
+   "commissioned_by": "Rok Kranjc con el equipo de Abundance",
+   "artist": {
+    "bio": "Ilustrador de edificios e infraestructuras."
+   },
+   "ask_note": "Lo que necesita el fondo de Radical Abundance para las iniciativas que usen esta carta.",
+   "showcase": {
+    "title": "Entrada de la sede de BlackRock, New York",
+    "creator": "Jim.henderson, corrección de perspectiva por Dontworry",
+    "licence": "Dominio público"
+   }
+  },
+  {
+   "id": "pat-power-to-decide",
+   "title": "Poder para decidir",
+   "edition": "Edición Abundancia radical vs. liberal, Games Transformed 2026",
+   "text": "Dar a los vecinos y vecinas el poder no solo de hacer reivindicaciones, sino de decidir, aplicar, supervisar y hacer cumplir los planes colectivos.",
+   "prompt": {
+    "by": "Propuesto para la edición",
+    "location": "Inspirado en este pasaje de Radical Abundance, p. 51",
+    "note": "Una propuesta del libro. Se pide al equipo de Abundance (Keir Milburn y Bertie Russell) que la confirme o la cambie."
+   },
+   "commissioned_by": "Rok Kranjc con el equipo de Abundance",
+   "artist": {
+    "bio": "Ilustradora en una cooperativa de trabajo."
+   },
+   "ask_note": "Lo que necesita el fondo de Radical Abundance para las iniciativas que usen esta carta.",
+   "showcase": {
+    "title": "Landsgemeinde Glarus 2006",
+    "creator": "Adrian Sulc",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pat-common-ownership-of-infrastructure",
+   "title": "Propiedad común de la infraestructura",
+   "edition": "Edición Abundancia radical vs. liberal, Games Transformed 2026",
+   "text": "Transferir la infraestructura esencial de los gestores de activos a una propiedad público-común con rendición democrática de cuentas.",
+   "prompt": {
+    "by": "Propuesto para la edición",
+    "location": "Inspirado en este pasaje de Radical Abundance, p. 97",
+    "note": "Una propuesta del libro. Se pide al equipo de Abundance (Keir Milburn y Bertie Russell) que la confirme o la cambie."
+   },
+   "commissioned_by": "Rok Kranjc con el equipo de Abundance",
+   "artist": {
+    "bio": "Autor de cómics y cartógrafo."
+   },
+   "ask_note": "Lo que necesita el fondo de Radical Abundance para las iniciativas que usen esta carta.",
+   "showcase": {
+    "title": "Dispensador público de agua potable de Eau de Paris",
+    "creator": "Romainbehar",
+    "licence": "CC0 1.0"
+   }
+  }
+ ],
+ "cycle": {
+  "current": "aportes",
+  "month": "diciembre",
+  "open_now": [
+   {
+    "id": "nominate",
+    "label": "Propón a una persona jugadora, investigadora o artista",
+    "closes": "Cierra el 14 de diciembre"
+   },
+   {
+    "id": "theme",
+    "label": "Apoya un tema para una sesión posterior",
+    "closes": "Abierto todo el mes"
+   },
+   {
+    "id": "card",
+    "label": "Envía una carta para el tema",
+    "closes": "Cierra el 14 de diciembre"
+   },
+   {
+    "id": "prompt",
+    "label": "Apoya la propuesta que paga la ilustración para el texto de la comunidad",
+    "closes": "Las votaciones van del 15 al 21 de diciembre"
+   }
+  ]
+ },
+ "candidates_note": "Son ejemplos inventados de cómo avanza una candidatura. No son personas reales y a nadie se le ha preguntado.",
+ "candidates": [
+  {
+   "id": "example-1",
+   "name": "Mira Tolland",
+   "tags": [
+    "diseño de juegos",
+    "formas sociales"
+   ]
+  },
+  {
+   "id": "example-2",
+   "name": "Tomas Reyes",
+   "tags": [
+    "teoría política",
+    "escritura"
+   ]
+  },
+  {
+   "id": "example-3",
+   "name": "Ife Okoro",
+   "tags": [
+    "artes",
+    "clima"
+   ]
+  },
+  {
+   "id": "example-4",
+   "name": "Lena Hartmann",
+   "tags": [
+    "economía política",
+    "organización"
+   ]
+  },
+  {
+   "id": "example-5",
+   "name": "Dara Novak",
+   "tags": [
+    "imaginación radical",
+    "escritura"
+   ]
+  },
+  {
+   "id": "example-6",
+   "name": "Sven Lindqvist",
+   "tags": [
+    "investigación",
+    "instituciones"
+   ]
+  },
+  {
+   "id": "example-7",
+   "name": "Noor Haddad",
+   "tags": [
+    "comunes",
+    "economías regenerativas"
+   ]
+  },
+  {
+   "id": "example-8",
+   "name": "Pia Castellanos",
+   "tags": [
+    "teoría",
+    "mundos del arte"
+   ]
+  },
+  {
+   "id": "example-9",
+   "name": "Jonas Weiss",
+   "tags": [
+    "curaduría",
+    "cultura de internet"
+   ]
+  }
+ ],
+ "played_themes": [
+  {
+   "id": "theme-abundance",
+   "title": "Abundancia liberal vs. abundancia radical",
+   "played": "1 de noviembre de 2026"
+  }
+ ]
+}

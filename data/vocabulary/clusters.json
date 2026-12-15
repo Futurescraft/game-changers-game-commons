@@ -1,0 +1,75 @@
+{
+  "_comment": "The map of buzzwords and playing fields on the Playing fields page. Each cluster is a theme: its buzzwords and the fields that belong to it most. Every buzzword and every field is in exactly one cluster. The lines of the map are not written here: they are the suggested pairings in battlegrounds.json, so a field can be joined to a buzzword in another cluster, and those lines are the interesting ones. A buzzword or field missing here is placed by the cluster it is most often paired with (lib/constellation.js).",
+  "clusters": [
+    {
+      "id": "sharing-making",
+      "name": "Sharing, Making & Repair",
+      "blurb": "Everyday things shared, repaired and made together: vehicles, homes, tools, skills and the open designs behind them.",
+      "buzzwords": ["sharing", "circular", "open-source", "collaborative"],
+      "fields": ["ride-sharing", "car-sharing", "bike-sharing", "house-sharing", "skill-sharing", "giveaway-shop", "repair-workshop", "materials-depot", "zero-waste", "fablab", "fairphone", "wikihouse", "copyleft", "p2p-platform"]
+    },
+    {
+      "id": "cooperative-economies",
+      "name": "Cooperative & Community Economies",
+      "blurb": "Ownership, work and money organised by the people who depend on them: cooperatives, local currencies, time banks and community wealth.",
+      "buzzwords": ["cooperative", "solidarity", "wealth"],
+      "fields": ["platform-coop", "cooperative-governance", "co-ownership", "workers-council", "balanced-job-complex", "housing-coop", "time-bank", "community-currency", "cwb", "social-values", "initiative-funding", "public-purchasing"]
+    },
+    {
+      "id": "participation",
+      "name": "Participation & Shared Decisions",
+      "blurb": "Ways for many people to decide together, from budgets and designs to votes and protocols.",
+      "buzzwords": ["participatory", "e-governance"],
+      "fields": ["participatory-budgeting", "liquid-edemocracy", "co-design", "decision-making-power", "civic-protocol-economies"]
+    },
+    {
+      "id": "digital-data",
+      "name": "Digital Systems & Data Power",
+      "blurb": "Connected devices, identities, algorithms and platforms, and who controls the data and the rules they run on.",
+      "buzzwords": ["cyber", "smart", "platform"],
+      "fields": ["internet-of-things", "digital-passport", "algorithmic-governance", "reputation-system", "data-sharing", "alternative-social-media", "digital-inclusion", "digital-wellbeing"]
+    },
+    {
+      "id": "finance-tokens",
+      "name": "Finance, Tokens & Growth",
+      "blurb": "New and old forms of money and investment: crypto tokens, decentralised finance, public risk-taking and the question of growth.",
+      "buzzwords": ["crypto", "abundance"],
+      "fields": ["de-fi", "nft-collection", "something-dao", "regenerative-finance", "network-state", "de-risking", "growth"]
+    },
+    {
+      "id": "climate-energy",
+      "name": "Climate, Energy & Net Zero",
+      "blurb": "The technical and market routes to a low-carbon world: energy, carbon accounting and green city futures.",
+      "buzzwords": ["net-zero", "post-carbon", "sustainable", "solarpunk"],
+      "fields": ["net-zero-arena", "carbon-credits", "renewable-energy", "geoengineering", "urban-eco-futurism"]
+    },
+    {
+      "id": "regeneration",
+      "name": "Regeneration & Rights of Nature",
+      "blurb": "Living systems, rights of nature and decolonial thinking: repairing relations with land, water and other beings.",
+      "buzzwords": ["regenerative", "posthuman", "decolonial"],
+      "fields": ["rights-of-nature", "anthropocene", "ecovillage", "ecosystem-services", "eco-social-transformation"]
+    },
+    {
+      "id": "care-beyond-growth",
+      "name": "Care, Wellbeing & Beyond Growth",
+      "blurb": "Valuing care and wellbeing over output: unpaid work, feminist economics, new measures of success and a basic floor for everyone.",
+      "buzzwords": ["care", "feminist", "wellbeing", "post-growth"],
+      "fields": ["unpaid-care-work", "self-care", "wellbeing-budget", "happiness", "beyond-gdp", "feminist-economics", "measuring-the-unmeasurable", "ubs", "doughnut"]
+    },
+    {
+      "id": "places-services",
+      "name": "Places, Services & Resilience",
+      "blurb": "The streets, homes, water and transport that make a neighbourhood work, and how they cope with shocks.",
+      "buzzwords": ["resilient", "inclusive", "new-urbanism", "development"],
+      "fields": ["street-space", "public-transport", "disaster-recovery", "water-allocation", "housing-and-land", "transition", "new-convenience", "neighbourhood-planning"]
+    },
+    {
+      "id": "foresight",
+      "name": "Foresight & Imagined Futures",
+      "blurb": "Sensing, forecasting and rehearsing what could come: simulations, fictions, predictions and the data behind them.",
+      "buzzwords": ["anticipatory", "imagination-infrastructure"],
+      "fields": ["world-futures-simulations-games", "institutional-fiction", "predictive-analytics", "citizens-as-sensors"]
+    }
+  ]
+}

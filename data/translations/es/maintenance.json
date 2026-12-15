@@ -1,0 +1,92 @@
+{
+ "summary": "La parte de la plataforma de cada pago cubre primero los costes permanentes. El fondo la complementa y paga el resto mediante propuestas.",
+ "covers": [
+  {
+   "id": "technical",
+   "title": "Cuidado técnico",
+   "text": "Alojamiento, copias de seguridad, seguridad, corrección de errores, accesibilidad y mantener abierto el código.",
+   "who": "Desarrolladoras y administradores de sistemas"
+  },
+  {
+   "id": "moderation",
+   "title": "Moderación y cuidados",
+   "text": "Revisión de cartas, ilustraciones y grabaciones, y gestión de correcciones de consentimiento y de créditos.",
+   "who": "Moderación"
+  },
+  {
+   "id": "documentation",
+   "title": "Documentación y archivo",
+   "text": "Transcripciones, subtítulos y metadatos, para que el archivo siga siendo legible.",
+   "who": "Documentalistas y archiveras"
+  },
+  {
+   "id": "official",
+   "title": "Sesiones oficiales",
+   "text": "La sesión mensual: curaduría, facilitación, comentaristas, investigadora, artista, quienes juegan, alojamiento y subtitulado.",
+   "who": "Curadurías, facilitadoras, jugadoras y jugadores, anfitrionas, investigadoras y artistas"
+  },
+  {
+   "id": "stewardship",
+   "title": "Custodia y administración",
+   "text": "Contabilidad, informes públicos, revisión jurídica de la licencia y coordinación.",
+   "who": "El grupo de custodia"
+  },
+  {
+   "id": "localisation",
+   "title": "Traducción y localización",
+   "text": "La interfaz, los manuales y los mazos básicos en más idiomas, con traductoras remuneradas.",
+   "who": "Traductoras"
+  }
+ ],
+ "pool_access": {
+  "title": "Otras sesiones también pueden usar el fondo",
+  "text": "El fondo no es solo para la sesión mensual oficial. Cualquier sesión puede pedirle apoyo: una edición comunitaria, un seminario, una asamblea, un festival, una escuela. Una solicitud dice qué es la sesión, quién participa y qué necesita, como una persona que facilite, subtitulado, una traductora, honorarios para quien juega, un local o impresión, y qué vuelve a los comunes. Puede ser documentación en el archivo, con el consentimiento de todas las personas implicadas, y lo que la sesión produce compartido bajo la licencia. Una parte del fondo se reserva para quienes organizan por primera vez y para lugares y comunidades a los que el archivo todavía no llega."
+ },
+ "priorities": [
+  {
+   "id": "first",
+   "title": "Primeros pasos",
+   "intro": "Lo que debe existir antes de que pueda abrirse la plataforma compartida y celebrarse la primera sesión oficial.",
+   "items": [
+    "Un servidor compartido con cuentas e inicio de sesión, alojado y con copias de seguridad",
+    "Moderación y una cola de revisión para cartas, ilustraciones, liberaciones y grabaciones",
+    "Pagos reales: con tarjeta y por banco, retenidos hasta alcanzar la meta, la devolución a los 60 días y un libro de cuentas público de a dónde fue el dinero",
+    "La primera sesión oficial, haya financiación o no (mientras tanto la curaduría cubre los honorarios de quienes hablen)",
+    "Documentación de las primeras sesiones, con transcripciones revisadas por una persona",
+    "La licencia revisada por una persona jurista"
+   ]
+  },
+  {
+   "id": "next",
+   "title": "Lo siguiente",
+   "intro": "Lo que hace que los comunes sean utilizables por otras personas.",
+   "items": [
+    "Recibir sesiones enviadas por espejos, con una cola de moderación y una manera de convertirlas en ediciones",
+    "Votos agregados: que la curaduría cierre una votación con los votos de todo el mundo, y no con los de un solo navegador",
+    "Solicitudes para ser curaduría, para jugar y para pedir al fondo apoyo para una sesión",
+    "Una etiqueta de IA en cartas e ilustraciones, y un estado de máquina o revisado en las transcripciones",
+    "Herramientas locales para transcripciones y marcas de tiempo probadas con grabaciones reales, y la guía al día",
+    "La interfaz y los mazos básicos en más idiomas",
+    "Relojes de equipo en la mesa, una vez probados en sesiones reales"
+   ]
+  },
+  {
+   "id": "stretch",
+   "title": "Metas ambiciosas y diseños en preparación",
+   "intro": "Ideas, no promesas. Los comunes decidirían cada una cuando esté lista.",
+   "items": [
+    "Otros centros de comunes de juego bajo la misma licencia, capaces de intercambiar cartas, ilustraciones y ediciones con este",
+    "Copias autoalojadas que puedan sincronizarse, para que una comunidad pueda tener la suya y seguir formando parte del archivo",
+    "Una pantalla de puntuación en directo para el público en eventos presenciales, desde sus propios teléfonos",
+    "Mazos y tableros listos para imprimir bajo demanda, con el crédito impreso en cada carta",
+    "Versiones accesibles del juego: lector de pantalla, audiodescripción, lengua de signos y subtitulado de cada sesión grabada",
+    "Un libro de cuentas público de bajo consumo con los créditos y liberaciones",
+    "Capital semilla del fondo para juegos hermanos que sigan los mismos principios"
+   ]
+  }
+ ],
+ "creator": {
+  "line": "El creador, Rok Kranjc, recibe 20.000 BREAD una sola vez, una pequeña parte del fondo de Game Commons, por ocho años de trabajo en el juego. Después no hay ningún otro reclamo y todo el fondo va a mantenimiento.",
+  "note": "El grupo de custodia decide cuándo se paga y lo publica. Los motivos están en la página de Financiación."
+ }
+}

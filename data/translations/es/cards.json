@@ -1,0 +1,825 @@
+{
+ "challenge-02": {
+  "title": "Encuadre del comportamiento del consumidor",
+  "text": "La acción ambiental se enmarca exclusivamente como una cuestión de cambio en el comportamiento de consumo."
+ },
+ "challenge-03": {
+  "title": "Agotamiento por trabajos basura",
+  "text": "Tener un «trabajo basura» y trabajar horas y horas deja poco tiempo para buscar, conectar o implicarse."
+ },
+ "challenge-04": {
+  "title": "El mito del Homo economicus",
+  "text": "Homo economicus: relatos interminables sobre seres humanos como maximizadores egoístas de beneficio."
+ },
+ "challenge-05": {
+  "title": "Movimientos locales fragmentados",
+  "text": "A las iniciativas locales marginadas les cuesta conectar con movimientos más amplios de cambio social."
+ },
+ "challenge-06": {
+  "title": "Bloqueo de la innovación",
+  "text": "Faltan espacios desregulados para la innovación inclusiva y para probar economías dirigidas por la comunidad."
+ },
+ "challenge-07": {
+  "title": "La trampa del localismo",
+  "text": "La gente se centra demasiado en la resiliencia local y no en los factores sistémicos del cambio global."
+ },
+ "challenge-08": {
+  "title": "Solucionismo tecnológico",
+  "text": "El solucionismo tecnológico para todo tipo de problemas sociales y ambientales está demostrando ser muy resistente."
+ },
+ "challenge-09": {
+  "title": "Encierro en el crecimiento",
+  "text": "La política de sostenibilidad está dominada por un futuro de sentido único que consiste solo en crecimiento."
+ },
+ "challenge-10": {
+  "title": "Captura por las élites del diseño",
+  "text": "Captura del espacio de innovación por «élites del diseño» con intereses creados en el statu quo."
+ },
+ "challenge-11": {
+  "title": "Exclusión democrática",
+  "text": "Las generaciones futuras y los no humanos quedan excluidos de los procesos políticos establecidos."
+ },
+ "challenge-12": {
+  "title": "Fragmentación de la realidad",
+  "text": "Las noticias falsas, los «hechos alternativos» y las conspiraciones en redes sociales conducen a una fractura de la realidad."
+ },
+ "challenge-13": {
+  "title": "Fragmentación institucional",
+  "text": "Fragmentación institucional: no se vislumbra ningún marco regulador multisectorial y sinérgico."
+ },
+ "challenge-14": {
+  "title": "Cortoplacismo",
+  "text": "El cortoplacismo de los ciclos electorales no favorece una visión y una planificación sostenidas a largo plazo."
+ },
+ "challenge-15": {
+  "title": "Influencia corporativa",
+  "text": "El poder de presión y la influencia mediática de empresas «demasiado grandes para caer» y de conglomerados transnacionales."
+ },
+ "challenge-16": {
+  "title": "Parcheo de las ONG",
+  "text": "Las ONG son tan buenas parcheando las insuficiencias del mercado que el cambio sistémico parece casi innecesario."
+ },
+ "challenge-17": {
+  "title": "Futuros distópicos",
+  "text": "Las imágenes públicas del futuro están bombardeadas por distopías y apocalipsis de supervivencia."
+ },
+ "challenge-18": {
+  "title": "Descontento con la gobernanza",
+  "text": "El malestar general con la gobernanza, que nace en parte de la desigualdad económica, provoca cascadas de votos de protesta y crea una oleada de países disfuncionales."
+ },
+ "challenge-20": {
+  "title": "Carencia de vocabulario analítico",
+  "text": "La virtualización de un número creciente de actividades económicas señala una crisis de control en gestación, para la que carecemos de un vocabulario analítico."
+ },
+ "challenge-21": {
+  "title": "Crítica al imaginario de los comunes",
+  "text": "Filósofos, juristas y economistas de Occidente se han dedicado a una especie de invocación intelectual de un afuera del capital que podría existir en otro lugar. Esa cosmología de los comunes siempre ha parecido construida y abstracta, nunca plena."
+ },
+ "challenge-22": {
+  "title": "Agotamiento del código abierto",
+  "text": "Las tecnologías libres y de código abierto llevan a una autoexplotación masiva de las personas que las desarrollan."
+ },
+ "challenge-23": {
+  "title": "Estancamiento democrático",
+  "text": "Las llamadas democracias occidentales han asumido la democracia representativa como algo dado y no han invertido en innovar sus capacidades de gobernanza."
+ },
+ "challenge-24": {
+  "title": "Cultura de la autooptimización",
+  "text": "Las personas que impulsan el cambio han dejado de buscar un cambio político de fondo y, en su lugar, persiguen una triple cuenta de resultados o se centran en el crecimiento personal."
+ },
+ "challenge-26": {
+  "title": "Relato de la paz del mundo conectado",
+  "text": "El mundo conectado como vector de paz."
+ },
+ "intervention-02": {
+  "title": "Biblioteca de futuros Anticipedia",
+  "text": "Anticipedia: una biblioteca de visiones capitalistas y poscapitalistas del futuro de todo el mundo."
+ },
+ "intervention-03": {
+  "title": "Preexperiencias de futuro en RA/RV",
+  "text": "Un movimiento de RA/RV que da vida a preexperiencias de posibilidades de utopía real aquí y ahora."
+ },
+ "intervention-04": {
+  "title": "Micromecenazgo de innovación abierta",
+  "text": "Una plataforma de micromecenazgo para la innovación radical de código abierto y los presupuestos participativos electrónicos."
+ },
+ "intervention-05": {
+  "title": "Mapeo de ciencia ciudadana",
+  "text": "Un proyecto de ciencia ciudadana que cartografía iniciativas sociales y ecológicas, sus ambiciones y sus desafíos."
+ },
+ "intervention-06": {
+  "title": "Campamento de colaboración",
+  "text": "Un campamento de colaboración que fomenta sinergias entre iniciativas de base y el gobierno municipal."
+ },
+ "intervention-07": {
+  "title": "Asambleas de futuros",
+  "text": "Establecer una tradición de asambleas abiertas al estilo de los ayuntamientos para imaginar futuros y practicar la democracia deliberativa."
+ },
+ "intervention-08": {
+  "title": "Red de solidaridad translocal",
+  "text": "Establecer una red de solidaridad translocal de iniciativas de todo el mundo que sean relevantes para la tuya."
+ },
+ "intervention-09": {
+  "title": "Festivales de futuros",
+  "text": "Festivales de futuros: espacios efímeros donde se cocrean y se representan prácticas económicas diversas."
+ },
+ "intervention-10": {
+  "title": "Democracia del juego",
+  "text": "Una iniciativa de diseño de juegos que promueve la participación pública crítica con economías alternativas diversas."
+ },
+ "intervention-11": {
+  "title": "Teatro de guerrilla",
+  "text": "Un grupo de teatro de guerrilla que representa en las calles de la ciudad alternativas radicales a las sociedades neoliberales alienadas."
+ },
+ "intervention-12": {
+  "title": "Monitoreo de los límites planetarios",
+  "text": "Inventar nuevas maneras de definir, evaluar o monitorear las transformaciones dentro de los límites planetarios."
+ },
+ "intervention-13": {
+  "title": "Carta abierta científica",
+  "text": "Una carta abierta firmada por cientos de científicos que señala el camino hacia una transformación poscapitalista."
+ },
+ "intervention-14": {
+  "title": "Ciencia ficción poscapitalista",
+  "text": "Escribes, junto a Kim Stanley Robinson, la mejor novela de ficción poscapitalista de la historia."
+ },
+ "intervention-15": {
+  "title": "Negociaciones climáticas alternativas",
+  "text": "Presentas alternativas a las políticas neoliberales en las mesas de debate de las próximas negociaciones climáticas."
+ },
+ "intervention-16": {
+  "title": "Wikileaks de las transiciones",
+  "text": "Un Wikileaks de las personas que impulsan la transición expone el lado oculto de los asuntos entre bastidores."
+ },
+ "intervention-17": {
+  "title": "Acción directa en el parlamento",
+  "text": "Te alías con Extinction Rebellion y te pegas, desnuda o desnudo, al edificio del parlamento."
+ },
+ "intervention-18": {
+  "title": "Hackatón de los comunes",
+  "text": "Hackatón: una plataforma interdisciplinar donde las personas miembros intercambian ideas y desarrollan proyectos."
+ },
+ "intervention-19": {
+  "title": "Infraestructura de Comunes Paralelos",
+  "text": "Una estructura paralela a la economía o la gobernanza, o parásita de ellas, a la que las personas pueden sumarse voluntariamente y que se activa con un número suficiente de participantes."
+ },
+ "intervention-20": {
+  "title": "Red biorregional",
+  "text": "Una red emergente de ecoaldeas y centros que establecen redes alimentarias biorregionales, llegando así a millones de personas e infundiéndoles el espíritu de los comunes."
+ },
+ "intervention-22": {
+  "title": "Financiación cripto de los comunes",
+  "text": "Aunque todavía sea «más fácil imaginar el fin del mundo que el fin del capitalismo», los tokens cripto y los NFT hacen un poco más fácil aprovechar el fin del capitalismo para conseguir los fondos que necesitarás para construir mundos nuevos."
+ },
+ "intervention-24": {
+  "title": "Caballo de Troya institucional",
+  "text": "Utilizas instituciones culturales para resguardarte tras el lema «es solo arte» mientras sigues experimentando con aplicaciones reales de una infraestructura económica poscapitalista y de coordinación social."
+ },
+ "intervention-25": {
+  "title": "Redes locales de intercambio",
+  "text": "Las comunidades desarrollan espontáneamente una cooperación local compartiendo bienes y servicios fuera de los sistemas financieros."
+ },
+ "intervention-26": {
+  "title": "Canción de protesta viral",
+  "text": "Escribes una canción viral sobre derribar el patriarcado que suena en la toma de posesión del presidente."
+ },
+ "wildcard-02": {
+  "title": "Apagón por tormenta solar",
+  "text": "Tormenta solar: toda la infraestructura de internet y telecomunicaciones queda achicharrada.",
+  "in_game_effect": "Durante las próximas 3 rondas, todos los equipos deben construir sus historias sin colaboración."
+ },
+ "wildcard-03": {
+  "title": "Colapso de la infraestructura",
+  "text": "La infraestructura técnica esencial se desmorona por falta de mantenimiento a cargo de desarrolladores sin remunerar y se lleva por delante toda la comunicación por chat.",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo que sacó esta carta pierde 20 segundos de su temporizador de narración."
+ },
+ "wildcard-04": {
+  "title": "Caída de Discord",
+  "text": "Los servidores de Discord están caídos. Las activistas necesitan tiempo para pasarse a otra herramienta de comunicación (de código abierto).",
+  "in_game_effect": "Durante la próxima ronda, el equipo de transformación debe construir su historia sin colaboración."
+ },
+ "wildcard-05": {
+  "title": "Golpe de suministros alienígena",
+  "text": "Los alienígenas por fin se han desenmascarado y han tomado por la fuerza los suministros estratégicos del mundo.",
+  "in_game_effect": "Durante las próximas 2 rondas, elige un campo del proyecto. Ambos equipos reciben -1 en su puntuación media allí."
+ },
+ "wildcard-06": {
+  "title": "Oligarquía completa",
+  "text": "Oligarquía completa. Imaginar futuros es ahora una actividad prohibida.",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo de transformación no puede jugar cartas en un campo del proyecto elegido."
+ },
+ "wildcard-07": {
+  "title": "Homo Technicus",
+  "text": "Homo Technicus: un nuevo y prometedor género engendrado por la llegada de los mercados libres.",
+  "in_game_effect": "Durante las próximas 2 rondas, las intervenciones y los desafíos relacionados con la tecnología reciben +1 en su puntuación media."
+ },
+ "wildcard-08": {
+  "title": "Levantamiento masivo de jóvenes",
+  "text": "Durante meses, una chica sola protesta frente al parlamento nacional. Este año se le suman millones. Al parecer no van a parar.",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo de transformación gana 20 segundos extra de tiempo de narración."
+ },
+ "wildcard-09": {
+  "title": "Avance de los derechos de la naturaleza",
+  "text": "Los derechos de la naturaleza han recibido un impulso sustancial en la legislación, con profundos efectos en cadena.",
+  "in_game_effect": "Durante las próximas 2 rondas, las intervenciones relacionadas con la ecología no pueden ser cooptadas ni desafiadas."
+ },
+ "scenario-olympiad": {
+  "title": "Olimpiada de la innovación",
+  "text": "Olimpiada de la innovación",
+  "scenario_label": "Olimpiada"
+ },
+ "scenario-olympiad-a": {
+  "title": "Otra feria mundial",
+  "text": "Otra feria mundial, otra oportunidad para impulsar nuestra agenda neoliberal",
+  "scenario_label": "Olimpiada: escenario Capitalismo",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo del statu quo gana 20 segundos extra de tiempo de narración."
+ },
+ "scenario-olympiad-b": {
+  "title": "Cocreación de soluciones glocales",
+  "text": "Un giro radical hacia la cocreación de soluciones glocales",
+  "scenario_label": "Olimpiada: escenario Comunalismo",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo de transformación recibe +1 en la puntuación media de las cartas con la etiqueta comunidad."
+ },
+ "scenario-automation": {
+  "title": "Automatización",
+  "text": "Automatización",
+  "scenario_label": "Automatización"
+ },
+ "scenario-automation-a": {
+  "title": "Trabajar menos, ser más esclavos",
+  "text": "La gente trabaja menos, pero está más esclavizada que nunca por el capitalismo",
+  "scenario_label": "Automatización: escenario Capitalismo",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo de transformación debe construir su historia sin colaboración."
+ },
+ "scenario-automation-b": {
+  "title": "Tiempo para cocrear",
+  "text": "La gente tiene más tiempo para cocrear nuevas economías",
+  "scenario_label": "Automatización: escenario Comunalismo",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo de transformación gana 20 segundos extra de tiempo de narración."
+ },
+ "scenario-rioters": {
+  "title": "Alborotadores",
+  "text": "Una nueva clase de alborotadores ha asaltado el edificio del gobierno",
+  "scenario_label": "Alborotadores"
+ },
+ "scenario-rioters-a": {
+  "title": "El colmo de la posverdad",
+  "text": "Hemos llegado al colmo de la posverdad",
+  "scenario_label": "Alborotadores: escenario Capitalismo",
+  "in_game_effect": "El público elige una palabra o una frase. Durante las próximas 2 jugadas, todas las historias deben usarla."
+ },
+ "scenario-rioters-b": {
+  "title": "La policía se les une",
+  "text": "Hasta la policía empieza a unirse a ellos. No se irán hasta que se implemente el cambio.",
+  "scenario_label": "Alborotadores: escenario Comunalismo",
+  "in_game_effect": "El equipo de transformación gana una ficha de Caballo de Troya."
+ },
+ "scenario-covid": {
+  "title": "Covid",
+  "text": "La carta del Covid: sabías que tenía que haber una",
+  "scenario_label": "Covid"
+ },
+ "scenario-covid-a": {
+  "title": "Una solución a la pandemia en tiempo récord",
+  "text": "El tecnocapital fabrica una solución global a la pandemia en tiempo récord",
+  "scenario_label": "Covid: escenario Capitalismo",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo del statu quo recibe +1 en la puntuación media de las cartas con la etiqueta tecnología."
+ },
+ "scenario-covid-b": {
+  "title": "Reevaluar lo que importa",
+  "text": "La gente reevalúa lo que más importa en la vida, en especial unos servicios públicos de calidad",
+  "scenario_label": "Covid: escenario Comunalismo",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo de transformación recibe +1 en la puntuación media de las cartas con la etiqueta comunes."
+ },
+ "challenge-27": {
+  "title": "Escala: todo o nada",
+  "text": "Aunque hay muchos proyectos de base, siempre llega un momento decisivo cuando toca crecer en escala, y casi siempre se rompen."
+ },
+ "challenge-28": {
+  "title": "Psyop de la cohorte",
+  "text": "Una psyop rompe la cohorte. ¿Qué es real ya?"
+ },
+ "intervention-27": {
+  "title": "LARP de economías alternativas",
+  "text": "Un LARP que permite ensayar economías alternativas y difunde alfabetización poscapitalista y capacidad de organización."
+ },
+ "intervention-28": {
+  "title": "Taller Plastikov v2",
+  "text": "Imprime el taller Plastikov v2."
+ },
+ "wildcard-10": {
+  "title": "Los archivos Epstein",
+  "text": "¡¡¡¡Publiquen los archivos Epstein!!!!",
+  "in_game_effect": "Una vez, el equipo que sacó esta carta mira la mano de un rival."
+ },
+ "wildcard-11": {
+  "title": "Predecibilidad total",
+  "text": "Se recopilan tantos datos que cada persona se vuelve totalmente predecible, desde que nace hasta que muere.",
+  "in_game_effect": "Se guarda en la mano. Una vez, después de que el otro equipo haya elegido una carta y un campo, el equipo que sacó esta carta puede obligarlo a contar la historia de esa misma carta en otro campo, a su elección."
+ },
+ "act-c01": {
+  "title": "Un inicio sin seguro",
+  "text": "Tu servicio compartido no puede arrancar hasta que alguien averigüe cómo asegurarlo."
+ },
+ "act-c02": {
+  "title": "Cada vez más lejos",
+  "text": "A medida que una iniciativa crece, sus integrantes corren el riesgo de perder las relaciones personales que les permitían resolver las cosas de manera informal."
+ },
+ "act-c05": {
+  "title": "El banco dice que no",
+  "text": "Un banco rechaza a tu cooperativa porque le parece que su estructura es demasiado complicada."
+ },
+ "act-i01": {
+  "title": "Círculos pequeños",
+  "text": "Gestiona los recursos compartidos en grupos pequeños cuyos integrantes se conocen y acuerdan su uso conversando directamente."
+ },
+ "act-i04": {
+  "title": "Una red que te ayuda a empezar",
+  "text": "Pide a una red cooperativa con experiencia que ayude a los grupos nuevos con el trabajo práctico y administrativo de arrancar."
+ },
+ "act-i06": {
+  "title": "Un día de prueba",
+  "text": "Deja que la gente pruebe un servicio compartido en un evento vecinal relajado, con algo para picar y tiempo para conocerse."
+ },
+ "act-n19": {
+  "title": "Trabajo gratis esperado",
+  "text": "Tu proyecto invita a la gente a participar y aprender. Esperan que tú hagas el trabajo por ellos."
+ },
+ "act-c12": {
+  "title": "Rutinas atrapadas",
+  "text": "Las rutinas diarias cuesta cambiarlas cuando los servicios, la infraestructura y el tiempo disponibles mantienen en pie los viejos hábitos."
+ },
+ "act-c13": {
+  "title": "La opción verde cuesta más",
+  "text": "La opción más verde cuesta más y presiona aún más a los hogares que ya apenas llegan a fin de mes."
+ },
+ "act-i10": {
+  "title": "Reparar juntas y juntos",
+  "text": "Abre un taller con herramientas compartidas donde la gente aprenda a reparar cosas en conjunto."
+ },
+ "act-i20": {
+  "title": "Alternativas antes que sanciones",
+  "text": "Acompaña las medidas que desalientan las actividades contaminantes con alternativas prácticas que la gente realmente pueda usar."
+ },
+ "act-c08": {
+  "title": "Entra más de lo que sale",
+  "text": "Tu proyecto acepta todos los bienes donados. Llega más de lo que sale, pero no quieres tirar nada."
+ },
+ "act-n20": {
+  "title": "Tiempo de organización sin paga",
+  "text": "Sostener un servicio vecinal exige tiempo de organización sin paga, que quienes tienen trabajo y responsabilidades de cuidado no siempre tienen."
+ },
+ "act-i13": {
+  "title": "Amabilidad radical",
+  "text": "Da la bienvenida a todo el mundo e invítalo a aportar. Habla de los problemas de frente, sin juzgar a las personas involucradas."
+ },
+ "act-i43": {
+  "title": "El excedente encuentra hogar",
+  "text": "Organiza que los materiales que un proyecto no puede usar lleguen a otro que sí pueda aprovecharlos."
+ },
+ "act-n01": {
+  "title": "Formularios que no puedes leer",
+  "text": "Hay ayuda por la inundación, pero los formularios usan un idioma que algunos residentes no pueden leer y servicios digitales que les cuesta usar."
+ },
+ "act-n02": {
+  "title": "Ayuda según la necesidad",
+  "text": "Ajusta el apoyo para la recuperación a lo que necesita cada hogar, en vez de dar la misma ayuda a todos."
+ },
+ "act-n04": {
+  "title": "Mapear riesgo y desventaja",
+  "text": "Mapea los riesgos climáticos junto con los ingresos y otras desventajas, y luego invierte más donde coinciden un riesgo alto y pocos recursos."
+ },
+ "act-n22": {
+  "title": "Techo compartido, veto compartido",
+  "text": "Quieres cambiar un edificio compartido, pero necesitas el acuerdo de otras personas, incluso para instalar paneles solares."
+ },
+ "act-n23": {
+  "title": "Solar para quienes no tienen techo",
+  "text": "Permite que quienes no tienen un techo adecuado inviertan juntos en paneles solares en una escuela o un gimnasio."
+ },
+ "act-n24": {
+  "title": "Una persona, un voto",
+  "text": "Da a cada integrante de la cooperativa un voto igual, haya invertido poco dinero o mucho."
+ },
+ "act-c06": {
+  "title": "Espacio prometido, no entregado",
+  "text": "El municipio promete un espacio para tu proyecto, pero la mayor parte sigue sin estar disponible."
+ },
+ "act-n03": {
+  "title": "Consejos imposibles de seguir",
+  "text": "Los consejos para el clima extremo son difíciles de seguir sin suficiente dinero, una vivienda adecuada o flexibilidad en el trabajo."
+ },
+ "act-i07": {
+  "title": "De estacionamiento a jardín de lluvia",
+  "text": "Usa el espacio que libera compartir para otra necesidad local, como jardines que recogen agua de lluvia donde antes había estacionamientos."
+ },
+ "act-c23": {
+  "title": "Solo tarjeta",
+  "text": "Un servicio compartido solo acepta pagos con tarjeta. Quienes dependen del efectivo no pueden usarlo."
+ },
+ "act-c21": {
+  "title": "Un idioma que no es el tuyo",
+  "text": "Invitan a la gente a participar, pero la discusión se da en un idioma que les cuesta hablar."
+ },
+ "act-c18": {
+  "title": "El usuario promedio",
+  "text": "Planificar en torno a un «usuario promedio» deja fuera a las personas cuyas necesidades y circunstancias son distintas."
+ },
+ "act-i40": {
+  "title": "Un coach de movilidad",
+  "text": "Ofrece orientación personal para ayudar a la gente a usar servicios que no conoce, como el transporte público o los vehículos compartidos."
+ },
+ "act-i27": {
+  "title": "Que se pueda asistir",
+  "text": "Ofrece traducción, cuidado infantil y pago por el tiempo de las personas, y celebra las reuniones cuando puedan asistir."
+ },
+ "act-i25": {
+  "title": "Recorridos cotidianos",
+  "text": "Reúne relatos detallados de la vida cotidiana, como los recorridos de la gente, para descubrir necesidades que las estadísticas generales pueden pasar por alto."
+ },
+ "act-c19": {
+  "title": "La voz más fuerte",
+  "text": "Quienes hablan con seguridad y insistencia dominan la discusión, mientras el conocimiento de los demás no se escucha."
+ },
+ "act-c20": {
+  "title": "Decidido antes de llegar",
+  "text": "Invitan a la gente a discutir un plan cuyas decisiones principales ya están tomadas."
+ },
+ "act-c31": {
+  "title": "Muchas reuniones, un solo grupo",
+  "text": "Distintos departamentos públicos organizan reuniones separadas con el mismo grupo, sin saber lo que hacen los demás."
+ },
+ "act-c32": {
+  "title": "Sin grupo, sin fondos",
+  "text": "Los fondos van a grupos vecinales organizados. Quienes no tienen un grupo activo corren el riesgo de quedarse sin apoyo."
+ },
+ "act-i33": {
+  "title": "El siguiente paso, con nombre",
+  "text": "Para cada preocupación local, nombra la siguiente acción, quién es responsable y qué pueden decidir las y los residentes."
+ },
+ "act-i35": {
+  "title": "El municipio respalda a los residentes",
+  "text": "Da a los proyectos dirigidos por residentes financiación, ayuda práctica y contactos dentro del municipio."
+ },
+ "act-n15": {
+  "title": "Pensar en voz alta en grupos pequeños",
+  "text": "Discute las ideas en grupos pequeños para que la gente pueda pensar en voz alta y aportar sin tener que presentar un argumento terminado."
+ },
+ "act-i16": {
+  "title": "Todos alrededor de una mesa",
+  "text": "Reúne a quienes usan, gestionan y son dueños de un lugar, junto con el municipio, para comparar necesidades y encontrar maneras de cooperar."
+ },
+ "sotp-c01": {
+  "title": "Promesa de ganar, ganar y ganar",
+  "text": "La plataforma promete que todos se benefician: productores, clientes, fundadores. Este relato de ganar, ganar y ganar adormece la desconfianza de la gente."
+ },
+ "sotp-c02": {
+  "title": "La lotería del hipercrecimiento",
+  "text": "El capital de riesgo busca un hipercrecimiento en el menor tiempo posible. Aunque muy pocos llegarán a ser multimillonarios, el aspecto de lotería de esta estrategia darwinista y despiadada sigue atrayendo a muchos."
+ },
+ "sotp-c03": {
+  "title": "Ganancias privadas, costos compartidos",
+  "text": "El núcleo de la lógica capitalista sigue siendo socializar los costos y privatizar las ganancias bajo la bandera de la elección personal y la comodidad. Las externalidades no son un error, son una característica."
+ },
+ "sotp-c04": {
+  "title": "Resignados al rastreo",
+  "text": "Por resignación y frustración, los consumidores aceptan que los rastreen y entregan sus datos personales, aunque en el fondo preferirían no hacerlo."
+ },
+ "sotp-c05": {
+  "title": "Realismo de plataforma",
+  "text": "En unos pocos años, las grandes tecnológicas han logrado inculcar en el público un estado de realismo de plataforma. Tantas personas no logran imaginar cómo podrían funcionar sin ellas la comunicación global, los medios, las búsquedas y demás."
+ },
+ "sotp-c06": {
+  "title": "Gobernanza invisible",
+  "text": "La tarea explícita de las empresas es permanecer invisibles y, por lo tanto, no rendir cuentas. Su guía se siente como una abstracta «gobernanza algorítmica», el dominio de la IA y los grandes datos."
+ },
+ "sotp-c07": {
+  "title": "Regular a los regulados",
+  "text": "¿Cómo pueden tener dientes los reguladores y las estructuras de gobernanza cuando su internet depende en gran medida de los mismos productos y servicios que se supone que deben regular?"
+ },
+ "sotp-c08": {
+  "title": "Sobredosis de diagnóstico",
+  "text": "Tanto lamento y tanta sobredosis de diagnóstico teórico pueden bloquear la acción que hace falta. Hay demasiados escándalos y pocas historias sobre las alternativas y sus avances."
+ },
+ "sotp-c09": {
+  "title": "Cacofonía y agotamiento",
+  "text": "Las multitudes parlanchinas crean una cacofonía ininteligible. Sin un relato coherente y estabilizador, los movimientos siguen siendo reactivos, dispersos y precarios, siempre en riesgo de agotamiento y desilusión."
+ },
+ "sotp-c10": {
+  "title": "Espacio para redes menores",
+  "text": "Las redes menores no pueden nacer bajo los reflectores de una plataforma. La autonomía aplicada es tanto una habilidad como un derecho básico. Sin ella, la autoorganización se vuelve aleatoria, efímera y reactiva."
+ },
+ "sotp-c11": {
+  "title": "¿Descentralización para quién?",
+  "text": "La descentralización por sí sola no es una panacea. Basta mirar las finanzas especulativas y los sueños cripto libertarios para encontrar pistas sobre quién se entusiasma más con la descentralización y por qué."
+ },
+ "sotp-c12": {
+  "title": "Software que agota",
+  "text": "El software «bueno» existe, pero se rompe, confunde y agota incluso a quienes lo hacen. Las personas usuarias comunes vuelven a las grandes tecnológicas por pura funcionalidad."
+ },
+ "sotp-i01": {
+  "title": "Puntos de encuentro",
+  "text": "En lugar de plataformas, construye puntos de encuentro. Estos centros o nodos pueden diseñarse como puntos de agregación, centros de actividad temporales. Mientras la plataforma apunta al intercambio económico y a la extracción (de datos), tu objetivo es crear lo común."
+ },
+ "sotp-i02": {
+  "title": "De los likes a las decisiones",
+  "text": "Crea una aplicación de redes sociales orientada a objetivos, no a compartir por compartir. Así pasamos de los perfiles a los proyectos, de los likes a las decisiones."
+ },
+ "sotp-i03": {
+  "title": "Infraestructura digital pública",
+  "text": "Desplataformiza el paradigma de plataforma - pon la infraestructura digital pública en el centro de cada estrategia de soberanía y pasa de una economía de plataformas a una economía de protocolos"
+ },
+ "sotp-i04": {
+  "title": "Prevenir los datos, no protegerlos",
+  "text": "Las alternativas a Airbnb o Uber pueden basarse en la prevención de datos, no en su protección. Dale una oportunidad al P2P. Crea otras formas de buscar información y de buscarnos entre nosotros."
+ },
+ "sotp-i05": {
+  "title": "Éxodo de las grandes tecnológicas",
+  "text": "Haz una campaña por el éxodo y la migración de las grandes tecnológicas hacia las alternativas que ya existen. (Opcional) Usa memes potentes a tu favor."
+ },
+ "sotp-i06": {
+  "title": "Lo offline importa",
+  "text": "Una campaña de «lo offline importa» que se centre en la poesía y la estética de la (auto)organización más allá de los partidos políticos, las iniciativas locales, las cooperativas y el modelo tradicional de los sindicatos."
+ },
+ "sotp-i07": {
+  "title": "Medios lentos",
+  "text": "Crea «medios lentos» que trabajen de manera activa e intencional contra la idea del capitalismo de plataformas de que la velocidad y la eficiencia siempre son deseables y productivas."
+ },
+ "sotp-i08": {
+  "title": "Volver las plataformas contra sí mismas",
+  "text": "Proyectos que se infiltran en las plataformas de las grandes tecnológicas y ayudan a los usuarios a alejarse de ellas."
+ },
+ "sotp-i09": {
+  "title": "Protocolos de Bandung",
+  "text": "Protocolos de Bandung - redes organizadas que desarrollan e implementan alternativas de internet más allá de Silicon Valley y Pekín."
+ },
+ "sotp-i10": {
+  "title": "Un stack público",
+  "text": "¿Cómo se arregla un internet roto? Haciendo que internet vuelva a ser sexy. Crea un «Public Stack», una colección de alternativas abiertas, justas y seguras."
+ },
+ "sotp-i11": {
+  "title": "Socializar la infraestructura",
+  "text": "Revierte la toma silenciosa de los órganos de gobernanza de internet por parte de las grandes tecnológicas y socializa infraestructuras vitales como los servicios en la nube, los centros de datos y las redes de fibra, incluidos los cables submarinos."
+ },
+ "sotp-i12": {
+  "title": "Muchos mundos de la tecnología",
+  "text": "Rompe el consenso de la «gobernanza global». De Lagos a Lahore y de Bandung a Berlín, tenemos que unirnos y crear colectivamente una cosmotécnica del futuro capaz de sabotear el destino planetario."
+ },
+ "pw-i01": {
+  "title": "LARP de futuros comunitarios",
+  "text": "Inventa, junto a otras personas, una sociedad radicalmente distinta. Representa su vida cotidiana, revisa su mundo y sus reglas a partir de la experiencia, y repite."
+ },
+ "pw-i02": {
+  "title": "Partido político como protocolo abierto",
+  "text": "Diseña un partido político en parte ficticio que cualquiera pueda convocar para redactar políticas radicales y diseñar actuaciones públicas o en línea que muestren cómo podrían funcionar."
+ },
+ "pw-i03": {
+  "title": "Radio desde un presente paralelo",
+  "text": "Investigadores, artistas y profesionales coproducen noticias de una sociedad poscapitalista imaginada. Los oyentes llaman como habitantes para cuestionar los reportajes y dar forma a los acontecimientos."
+ },
+ "pw-i04": {
+  "title": "Protocolitos para el aprovisionamiento mutuo",
+  "text": "Organiza la ayuda mutua mediante pequeños acuerdos voluntarios que los grupos pueden probar, revisar y combinar."
+ },
+ "pw-i05": {
+  "title": "Simulador de economía mutualista",
+  "text": "Simula la fundación de una economía autoorganizada. Deja que quienes juegan negocien cómo sostenerla ante la escasez, el crecimiento y las necesidades cambiantes."
+ },
+ "pw-i06": {
+  "title": "Simulador del complejo de trabajos equilibrados",
+  "text": "Crea un sitio web donde la gente esboce la semana laboral que elegiría más allá del capitalismo. Reúne las horas y habilidades que proponen para ver qué proyectos podrían sostener juntos."
+ },
+ "pw-i07": {
+  "title": "Flash mob poscapitalista",
+  "text": "Organiza un flash mob que sigue con sus asuntos cotidianos como si el poscapitalismo ya hubiera llegado."
+ },
+ "pw-i08": {
+  "title": "Misiones de Worldplay",
+  "text": "Publica cada día retos en video corto para hacer algo raro en público que tendría todo el sentido en una economía poscapitalista."
+ },
+ "pw-i09": {
+  "title": "Cooperativa de merchandising hipersticional",
+  "text": "Vende mercancía de eventos y organizaciones que no existen pero quizá deberían. Paga a quienes la fabrican y financia con cualquier excedente el diseño especulativo de base."
+ },
+ "pw-i10": {
+  "title": "Máquina Wayforward",
+  "text": "Construye un portal que enlace sitios web de futuros y transiciones poscapitalistas imaginados. Encuentra sitios existentes y encarga otros nuevos."
+ },
+ "ra-c07": {
+  "title": "Barato aquí, caro en otro lugar",
+  "text": "Los bienes baratos de tu economía dependen de mano de obra mal pagada y de la movilidad restringida de las personas trabajadoras en otros lugares. La abundancia local traslada sus costos a través de las fronteras."
+ },
+ "ra-i02": {
+  "title": "Propiedad común de la infraestructura",
+  "text": "Transfiere la infraestructura esencial a la propiedad público-común, con trabajadores y residentes compartiendo un control vinculante."
+ },
+ "ra-i10": {
+  "title": "Energía comunitaria",
+  "text": "Forma una cooperativa energética público-comunitaria para desarrollar energía en los techos bajo control social democrático."
+ },
+ "ra-c04": {
+  "title": "Dominio de los gestores de activos",
+  "text": "Los gestores de activos controlan la infraestructura esencial mientras los residentes tienen poco poder democrático sobre sus decisiones."
+ },
+ "ra-c09": {
+  "title": "Oferta de vivienda retenida",
+  "text": "Los desarrolladores de tu zona frenan la construcción de nuevas viviendas para proteger los precios de venta, aunque la gente necesite hogares."
+ },
+ "ra-i08": {
+  "title": "Socializar la vivienda",
+  "text": "Gana un referéndum sobre vivienda y organiza el traspaso de una cartera corporativa a propiedad social democrática."
+ },
+ "ra-i05": {
+  "title": "Blindar los activos en propiedad común",
+  "text": "Protege la tierra comunal, la infraestructura y la propiedad intelectual con un bloqueo de activos exigible, diseñado para impedir la privatización y la extracción privada."
+ },
+ "ra-c03": {
+  "title": "Consulta tecnocrática",
+  "text": "Se invita a los residentes a debatir la transición, pero no pueden decidir qué ocurre ni asegurar que se cumplan las decisiones."
+ },
+ "ra-i07": {
+  "title": "Planificación territorial democrática",
+  "text": "Vincula consejos democráticos de alimentación, energía, vivienda y cuidados a un plan territorial compartido y a un presupuesto público."
+ },
+ "ra-c06": {
+  "title": "Propiedad pública sin poder popular",
+  "text": "Se nacionaliza una empresa, pero los gerentes siguen tomando las decisiones. Trabajadores y residentes no ganan ningún poder de gobierno."
+ },
+ "ra-i01": {
+  "title": "Poder para decidir",
+  "text": "Da a los residentes poder vinculante para decidir planes colectivos y exigir cuentas a los organismos que los ejecutan."
+ },
+ "ra-c02": {
+  "title": "Riesgo público, ganancias privadas",
+  "text": "El dinero público hace más seguras las inversiones verdes para los inversores privados, mientras los rendimientos siguen bajo control privado."
+ },
+ "ra-c10": {
+  "title": "El público paga dos veces",
+  "text": "El público financia la investigación de fármacos y luego paga precios de monopolio por medicamentos cuya producción y distribución no puede controlar."
+ },
+ "ra-i04": {
+  "title": "Financiar la transición hacia los comunes",
+  "text": "Reorienta las garantías públicas y la financiación de la transición hacia empresas gobernadas por trabajadores y comunidades."
+ },
+ "ra-i12": {
+  "title": "Medicamentos público-comunes",
+  "text": "Crea fabricantes público-comunes de medicamentos genéricos para resolver la escasez crónica."
+ },
+ "ra-c12": {
+  "title": "La trampa del efecto rebote",
+  "text": "La eficiencia reduce los costos de producción, pero la demanda en expansión ahora aumenta el uso total de recursos."
+ },
+ "ra-i09": {
+  "title": "Infraestructura de soberanía alimentaria",
+  "text": "Crea un sistema alimentario gobernado por la comunidad que vincule a productores agroecológicos, distribución compartida y abastecimiento local de alimentos."
+ },
+ "ra-c05": {
+  "title": "La trampa del mercado cooperativo",
+  "text": "Tu cooperativa de trabajo enfrenta la presión de competir con empresas privadas, lo que empuja a sus miembros a trabajar más y a reinvertir el excedente solo para sobrevivir."
+ },
+ "ra-c08": {
+  "title": "Seguridad atada al precio de los activos",
+  "text": "Las pensiones, los cuidados y la seguridad de los hogares dependen de activos financieros. Una transición que reduzca el valor de los activos corre el riesgo de dañar a los hogares comunes si no se protege su seguridad."
+ },
+ "ra-i03": {
+  "title": "Excedente democrático de los comunes",
+  "text": "Pon los excedentes de las empresas comunes bajo una Asociación Común democrática que financie las necesidades colectivas y nuevos bienes comunes."
+ },
+ "ra-c01": {
+  "title": "El lucro antes que la necesidad",
+  "text": "El afán de lucro decide qué se produce, cómo y quién lo produce, mientras los trabajadores y las comunidades carecen de control sobre esas decisiones."
+ },
+ "ra-c11": {
+  "title": "Semillas bajo patente",
+  "text": "Las patentes de semillas restringen guardarlas y compartirlas. Quienes cultivan pierden el control sobre cómo circulan las semillas."
+ },
+ "ra-i06": {
+  "title": "Infraestructura de apoyo a la huelga",
+  "text": "Organiza un abastecimiento compartido de alimentos, vivienda, cuidados y energía para que los trabajadores puedan sostener una huelga prolongada."
+ },
+ "ra-i11": {
+  "title": "Comunes del cuidado",
+  "text": "Socializa un centro comercial en desuso y conviértelo en un centro de cuidados gobernado democráticamente."
+ },
+ "lc-i01": {
+  "title": "Ejército de abuelas",
+  "text": "Organizas un ejército de abuelas que no tienen nada que perder. Donde quiera que vayan los multimillonarios, reciben bofetadas, escupitajos o un pastelazo en la cara. Combina bien con una app para rastrear multimillonarios."
+ },
+ "gs-c01": {
+  "title": "Reglas por actualización",
+  "text": "Una actualización de software introduce reglas que la gente combatiría si las propusiera el gobierno. Es más difícil organizar una protesta cuando no sabes quién tomó la decisión."
+ },
+ "gs-c03": {
+  "title": "Rendición de cuentas dentro del grupo",
+  "text": "Una comunidad puede pedir cuentas a un miembro por abusos. ¿A quién acudes cuando el propio grupo fomenta esa conducta?"
+ },
+ "gs-c04": {
+  "title": "Artesanía sin voz",
+  "text": "El gobierno promueve las artesanías locales mientras cierra los consejos que dan voz a las personas artesanas."
+ },
+ "gs-c05": {
+  "title": "Vendidos con la plataforma",
+  "text": "Cuando se vende una plataforma, la comunidad que la hizo valiosa va incluida en el trato."
+ },
+ "gs-c06": {
+  "title": "Fortaleza climática",
+  "text": "El plan del gobierno para sobrevivir al cambio climático es mantener fuera a los demás."
+ },
+ "gs-i03": {
+  "title": "La tienda de derechos",
+  "text": "Crea una app de compras de parodia donde la gente pueda ver qué derechos humanos puede pagar."
+ },
+ "gs-i05": {
+  "title": "Volver a la fuente",
+  "text": "Cuando un proyecto genera valor a partir de los conocimientos de una comunidad, las regalías o reparaciones vuelven a esa comunidad."
+ },
+ "gs-i06": {
+  "title": "Asamblea en la sombra",
+  "text": "Una asamblea en la sombra de usuarios de la plataforma redacta las reglas que adoptaría si los usuarios fueran dueños de la plataforma."
+ },
+ "pl-c06": {
+  "title": "Oferta de compensación",
+  "text": "La empresa ofrece una compensación total por el bosque que planea talar. Quienes viven allí ponen el precio."
+ },
+ "pl-c07": {
+  "title": "Órdenes tras la victoria",
+  "text": "Un movimiento puede depender de las mujeres para ganar la independencia y aun así esperar que acaten órdenes después de la victoria."
+ },
+ "pl-i10": {
+  "title": "¿Desarrollados hacia qué?",
+  "text": "¿Qué sentido tiene el desarrollo si no hay ningún país que pueda llamarse «sosteniblemente desarrollado»?"
+ },
+ "pl-i02": {
+  "title": "Semillas devueltas por duplicado",
+  "text": "Una biblioteca de semillas donde quienes cultivan piden prestado en la siembra y devuelven el doble después de la cosecha."
+ },
+ "pl-i03": {
+  "title": "Jurado ciudadano para empresas",
+  "text": "Cada cinco años, las empresas deben rendir cuentas ante un jurado ciudadano. Las personas afectadas por su actividad en cualquier lugar del mundo pueden testificar."
+ },
+ "pl-i04": {
+  "title": "Salario único por el trabajo doméstico",
+  "text": "Paga un salario estatal único a quien haga las tareas del hogar. Se puede reclamar sin ponerle precio a cada tarea ni demostrar cuántas horas trabajaste en casa."
+ },
+ "pl-i05": {
+  "title": "Pausa publicitaria",
+  "text": "Suspende la publicidad. Deja que las asociaciones de consumidores publiquen información sobre los productos y mira qué sigue queriendo comprar la gente."
+ },
+ "pl-i07": {
+  "title": "Auditoría ciudadana de la deuda",
+  "text": "Una auditoría ciudadana de la deuda nacional para descubrir préstamos corruptos y cuestionar su pago."
+ },
+ "dg-c06": {
+  "title": "Más petróleo para vender",
+  "text": "Cambiar a las renovables en casa deja a un país exportador de petróleo con más petróleo y gas para vender al exterior."
+ },
+ "dg-c07": {
+  "title": "La amenaza de una demanda",
+  "text": "Los inversores no necesitan ganar una demanda para cambiar la política de un gobierno. A veces basta con amenazar con una."
+ },
+ "dg-i01": {
+  "title": "Los registros de tierras vuelven a casa",
+  "text": "Trae a casa los registros de tierras desde los archivos para que la gente pueda rastrear cómo les quitaron su tierra y quién se benefició."
+ },
+ "dg-i03": {
+  "title": "El precio baja tras recuperar la inversión",
+  "text": "Un contrato de electricidad con un precio más bajo una vez que los inversores han recuperado el costo de la planta."
+ },
+ "dg-i04": {
+  "title": "Boicot a las marcas de los poderosos",
+  "text": "Boicotea las marcas más cercanas a quienes están en el poder, desde la gasolinera hasta el pasillo de lácteos."
+ },
+ "dg-i05": {
+  "title": "El sindicato rechaza la red",
+  "text": "Un sindicato eléctrico que lucha contra la privatización se niega a conectar una nueva central a la red."
+ },
+ "dg-i06": {
+  "title": "La factura de adaptación para los contaminadores",
+  "text": "Envía la factura de adaptarse al cambio climático a los países que más hicieron por causarlo."
+ },
+ "dg-i07": {
+  "title": "Electricidad gratis en el extranjero",
+  "text": "Si la electricidad de nuestra tierra se va al extranjero, que llegue gratis a quienes no pueden pagar para iluminar sus hogares."
+ },
+ "lc-i02": {
+  "title": "¡Estoy contigo!",
+  "text": "Haces de mayor defensor de tus oponentes. Di lo que ellos dejan sin decir. Lleva su argumento al extremo, o exprésalo con más claridad de la que ellos mismos podrían. Mantén la cara seria."
+ },
+ "scenario-government": {
+  "title": "El gobierno entra en juego",
+  "text": "El gobierno entra en juego",
+  "scenario_label": "Gobierno"
+ },
+ "scenario-government-a": {
+  "title": "Represión de la economía del don",
+  "text": "El gobierno reprime todas las formas de economía del don y comunitaria",
+  "in_game_effect": "Durante la próxima ronda, el equipo de transformación no puede jugar cartas con la etiqueta comunidad.",
+  "scenario_label": "Gobierno: escenario Capitalismo"
+ },
+ "scenario-government-b": {
+  "title": "Un fondo para plataformas locales",
+  "text": "El gobierno lanza un fondo para plataformas locales de economía del don y comunitaria",
+  "in_game_effect": "Durante las próximas 2 rondas, el equipo de transformación recibe +1 en la puntuación media de las cartas con la etiqueta infraestructura.",
+  "scenario_label": "Gobierno: escenario Comunalismo"
+ }
+}

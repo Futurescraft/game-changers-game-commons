@@ -1,0 +1,1401 @@
+{
+  "_comment": "The proposed set of the Accelerating Just Climate Transitions Edition (ACT, with Utrecht University). Its 38 research cards are also published in the card archive; gallery artwork defaults use card_image, not the raw image photographs, so the gallery, card pages and edition show the same rendered cards. The edition page keeps its own reading routes and proposed Play set. Sources are cited for articles and literature; interviews are described without names. The Dutch wording is in accelerating-just-climate-transitions.nl.json.",
+  "id": "accelerating-just-climate-transitions",
+  "teams": [
+    "Market",
+    "Commons"
+  ],
+  "note": "The cards of this edition were written from the research of ACT: interviews, articles and the project's own questions about fair transitions in Dutch neighbourhoods. Their wording is game wording, not a quotation. Each card says where it comes from. Interviews are described without names. Sixteen playing fields are offered, eight of them on the starting board, and each has a market and a commons reading that either team can claim.",
+  "intro": "Cards can be played across fields: the placement here is a reading route, not a hand size, a rule or a predetermined answer. Each card also links to other relevant fields in this selection.",
+  "related_fields": {
+    "act-c01": ["co-ownership", "initiative-funding"],
+    "act-c02": ["neighbourhood-planning", "initiative-funding"],
+    "act-c23": ["digital-inclusion"],
+    "act-i01": ["co-ownership"],
+    "act-i06": ["neighbourhood-planning"],
+    "act-i40": ["public-transport", "digital-inclusion"],
+    "act-c08": ["zero-waste", "materials-depot"],
+    "act-n20": ["initiative-funding", "co-ownership"],
+    "act-i13": ["neighbourhood-planning", "co-ownership"],
+    "act-i16": ["participatory-budgeting", "neighbourhood-planning"],
+    "act-n19": ["initiative-funding", "materials-depot"],
+    "act-c12": ["street-space", "zero-waste"],
+    "act-i10": ["materials-depot"],
+    "act-i43": ["public-purchasing", "materials-depot"],
+    "act-c13": ["public-purchasing", "initiative-funding"],
+    "challenge-14": ["initiative-funding"],
+    "act-i20": ["public-purchasing", "public-transport"],
+    "act-i33": ["participatory-budgeting", "neighbourhood-planning"],
+    "act-c05": ["initiative-funding", "public-purchasing"],
+    "act-n22": ["renewable-energy", "initiative-funding"],
+    "act-c19": ["neighbourhood-planning", "participatory-budgeting"],
+    "act-n24": ["participatory-budgeting", "initiative-funding"],
+    "act-i04": ["initiative-funding", "neighbourhood-planning"],
+    "act-n15": ["neighbourhood-planning", "digital-inclusion"],
+    "challenge-08": ["public-purchasing"],
+    "act-c32": ["initiative-funding", "participatory-budgeting"],
+    "act-n23": ["co-ownership", "public-purchasing"],
+    "act-i35": ["initiative-funding", "participatory-budgeting"],
+    "act-c06": ["neighbourhood-planning", "initiative-funding"],
+    "act-c18": ["public-transport", "digital-inclusion"],
+    "act-c20": ["participatory-budgeting", "neighbourhood-planning"],
+    "act-c21": ["digital-inclusion", "neighbourhood-planning"],
+    "act-i07": ["water-allocation", "public-transport"],
+    "act-i25": ["neighbourhood-planning", "public-transport"],
+    "act-i27": ["participatory-budgeting", "digital-inclusion"],
+    "act-n01": ["digital-inclusion", "initiative-funding"],
+    "act-n03": ["water-allocation", "public-transport"],
+    "act-c31": ["neighbourhood-planning", "participatory-budgeting"],
+    "act-n02": ["initiative-funding", "neighbourhood-planning"],
+    "act-n04": ["water-allocation", "initiative-funding"],
+    "intervention-05": ["participatory-budgeting", "neighbourhood-planning"],
+    "intervention-08": ["neighbourhood-planning", "co-ownership"]
+  },
+  "fields": [
+    {
+      "id": "car-sharing",
+      "buzzword": "sharing",
+      "reading": {
+        "name": "Car Sharing",
+        "text": "People share the ownership of a car and agree between themselves who uses it when, who pays for what and who looks after it.",
+        "market": "Pooled ownership run like a service: clear shares, fees, insurance and booking systems make the car reliable for every member and let the scheme grow.",
+        "commons": "Neighbours own the car together and decide use, costs and care by agreement, so that the group, not the market, sets the terms.",
+        "source": "Published interview article, “Personal contact crucial for the success of car sharing in the neighborhood” (English translation)",
+        "distinct_from": {
+          "id": "ride-sharing",
+          "label": "Ride Sharing",
+          "text": "Sharing journeys rather than owning the car. An app company, a platform cooperative, a neighbourhood scheme or an informal lift can all run it, and who sets the terms is what gets contested."
+        }
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "act-c01"
+          },
+          {
+            "id": "act-c02"
+          },
+          {
+            "id": "act-c23"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-i01"
+          },
+          {
+            "id": "act-i06"
+          },
+          {
+            "id": "act-i40"
+          }
+        ]
+      },
+      "buzzwords": [
+        "sharing",
+        "inclusive"
+      ]
+    },
+    {
+      "id": "giveaway-shop",
+      "buzzword": "sharing",
+      "reading": {
+        "name": "Giveaway Shop",
+        "text": "A place where usable goods are brought, taken and passed on without payment.",
+        "market": "Sponsored redistribution handles surplus, lowers waste costs and offers social support alongside ordinary retail.",
+        "commons": "Goods are held in common use, with visitors and organisers shaping access, relationships and the work involved.",
+        "source": "Published interview article, “Using radical kindness for a more circular neighborhood” (English translation)"
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "act-c08"
+          },
+          {
+            "id": "act-n20"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-i13"
+          },
+          {
+            "id": "act-i16"
+          }
+        ]
+      },
+      "buzzwords": [
+        "sharing",
+        "circular"
+      ]
+    },
+    {
+      "id": "repair-workshop",
+      "buzzword": "circular",
+      "reading": {
+        "name": "Repair Workshop",
+        "text": "A place where tools, parts and skills are brought together to repair everyday things.",
+        "market": "Repair services create viable local businesses and skilled jobs while extending product life.",
+        "commons": "Shared tools and learning let people repair together, with support for the labour, parts and premises this requires.",
+        "source": "Published interview article, “Learn to repair together in the DIY workshop in Rotterdam-North” (English translation)"
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "act-n19"
+          },
+          {
+            "id": "act-c12"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-i10"
+          },
+          {
+            "id": "act-i43"
+          }
+        ]
+      },
+      "buzzwords": [
+        "circular",
+        "cooperative"
+      ]
+    },
+    {
+      "id": "zero-waste",
+      "buzzword": "circular",
+      "reading": {
+        "name": "Zero Waste",
+        "text": "Policies for preventing and collecting waste, assigning responsibilities and deciding who pays.",
+        "market": "Businesses improve product design, collection and recycling so materials retain commercial value.",
+        "commons": "Reduce unnecessary production and resource use, make repair and reuse practical, and assign the costs fairly.",
+        "source": "Gemeente Rotterdam (2023), Programmaplan Rotterdam Circulair 2023–2026, p. 9"
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "act-c13"
+          },
+          {
+            "id": "challenge-14",
+            "wording": "Election cycles favour quick wins over long-term plans.",
+            "photo": {
+              "title": "Casting a ballot in Finland’s 2018 presidential election",
+              "creator": "Santeri Viinamäki",
+              "year": 2018,
+              "licence": "CC BY-SA 4.0",
+              "licence_note": null,
+              "source_url": "https://commons.wikimedia.org/wiki/File:Election_voting_20180128.jpg"
+            },
+            "card_image": "cards/Accelerating Just Climate Transitions/p-c14.jpg",
+            "image": "cards/Accelerating Just Climate Transitions/photos/p-c14.jpg"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-i20"
+          },
+          {
+            "id": "act-i33"
+          }
+        ]
+      },
+      "buzzwords": [
+        "circular",
+        "resilient"
+      ]
+    },
+    {
+      "id": "co-ownership",
+      "buzzword": "cooperative",
+      "reading": {
+        "name": "Co-Ownership",
+        "text": "Several people or organisations own something together and arrange its use, control, costs and returns.",
+        "market": "Pool investment and manage a shared asset through clearly defined shares, rights and returns.",
+        "commons": "Separate voice from wealth and organise the shared asset around members’ needs and mutual responsibility.",
+        "source": "Existing pool field. Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)"
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "act-c05"
+          },
+          {
+            "id": "act-n22"
+          },
+          {
+            "id": "act-c19"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-n24"
+          },
+          {
+            "id": "act-i04"
+          },
+          {
+            "id": "act-n15"
+          }
+        ]
+      },
+      "buzzwords": [
+        "cooperative",
+        "sharing"
+      ]
+    },
+    {
+      "id": "renewable-energy",
+      "buzzword": "cooperative",
+      "reading": {
+        "name": "Renewable Energy",
+        "text": "Systems for generating and distributing energy from renewable sources.",
+        "market": "Scale professionally financed renewable generation and grid services with clear prices and investment returns.",
+        "commons": "Give residents meaningful control over infrastructure, access and the distribution of benefits.",
+        "source": "Existing pool field. Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)"
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-08",
+            "wording": "A social or environmental problem is treated as something that technology can fix on its own.",
+            "where": "Kevin Carson (2016), “Techno-Utopianism, Counterfeit and Real”",
+            "photo": {
+              "title": "Smog Free Tower outside Studio Roosegaarde, Rotterdam",
+              "creator": "Bic (Wikimedia Commons)",
+              "year": 2016,
+              "licence": "CC BY-SA 4.0",
+              "licence_note": null,
+              "source_url": "https://commons.wikimedia.org/wiki/File:Daan_Roosegaarde_-_Smog_Free_Tower.JPG"
+            },
+            "card_image": "cards/Accelerating Just Climate Transitions/p-c08.jpg",
+            "image": "cards/Accelerating Just Climate Transitions/photos/p-c08.jpg"
+          },
+          {
+            "id": "act-c32"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-n23"
+          },
+          {
+            "id": "act-i35"
+          }
+        ]
+      },
+      "buzzwords": [
+        "cooperative",
+        "resilient"
+      ]
+    },
+    {
+      "id": "street-space",
+      "buzzword": "resilient",
+      "reading": {
+        "name": "Street Space",
+        "text": "How streets are divided between movement, parking, meeting, planting and other uses.",
+        "market": "Redesign streets cost-effectively to support movement, local business and attractive places.",
+        "commons": "Redistribute space according to everyday access, care, play and protection from heat or heavy rain.",
+        "source": "Published interview article, “Car sharing in Rotterdam: petrol cars out, green in” (English translation)"
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "act-c06"
+          },
+          {
+            "id": "act-c18"
+          },
+          {
+            "id": "act-c20"
+          },
+          {
+            "id": "act-c21"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-i07"
+          },
+          {
+            "id": "act-i25"
+          },
+          {
+            "id": "act-i27"
+          }
+        ]
+      },
+      "buzzwords": [
+        "resilient",
+        "inclusive"
+      ]
+    },
+    {
+      "id": "disaster-recovery",
+      "buzzword": "resilient",
+      "reading": {
+        "name": "Disaster Recovery",
+        "text": "The organisations, rules and resources involved in restoring homes and everyday life after a disaster.",
+        "market": "Use insurance, compensation rules and coordinated providers to restore homes and services efficiently.",
+        "commons": "Allocate recovery support around differing needs, with accessible claims and accountability to affected households.",
+        "source": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, p. 40, recovery after the Limburg floods, and p. 60, recovery after Hurricane Irma"
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "act-n01"
+          },
+          {
+            "id": "act-n03"
+          },
+          {
+            "id": "act-c31"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "act-n02"
+          },
+          {
+            "id": "act-n04"
+          },
+          {
+            "id": "intervention-05",
+            "wording": "Make a shared map of local social and environmental projects, showing their aims and the problems they face.",
+            "where": "Transformative Cities, Atlas of Utopias, “About the Atlas of Utopias”",
+            "photo": {
+              "title": "Large OSM poster maps in Tacloban Airport (10974569715)",
+              "creator": "Joe Lowry / International Organization for Migration; shared by esambale",
+              "year": 2013,
+              "licence": "CC BY-SA 2.0",
+              "licence_note": null,
+              "source_url": "https://commons.wikimedia.org/wiki/File:Large_OSM_poster_maps_in_Tacloban_Airport_%2810974569715%29.jpg"
+            },
+            "card_image": "cards/Accelerating Just Climate Transitions/p-i05.jpg",
+            "image": "cards/Accelerating Just Climate Transitions/photos/p-i05.jpg"
+          },
+          {
+            "id": "intervention-08",
+            "wording": "Connect groups doing related work in different places, creating a network through which they can support one another.",
+            "where": "Flor Avelino (2018), “Time to ignite the power of translocal social movements”, The Broker",
+            "photo": {
+              "title": "13th SuSanA meeting in Kigali - group photo",
+              "creator": "Steffen Blume",
+              "year": 2011,
+              "licence": "CC BY 2.0",
+              "licence_note": null,
+              "source_url": "https://commons.wikimedia.org/wiki/File:13th_SuSanA_meeting_in_Kigali_-_group_photo.jpg"
+            },
+            "card_image": "cards/Accelerating Just Climate Transitions/p-i08.jpg",
+            "image": "cards/Accelerating Just Climate Transitions/photos/p-i08.jpg"
+          }
+        ]
+      },
+      "buzzwords": [
+        "resilient",
+        "inclusive"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "act-c01",
+      "type": "challenge",
+      "title": "Uninsurable Start",
+      "text": "Your shared service cannot start until someone works out how to insure it.",
+      "where": "Published interview article, “Personal contact crucial for the success of car sharing in the neighborhood” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c01.jpg",
+      "photo": {
+        "title": "Sigo E-bike sharing station Berlin 3v9",
+        "creator": "Singlespeedfahrer",
+        "year": 2022,
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sigo_E-bike_sharing_station_Berlin_3v9.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c01.jpg",
+      "act_id": "C01",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c02",
+      "type": "challenge",
+      "title": "Growing Apart",
+      "text": "As an initiative grows, members risk losing the personal relationships that let them work things out informally.",
+      "where": "Published interview article, “Personal contact crucial for the success of car sharing in the neighborhood” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c02.jpg",
+      "photo": {
+        "title": "Community Meeting",
+        "creator": "Jordi.Stals",
+        "year": 2012,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Community_Meeting.JPG"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c02.jpg",
+      "act_id": "C02",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c05",
+      "type": "challenge",
+      "title": "The Bank Says No",
+      "text": "A bank turns away your cooperative because it finds the structure too complicated.",
+      "where": "Published interview article, “People come for the shared car, but they stay because it is sociable” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c05.jpg",
+      "photo": {
+        "title": "U.S. National Bank Building Portland - central entrance at west end 1",
+        "creator": "Steve Morgan",
+        "year": 2016,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:U.S._National_Bank_Building_Portland_-_central_entrance_at_west_end_1.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c05.jpg",
+      "act_id": "C05",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i01",
+      "type": "intervention",
+      "title": "Small Circles",
+      "text": "Manage shared resources in small groups whose members know one another and agree their use through direct conversation.",
+      "where": "Published interview article, “Personal contact crucial for the success of car sharing in the neighborhood” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i01.jpg",
+      "photo": {
+        "title": "Small-group communal gardening",
+        "creator": "d-olwen-dee",
+        "year": 2012,
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Communal_Gardening.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i01.jpg",
+      "act_id": "I01",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i04",
+      "type": "intervention",
+      "title": "A Network That Helps You Start",
+      "text": "Ask an experienced cooperative network to help new groups with the practical and administrative work of getting started.",
+      "where": "Published interview article, “People come for the shared car, but they stay because it is sociable” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i04.jpg",
+      "photo": {
+        "title": "La Montañita Co-op Veteran Farm Project",
+        "creator": "USDA photo by Bob Nichols",
+        "year": 2013,
+        "licence": "CC BY 2.0",
+        "licence_note": "CC BY 2.0; also marked US federal public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20130611-OC-RBN-9538_(9358443652).jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i04.jpg",
+      "act_id": "I04",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i06",
+      "type": "intervention",
+      "title": "A Test-Drive Day",
+      "text": "Let people try a shared service at a relaxed neighbourhood event, with refreshments and time to meet.",
+      "where": "Published interview article, “People come for the shared car, but they stay because it is sociable” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i06.jpg",
+      "photo": {
+        "title": "Bogotá Cargo Bike Festival, 2016",
+        "creator": "Carlos Felipe Pardo",
+        "year": 2016,
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_Cargo_Bike_Festival_-_2016.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i06.jpg",
+      "act_id": "I06",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n19",
+      "type": "challenge",
+      "title": "Free Work Expected",
+      "text": "Your project asks people to join in and learn. They expect you to do the work for them.",
+      "where": "Interview with the managers of a community DIY repair workshop, Rotterdam (unpublished transcript, in Dutch)",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n19.jpg",
+      "photo": {
+        "title": "Busy day at Reading Repair Cafe",
+        "creator": "Karen Blakeman",
+        "year": 2015,
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Busy_day_at_Reading_Repair_Cafe.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n19.jpg",
+      "act_id": "N19",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c12",
+      "type": "challenge",
+      "title": "Routines Locked In",
+      "text": "Daily routines are hard to change when available services, infrastructure and time keep old habits in place.",
+      "where": "“Conceptualizing consumption: from theoretical turns towards practical” (review), pp. 3–4",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c12.jpg",
+      "photo": {
+        "title": "Traffic jam in the Netherlands",
+        "creator": "Petra de Boevere",
+        "year": 2010,
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Traffic_jam_in_the_Netherlands.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c12.jpg",
+      "act_id": "C12",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c13",
+      "type": "challenge",
+      "title": "The Costly Green Option",
+      "text": "The greener option costs more, adding pressure to households already struggling to make ends meet.",
+      "where": "“Conceptualizing consumption: from theoretical turns towards practical” (review), p. 7",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c13.jpg",
+      "photo": {
+        "title": "Euro coins in wallet",
+        "creator": "Santeri Viinamäki",
+        "year": 2016,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Euro_coins_in_wallet.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c13.jpg",
+      "act_id": "C13",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i10",
+      "type": "intervention",
+      "title": "Repair Together",
+      "text": "Open a workshop with shared tools where people learn to repair things together.",
+      "where": "Published interview article, “Learn to repair together in the DIY workshop in Rotterdam-North” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i10.jpg",
+      "photo": {
+        "title": "Repair Café Amsterdam-Oost",
+        "creator": "Ilvy Njiokiktjien / Stichting Repair Café",
+        "year": 2012,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Repair_Cafe_by_Ilvy_Njiokiktjien.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i10.jpg",
+      "act_id": "I10",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i20",
+      "type": "intervention",
+      "title": "Alternatives Before Penalties",
+      "text": "Pair measures that discourage polluting activities with practical alternatives people can actually use.",
+      "where": "“Conceptualizing consumption: from theoretical turns towards practical” (review), p. 8, summarising KiM (2024)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i20.jpg",
+      "photo": {
+        "title": "Modal filter on Lower Ham Road, Kingston upon Thames",
+        "creator": "Jack Fifield",
+        "year": 2020,
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Low_Traffic_Neighbourhood_%28LTN%29_trial_of_a_modal_filter_in_the_London_Borough_of_Kingston_upon_Thames.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i20.jpg",
+      "act_id": "I20",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c08",
+      "type": "challenge",
+      "title": "More In Than Out",
+      "text": "Your project accepts all donated goods. More arrives than leaves, but you do not want to throw anything away.",
+      "where": "Published interview article, “Using radical kindness for a more circular neighborhood” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c08.jpg",
+      "photo": {
+        "title": "Überfüllter Altkleider-Container in Bonn",
+        "creator": "Mictlancihuatl",
+        "year": 2026,
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Cberf%C3%BCllter_Altkleider-Container_in_Bonn.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c08.jpg",
+      "act_id": "C08",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n20",
+      "type": "challenge",
+      "title": "Unpaid Organising Time",
+      "text": "Running a neighbourhood service takes unpaid organising time that people with jobs and care responsibilities do not always have.",
+      "where": "Interview with an organiser of a giveaway shop (unpublished transcript, in Dutch)",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n20.jpg",
+      "photo": {
+        "title": "A child draws while a parent works at home",
+        "creator": "Nenad Stojković (Shixart1985)",
+        "year": 2021,
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Child_draws_while_parent_works_on_laptop_at_home_in_a_cozy_room.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n20.jpg",
+      "act_id": "N20",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i13",
+      "type": "intervention",
+      "title": "Radical Kindness",
+      "text": "Welcome everyone and invite them to contribute. Talk through problems directly, without judging the people involved.",
+      "where": "Interview with an organiser of a giveaway shop (unpublished transcript, in Dutch)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i13.jpg",
+      "photo": {
+        "title": "Volunteers preparing ingredients at the Golden Temple langar",
+        "creator": "Ken Wieland",
+        "year": 2009,
+        "licence": "CC BY-SA 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volunteers_helping_at_the_Golden_Temple_langar%2C_Sikhism_in_India.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i13.jpg",
+      "act_id": "I13",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i43",
+      "type": "intervention",
+      "title": "Surplus Finds a Home",
+      "text": "Arrange for materials one project cannot use to reach another that can put them to work.",
+      "where": "Interview with the managers of a community DIY repair workshop, Rotterdam (unpublished transcript, in Dutch)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i43.jpg",
+      "photo": {
+        "title": "Work Table - Flickr - heybales",
+        "creator": "Howard Bales",
+        "year": 2006,
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Work_Table_-_Flickr_-_heybales.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i43.jpg",
+      "act_id": "I43",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n01",
+      "type": "challenge",
+      "title": "Forms You Cannot Read",
+      "text": "Flood aid is available, but forms use a language some residents cannot read and digital services they struggle to use.",
+      "where": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, p. 40, case 1: recovery after the Limburg floods",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n01.jpg",
+      "photo": {
+        "title": "Flood-recovery assistance at a Disaster Recovery Center",
+        "creator": "Marvin Nauman / FEMA",
+        "year": 2007,
+        "licence": "Public domain",
+        "licence_note": "Public domain — U.S. federal government",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_31841_-_A_resident_getting_assistance_at_a_Disaster_Recovery_Center.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n01.jpg",
+      "act_id": "N01",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n02",
+      "type": "intervention",
+      "title": "Help Matched to Need",
+      "text": "Match recovery support to what each household needs, rather than giving everyone the same help.",
+      "where": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, p. 40, case 1: rehousing and compensating displaced households",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n02.jpg",
+      "photo": {
+        "title": "FEMA - 45360 - Inside the Disaster Recovery Center in Texas",
+        "creator": "Daniel Llargues / FEMA",
+        "year": 2010,
+        "licence": "Public domain",
+        "licence_note": "Public domain (U.S. federal work)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_45360_-_Inside_the_Disaster_Recovery_Center_in_Texas.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n02.jpg",
+      "act_id": "N02",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n04",
+      "type": "intervention",
+      "title": "Map Risk and Disadvantage",
+      "text": "Map climate risks alongside income and other disadvantages, then invest more where high risk and low resources overlap.",
+      "where": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, pp. 44–45, case 2: combining climate data with social indicators",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n04.jpg",
+      "photo": {
+        "title": "FEMA - 34456 - Flood map meeting for Vietnamese Community, Biloxi",
+        "creator": "Jennifer Smits / FEMA",
+        "year": 2008,
+        "licence": "Public domain",
+        "licence_note": "Public domain (U.S. federal work)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_34456_-_Flood_map_meeting_for_Vietnamese_Community%2C_Biloxi.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n04.jpg",
+      "act_id": "N04",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n22",
+      "type": "challenge",
+      "title": "Shared Roof, Shared Veto",
+      "text": "You want to change a shared building, but need agreement from others, even to install solar panels.",
+      "where": "Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n22.jpg",
+      "photo": {
+        "title": "Apartment building with a solar facade, Bern",
+        "creator": "Solarpow",
+        "year": 2008,
+        "licence": "Public-domain dedication",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Apartment_building_with_solar_panels.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n22.jpg",
+      "act_id": "N22",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n23",
+      "type": "intervention",
+      "title": "Solar for the Roofless",
+      "text": "Let people without a suitable roof invest together in solar panels on a school or sports hall.",
+      "where": "Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n23.jpg",
+      "photo": {
+        "title": "An old school under the solar panels - geograph.org.uk - 6539937",
+        "creator": "Neil Owen",
+        "year": 2020,
+        "licence": "CC BY-SA 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:An_old_school_under_the_solar_panels_-_geograph.org.uk_-_6539937.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n23.jpg",
+      "act_id": "N23",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n24",
+      "type": "intervention",
+      "title": "One Member, One Vote",
+      "text": "Give every cooperative member an equal vote, whether they have invested a little money or a lot.",
+      "where": "Interview with a member of a neighbourhood energy cooperative (unpublished transcript, in Dutch)",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n24.jpg",
+      "photo": {
+        "title": "OSG Co-op AGM 20050423",
+        "creator": "Kaihsu Tai",
+        "year": 2005,
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:OSG_Co-op_AGM_20050423.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n24.jpg",
+      "act_id": "N24",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c06",
+      "type": "challenge",
+      "title": "Space Promised, Not Given",
+      "text": "The council promises space for your project, but most of it is still unavailable.",
+      "where": "Interview with an organiser of a neighbourhood car-sharing group, Rotterdam (unpublished transcript, in Dutch)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c06.jpg",
+      "photo": {
+        "title": "Fenced vacant plot and rowhouse, Hollins Street, Baltimore",
+        "creator": "Eli Pousson / Baltimore Heritage",
+        "year": 2018,
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fenced_vacant_lot_and_vacant_rowhouse_following_emergency_demolition%2C_1214-1228_Hollins_Street%2C_Baltimore%2C_MD_21223_%2827040010888%29.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c06.jpg",
+      "act_id": "C06",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n03",
+      "type": "challenge",
+      "title": "Advice You Cannot Follow",
+      "text": "Extreme-weather advice is hard to follow without enough money, suitable housing or flexibility at work.",
+      "where": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, p. 44, case 2: lessons from the Rotterdam climate justice wheel",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n03.jpg",
+      "photo": {
+        "title": "Workers resting during a Hong Kong heatwave",
+        "creator": "Kyle Lam / Hong Kong Free Press",
+        "year": 2023,
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Workers_sit_by_the_seaside_during_a_heatwave_in_Hong_Kong.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n03.jpg",
+      "act_id": "N03",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i07",
+      "type": "intervention",
+      "title": "Parking Space to Rain Garden",
+      "text": "Use space freed by sharing for another local need, such as gardens that collect rainwater on former parking spaces.",
+      "where": "Published interview article, “Car sharing in Rotterdam: petrol cars out, green in” (English translation)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i07.jpg",
+      "photo": {
+        "title": "Street-side rain garden, Sheffield",
+        "creator": "Gbgiinfras",
+        "year": 2024,
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rain_garden%2C_Sheffield.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i07.jpg",
+      "act_id": "I07",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c23",
+      "type": "challenge",
+      "title": "Cards Only",
+      "text": "A shared service accepts only card payments. People who rely on cash cannot use it.",
+      "where": "Interview with a municipal mobility team member (unpublished)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c23.jpg",
+      "photo": {
+        "title": "Contactless card reader at Brookmans Park station",
+        "creator": "Sunil060902",
+        "year": 2019,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brookmans_Park_stn_contactless_card_reader.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c23.jpg",
+      "act_id": "C23",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c21",
+      "type": "challenge",
+      "title": "A Language Not Yours",
+      "text": "People are invited to take part, but the discussion uses a language they struggle to speak.",
+      "where": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, pp. 10–11 of the PDF",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c21.jpg",
+      "photo": {
+        "title": "Interpreting booths European Parliament Brussels 08 2026 01",
+        "creator": "FrDr",
+        "year": 2026,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Interpreting_booths_European_Parliament_Brussels_08_2026_01.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c21.jpg",
+      "act_id": "C21",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c18",
+      "type": "challenge",
+      "title": "The Average User",
+      "text": "Planning around an ‘average user’ leaves out people whose needs and circumstances differ.",
+      "where": "Verlinghieri and Schwanen (2020), “Transport and mobility justice: Evolving discussions”, p. 6",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c18.jpg",
+      "photo": {
+        "title": "Stairs with flat uphill side surface for accessibility",
+        "creator": "Almanta",
+        "year": 2022,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stairs_with_flat_uphill_side_surface_for_accessibility.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c18.jpg",
+      "act_id": "C18",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i40",
+      "type": "intervention",
+      "title": "A Mobility Coach",
+      "text": "Give people personal guidance to help them use unfamiliar services, such as public transport or shared vehicles.",
+      "where": "Interview with a municipal mobility team member (unpublished)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i40.jpg",
+      "photo": {
+        "title": "Guide Dogs Qld orientation and mobility training day CBD Brisbane P1120041",
+        "creator": "John Robert McPherson",
+        "year": 2011,
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Guide_Dogs_Qld_orientation_and_mobility_training_day_CBD_Brisbane_P1120041.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i40.jpg",
+      "act_id": "I40",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i27",
+      "type": "intervention",
+      "title": "Make It Possible to Attend",
+      "text": "Offer translation, childcare and payment for people’s time, and hold meetings when they can attend.",
+      "where": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, “Feeling heard in invited spaces”, p. 90",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i27.jpg",
+      "photo": {
+        "title": "Video Relay Service with a sign-language interpreter",
+        "creator": "SignVideo (courtesy of Significan’t SignVideo Services)",
+        "year": null,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Video_Relay_Service_session_helping_a_Deaf_person_communicate_with_a_hearing_person_via_a_Video_Interpreter_(sign_language_interpreter)_and_a_videophone_DSC_0073.JPG"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i27.jpg",
+      "act_id": "I27",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i25",
+      "type": "intervention",
+      "title": "Everyday Journeys",
+      "text": "Collect detailed accounts of everyday life, such as people’s journeys, to uncover needs that broad statistics can miss.",
+      "where": "Verlinghieri and Schwanen (2020), “Transport and mobility justice: Evolving discussions”, section 5.3",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i25.jpg",
+      "photo": {
+        "title": "Community mapping workshop in Venado Tuerto",
+        "creator": "Gedankenstuecke",
+        "year": 2026,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taller_mapeo_Venado_Tuerto_Mayo_2026_07.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i25.jpg",
+      "act_id": "I25",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c19",
+      "type": "challenge",
+      "title": "The Loudest Voice",
+      "text": "Confident, persistent speakers dominate a discussion, while other people’s knowledge goes unheard.",
+      "where": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, pp. 2–3 of the PDF",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c19.jpg",
+      "photo": {
+        "title": "Megafone",
+        "creator": "CONTRERAS Roberto",
+        "year": 2025,
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Megafone.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c19.jpg",
+      "act_id": "C19",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c20",
+      "type": "challenge",
+      "title": "Decided Before You Arrive",
+      "text": "People are invited to discuss a plan whose main decisions have already been made.",
+      "where": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, p. 4 of the PDF",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c20.jpg",
+      "photo": {
+        "title": "Adjustable rubber stamp, San Jose",
+        "creator": "Dvortygirl",
+        "year": 2019,
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rubber_stamp_IMG_20190427_113849721_HDR.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c20.jpg",
+      "act_id": "C20",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c31",
+      "type": "challenge",
+      "title": "Many Meetings, One Group",
+      "text": "Different public departments arrange separate meetings with the same group, without knowing what the others are doing.",
+      "where": "Interview with a municipal circular-economy officer (unpublished)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c31.jpg",
+      "photo": {
+        "title": "Shipping-container meeting rooms, Wichita",
+        "creator": "RSM400",
+        "year": 2018,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shipping_container_meeting_rooms.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c31.jpg",
+      "act_id": "C31",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-c32",
+      "type": "challenge",
+      "title": "No Group, No Funding",
+      "text": "Funding goes to organised neighbourhood groups. People without an active group risk missing out on support.",
+      "where": "Interview with a municipal circular-economy officer (unpublished)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-c32.jpg",
+      "photo": {
+        "title": "Community noticeboard, Trentham, Victoria",
+        "creator": "Mattinbgn",
+        "year": 2018,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Trentham_Public_Noticeboard.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-c32.jpg",
+      "act_id": "C32",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i33",
+      "type": "intervention",
+      "title": "Next Action, Named",
+      "text": "For each local concern, name the next action, who is responsible and what residents can decide.",
+      "where": "Oud-Mathenesse and Witte Dorp mobility presentation (municipal), p. 48",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i33.jpg",
+      "photo": {
+        "title": "Porto Alegre participatory-budget council, April 2024",
+        "creator": "Adriana Corrêa / SMGOV / PMPA",
+        "year": 2024,
+        "licence": "Free reuse with attribution",
+        "licence_note": "Free reuse for any purpose with attribution",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBPA_133419_-_O_Conselho_do_Or%C3%A7amento_Participativo_%28COP%29_realizou_reuni%C3%A3o_-_2024-04-24_-_Adriana_Corr%C3%AAa-SMGOV-PMPA.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i33.jpg",
+      "act_id": "I33",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i35",
+      "type": "intervention",
+      "title": "The Council Backs Residents",
+      "text": "Give projects run by residents funding, practical help and contacts inside the council.",
+      "where": "Interview with a municipal circular-economy officer (unpublished)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i35.jpg",
+      "photo": {
+        "title": "Community garden partnership, Dover Air Force Base",
+        "creator": "Roland Balik / U.S. Air Force",
+        "year": 2015,
+        "licence": "Public domain",
+        "licence_note": "Public domain (U.S. federal work)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_strictly_organic_AFCP_P4_initiative_151029-F-BO262-031.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i35.jpg",
+      "act_id": "I35",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-n15",
+      "type": "intervention",
+      "title": "Think Aloud in Small Groups",
+      "text": "Discuss ideas in small groups so people can think aloud and contribute without presenting a finished argument.",
+      "where": "Klaever and Verlinghieri (2025), “Who is (not) in the room? An epistemic justice perspective on low-carbon transport transitions”, “Feeling heard in invited spaces”, p. 90",
+      "lineage": "New from the research",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-n15.jpg",
+      "photo": {
+        "title": "World Café session (40189617293)",
+        "creator": "SuSanA Secretariat",
+        "year": 2014,
+        "licence": "CC BY-SA 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:World_Caf%C3%A9_session_%2840189617293%29.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-n15.jpg",
+      "act_id": "N15",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "act-i16",
+      "type": "intervention",
+      "title": "Everyone Around One Table",
+      "text": "Bring together those who use, run and own a place, and the council, to compare needs and find ways to cooperate.",
+      "where": "Interview with an organiser of a giveaway shop (unpublished transcript, in Dutch)",
+      "lineage": "Revised from an earlier ACT card",
+      "image": "cards/Accelerating Just Climate Transitions/photos/act-i16.jpg",
+      "photo": {
+        "title": "PATI accessible co-design workshop, Ticino",
+        "creator": "Max Fonseca and Martin Franze / Project PATI / SUPSI",
+        "year": 2023,
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Inclusive_and_participatory_co-design_workshop_%E2%80%9Cprogettiamo_insieme_un_men%C3%B9_a_base_di_cultura_inclusiva%E2%80%9D_PATI-2023-11.jpg"
+      },
+      "card_image": "cards/Accelerating Just Climate Transitions/act-i16.jpg",
+      "act_id": "I16",
+      "render_focus": {
+        "x": -70,
+        "y": 0
+      }
+    }
+  ],
+  "more_fields": [
+    {
+      "id": "participatory-budgeting",
+      "buzzwords": [
+        "participatory",
+        "cooperative"
+      ],
+      "reading": {
+        "name": "Participatory Budgeting",
+        "text": "Residents decide how a defined part of a public budget is spent.",
+        "market": "A bounded participatory budget improves local priorities, project delivery and public confidence within a fiscal framework.",
+        "commons": "Residents exercise binding control over resources and challenge who defines the budget and its limits.",
+        "source": "Existing pool field. The ACT field list"
+      }
+    },
+    {
+      "id": "neighbourhood-planning",
+      "buzzwords": [
+        "participatory",
+        "inclusive"
+      ],
+      "reading": {
+        "name": "Neighbourhood Planning",
+        "text": "How plans for neighbourhood spaces and services are made, and who can change them.",
+        "market": "Consult residents and coordinate institutions to make plans workable, legitimate and deliverable.",
+        "commons": "Make local knowledge and disagreement consequential, with residents able to change the agenda and decisions.",
+        "source": "Published interview article, “Using radical kindness for a more circular neighborhood” (English translation), and the participation literature of ACT"
+      }
+    },
+    {
+      "id": "digital-inclusion",
+      "buzzwords": [
+        "inclusive",
+        "sharing"
+      ],
+      "reading": {
+        "name": "Digital Inclusion",
+        "text": "Access to services that depend on digital information, bookings or payments.",
+        "market": "Widen access to efficient digital services through simpler systems, training and affordable equipment.",
+        "commons": "Keep human assistance and non-digital routes available, and let affected users shape how access is organised.",
+        "source": "Interview with a municipal mobility team member (unpublished)"
+      }
+    },
+    {
+      "id": "public-transport",
+      "buzzwords": [
+        "inclusive",
+        "resilient"
+      ],
+      "reading": {
+        "name": "Public Transport",
+        "text": "Passenger services whose routes, timetables, fares and access shape everyday journeys.",
+        "market": "Use operating contracts, fares and development-linked investment to run reliable and financially viable services.",
+        "commons": "Treat connections as a public need, with investment and service standards shaped by those poorly served.",
+        "source": "Interview with a municipal mobility team member (unpublished)"
+      }
+    },
+    {
+      "id": "materials-depot",
+      "buzzwords": [
+        "circular",
+        "sharing"
+      ],
+      "reading": {
+        "name": "Materials Depot",
+        "text": "A place to store and prepare reusable construction materials for use in other projects.",
+        "market": "Create certified material stocks and a paid logistics service that gives builders reliable supplies while retaining the resale value of recovered materials.",
+        "commons": "Maintain a shared stock with collectively agreed access, allowing public and community projects to use recovered materials instead of competing for new supplies.",
+        "source": "Gemeente Rotterdam (2023), Programmaplan Rotterdam Circulair 2023–2026, p. 16, “Materialendepots”"
+      }
+    },
+    {
+      "id": "public-purchasing",
+      "buzzwords": [
+        "circular",
+        "cooperative"
+      ],
+      "reading": {
+        "name": "Public Purchasing",
+        "text": "The rules and contracts through which public bodies buy goods and services.",
+        "market": "Use competitive contracts to buy reliable services at a good price, counting maintenance and disposal costs too.",
+        "commons": "Use public contracts to sustain local repair, reuse and cooperative services, with workers and residents shaping what is bought.",
+        "source": "Gemeente Rotterdam (2023), Programmaplan Rotterdam Circulair 2023–2026, pp. 37–38"
+      }
+    },
+    {
+      "id": "water-allocation",
+      "buzzwords": [
+        "resilient",
+        "inclusive"
+      ],
+      "reading": {
+        "name": "Water Allocation",
+        "text": "The rules and infrastructure that decide who can use water, how much and for what.",
+        "market": "Treat water as a scarce resource, using prices, meters and technical allocation to manage demand and finance reliable supply.",
+        "commons": "Treat water as a shared good, establish access and ecological limits through collective responsibility, and resist allocation based mainly on purchasing power.",
+        "source": "Browne, Hehakaya, Mattijsen, Nguyen and Singelenberg (2026), Handboek klimaatrechtvaardigheid, pp. 53–54, case 4: water and technology in the Netherlands"
+      }
+    },
+    {
+      "id": "initiative-funding",
+      "buzzwords": [
+        "cooperative",
+        "participatory"
+      ],
+      "reading": {
+        "name": "Initiative Funding",
+        "text": "How initiatives obtain money and the conditions attached to it.",
+        "market": "Mix grants, sponsorship and investment to support projects with clear goals, viable costs and demonstrable results.",
+        "commons": "Provide dependable resources on terms that recognise unpaid work and give initiatives a say over priorities and obligations.",
+        "source": "Interview with a municipal circular-economy officer (unpublished)"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "teams": [
+        "Top-down climate strategy",
+        "Bottom-up climate justice"
+      ],
+      "note": "This is how it was set up at the Playground, Utrecht University, on 5 March 2026."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Podman Quadlet unit. Rootless install:
+#   mkdir -p ~/.config/containers/systemd && cp deploy/game-commons.container ~/.config/containers/systemd/
+#   podman build -t localhost/game-commons:latest -f Containerfile .
+#   systemctl --user daemon-reload && systemctl --user start game-commons
+#   loginctl enable-linger $USER      # keep it running after logout and across reboots
+# Put a reverse proxy (Caddy, nginx) in front, forwarding to 127.0.0.1:3000.
+
+[Unit]
+Description=Game-Changers Game Commons
+After=network-online.target
+
+[Container]
+Image=localhost/game-commons:latest
+PublishPort=127.0.0.1:3000:3000
+Environment=ORIGIN=https://example.org
+Environment=PROTOCOL_HEADER=x-forwarded-proto
+Environment=HOST_HEADER=x-forwarded-host
+Volume=game-commons-state:/var/lib/gc
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

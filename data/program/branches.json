@@ -1,0 +1,189 @@
+{
+  "_comment": "Branches of Game-Changers: an edition built around a book, or around a side quest with a local co-op or movement. The rule of the tree: a branch has at least half of its material of its own (data/program/tree.json). In the first branch at least half of the deck is sourced from the book and its writers (and the context of Games Transformed where it is first played), with quotation, page or interview; the rest comes from the archive, cards that already resonate with the source. Any branch can be forked: the fork starts from its parent and again brings its own material. Written 2026-10-22. The proposed set of Radical Abundance (data/program/sets/radical-abundance.json) was put together by the platform's editor and is for the Abundance team to confirm or change.",
+  "rule": {
+    "archive_share": 0.5,
+    "cards_per_field": 2
+  },
+  "root": {
+    "id": "game-changers",
+    "title": "The Game-Changers archive"
+  },
+  "branches": [
+    {
+      "id": "radical-abundance",
+      "title": "Radical vs. Liberal Abundance Edition",
+      "kind": "book",
+      "source": "Radical Abundance (Pluto Press, 2025)",
+      "book": {
+        "title": "Radical Abundance",
+        "subtitle": "How to Win a Green Democratic Future",
+        "authors": [
+          "Kai Heron",
+          "Keir Milburn",
+          "Bertie Russell"
+        ],
+        "publisher": "Pluto Press",
+        "year": 2025,
+        "url": "https://www.plutobooks.com/product/radical-abundance",
+        "cover": "assets/reference/radical-abundance-cover.jpg"
+      },
+      "partner": "Members of the Abundance team (Keir Milburn and Bertie Russell)",
+      "credits": {
+        "initiators": [
+          "Keir Milburn",
+          "Bertie Russell",
+          "Rok Kranjc"
+        ],
+        "stewards": [
+          "Keir Milburn",
+          "Bertie Russell"
+        ]
+      },
+      "forked_from": "game-changers",
+      "edition": "radical-liberal-abundance-2026-11-01",
+      "board_fields": 8,
+      "status": "played on 1 November 2026, at Games Transformed",
+      "why": "Radical Abundance argues about what abundance means and who controls it. It gives the game a liberal and a radical reading of the same word.",
+      "set": "radical-abundance",
+      "fund": {
+        "lead": "Radical Abundance can grow as a branch of its own. The Abundance team is helping local green parties write programmes on a social-ecological commons transition and on public-common partnerships, and the hope is that this edition and what grows from it are used there.",
+        "deciders": "the branch's co-stewards with its contributors",
+        "stewards": "Keir Milburn and Bertie Russell",
+        "proposals": [
+          {
+            "id": "programme-briefs",
+            "title": "Plain-language briefs for local green parties",
+            "text": "Short briefs on a social-ecological commons transition and on public-common partnerships, written with the Abundance team for people drafting local programmes.",
+            "ask": 1800,
+            "who": "the Abundance team, with local party groups",
+            "status": "proposed"
+          },
+          {
+            "id": "table-sessions",
+            "title": "Play the edition in party meetings",
+            "text": "Facilitated sessions of the Radical vs. Liberal Abundance Edition for local green party groups: facilitator fees, travel and a recording of each, added to the archive.",
+            "ask": 1500,
+            "who": "facilitators from the Game Commons",
+            "status": "proposed"
+          },
+          {
+            "id": "printed-sets",
+            "title": "A printed set for each local group",
+            "text": "The edition's cards and board printed and sent free to the local groups that ask, with the files open for anyone to print.",
+            "ask": 1400,
+            "who": "the platform's editor",
+            "status": "proposed"
+          },
+          {
+            "id": "translations",
+            "title": "Translations of the briefs and the cards",
+            "text": "The briefs and the edition's cards in the languages of the regions where the parties work, checked by people who speak them.",
+            "ask": 900,
+            "who": "translators from the commons",
+            "status": "proposed"
+          },
+          {
+            "id": "open-record",
+            "title": "An open record of what was learned",
+            "text": "Recordings, notes and the programme passages the sessions fed into, published with the credits, so the next group can see what worked.",
+            "ask": 600,
+            "who": "documenters",
+            "status": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "accelerating-just-climate-transitions",
+      "title": "Accelerating Just Climate Transitions Edition",
+      "kind": "research",
+      "source": "ACT, Accelerating Just Climate Transitions in Urban Regions",
+      "partner": "Utrecht University",
+      "forked_from": "game-changers",
+      "past_event": "utrecht-playground-2026",
+      "board_fields": 8,
+      "status": "an ongoing collaboration",
+      "why": "ACT is a research project on fair transitions toward climate-neutral and climate-resilient neighbourhoods in Dutch urban regions. In this collaboration with Utrecht University, desk research, interviews and situated transition questions are turned into Game-Changers cards and discursive battlegrounds. The edition is tested with university students and local stakeholders, with the aim of developing the format further with climate justice movements, transition practitioners and other groups working through contested local change.",
+      "hero": {
+        "image": "cards/Accelerating Just Climate Transitions/hero.jpg",
+        "caption": "Playing the game at the Playground, Utrecht University, 5 March 2026, with the board followed live on the screen.",
+        "credit": "Photograph by Ying-Tzu Lin, used with her permission."
+      },
+      "links": [
+        {
+          "label": "The event at Utrecht University",
+          "url": "https://www.uu.nl/en/events/game-changers-planning-local-actions-for-just-climate-transitions"
+        },
+        {
+          "label": "ACT, the research programme",
+          "url": "https://hetkin.nl/en/programmes/act-accelerating-just-climate-transitions-in-urban-regions/"
+        }
+      ],
+      "set": "accelerating-just-climate-transitions"
+    },
+    {
+      "id": "stuck-on-the-platform",
+      "title": "Stuck on the Platform Edition",
+      "kind": "book",
+      "source": "Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "partner": "The people who played it at University Cafe, Taipei",
+      "forked_from": "game-changers",
+      "past_event": "u-cafe-2026",
+      "board_fields": 8,
+      "ongoing": false,
+      "status": "made for one event, played in January 2026",
+      "why": "Stuck on the Platform is Geert Lovink's plea to reclaim the internet from platform capitalism and to build meeting points instead. This edition was made for an afternoon of talks and play at University Cafe in Taipei, on the occasion of the book's Traditional Chinese translation. Its twelve challenges and twelve interventions are adapted from the book, and the board has a new buzzword, Platform, and four new playing fields: alternative social media, bike sharing, data sharing and digital wellbeing.",
+      "hero": {
+        "image": "cards/Stuck on the Platform/hero.jpg",
+        "caption": "The board at University Cafe, Taipei, January 2026, with the new buzzword Platform and the fields written in by hand.",
+        "credit": "Photograph by Rok Kranjc."
+      },
+      "links": [
+        {
+          "label": "The book, from Valiz",
+          "url": "https://valiz.nl/en/publications/stuck-on-the-platform"
+        },
+        {
+          "label": "The event at University Cafe",
+          "url": "https://www.facebook.com/events/849207684365040"
+        },
+        {
+          "label": "The Traditional Chinese edition of the book",
+          "url": "https://www.books.com.tw/products/0011039819"
+        }
+      ],
+      "set": "stuck-on-the-platform"
+    },
+    {
+      "id": "peerticipatory-worldplay",
+      "title": "Peerticipatory Worldplay",
+      "kind": "thread",
+      "source": "Peerticipatory Worldplay, School of Commons (2026)",
+      "partner": "Pablo Somonte Ruano",
+      "forked_from": "game-changers",
+      "board_fields": 4,
+      "status": "an ongoing card-making thread",
+      "why": "Peerticipatory Worldplay is the project of Rok Kranjc and Pablo Somonte Ruano at School of Commons in 2026. It asks how speculative design, worldbuilding and larp can make shared fictions that people own together and use to try out ways of organising beyond capitalism. For now it is a card-making experiment and not yet an edition: ten interventions from Rok's essay for ISSUES, the yearly publication of School of Commons, which is also the basis of the radio show The Last Party on Radio WORM. They are meant for a small board of four fields, with challenges borrowed from the archive.",
+      "hero": {
+        "image": "cards/Peerticipatory Worldplay/hero.jpg",
+        "caption": "People gathered in a circle around objects on the floor.",
+        "credit": "Photograph: School of Commons."
+      },
+      "links": [
+        {
+          "label": "The project at School of Commons",
+          "url": "https://schoolofcommons.org/program/labs/peerticipatory-worldplay"
+        },
+        {
+          "label": "The Last Party, on Radio WORM",
+          "url": "https://worldplay.art/last-party/"
+        },
+        {
+          "label": "WORLDPLAY",
+          "url": "https://worldplay.art/"
+        }
+      ],
+      "set": "peerticipatory-worldplay"
+    }
+  ]
+}

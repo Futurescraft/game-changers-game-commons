@@ -1,0 +1,382 @@
+{
+  "_comment": "Players invited for the monthly series, from the earlier player list. Pool is kept at 40:40:20 or better for women and men, with the rest open to any gender. 'gender' is a working note for the curators: the person's own description where we know it, otherwise a provisional reading to confirm with each person (woman, man, or open for non-binary, another gender or not given); it is used only to balance the table and is never shown on the site. Sexual orientation is never recorded anywhere. Earlier 'left_out_reason' texts that mention 50:50 record choices made before the 40:40:20 benchmark. Bios are from the earlier list and should be confirmed with each person. Set in_pool to change who is offered.",
+  "pool": [
+    {
+      "id": "amber-case",
+      "name": "Amber Case",
+      "gender": "woman",
+      "tags": [
+        "anthropologist",
+        "designer",
+        "technology"
+      ],
+      "bio": "Cyborg anthropologist, designer, and author researching calm technology and the relationship between humans and machines.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "barbara-cueto",
+      "name": "Barbara Cueto",
+      "gender": "woman",
+      "tags": [
+        "curator",
+        "researcher",
+        "digital culture"
+      ],
+      "bio": "Independent curator and researcher based in Berlin, working at the intersection of contemporary art, digital culture, and emerging technologies.",
+      "in_pool": false,
+      "left_out_reason": "Listed as a possible guest curator, not as a player (owner, 24 Oct 2026)."
+    },
+    {
+      "id": "beth-mccarthy",
+      "name": "Beth McCarthy",
+      "gender": "woman",
+      "tags": [
+        "strategist",
+        "researcher",
+        "experience design"
+      ],
+      "bio": "Berlin-based strategist, researcher, and experience designer, associated with Funding the Commons / Earth Commons.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "catherine-leigh-schmidt",
+      "name": "Catherine Leigh Schmidt",
+      "gender": "woman",
+      "tags": [
+        "artist",
+        "designer",
+        "writer"
+      ],
+      "bio": "Artist, designer, and writer working across publishing, websites, and visual culture. Also affiliated with Panacea Publishing and Economic Space Agency.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "ela-kagel",
+      "name": "Ela Kagel",
+      "gender": "woman",
+      "tags": [
+        "digital strategy",
+        "commons",
+        "cooperativism"
+      ],
+      "bio": "Digital strategist and cultural producer focused on commons-based economies, cooperativism, and equitable digital infrastructures.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "laura-lotti",
+      "name": "Laura Lotti",
+      "gender": "woman",
+      "tags": [
+        "research",
+        "web3",
+        "institutions"
+      ],
+      "bio": "Researcher, analyst, and writer studying networked organizations, blockchain cultures, and the political economy of digital systems.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "penny-rafferty",
+      "name": "Penny Rafferty",
+      "gender": "woman",
+      "tags": [
+        "writer",
+        "theory",
+        "art worlds"
+      ],
+      "bio": "Writer and theorist working on culture, technology, DAOs, and new forms of organization in the arts.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "silvia-dal-dosso",
+      "name": "Silvia Dal Dosso",
+      "gender": "woman",
+      "tags": [
+        "artist",
+        "researcher",
+        "web subcultures"
+      ],
+      "bio": "Artist, writer, and researcher focused on digital technologies, internet subcultures, and transmedia practice. Co-founder of Clusterduck.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "valentina-tanni",
+      "name": "Valentina Tanni",
+      "gender": "woman",
+      "tags": [
+        "art history",
+        "curation",
+        "internet culture"
+      ],
+      "bio": "Art historian, curator, and lecturer whose work focuses on art, technology, and web culture.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "esben-holk",
+      "name": "Esben Holk",
+      "gender": "man",
+      "tags": [
+        "digital art",
+        "creative code",
+        "performance"
+      ],
+      "bio": "Digital artist and programmer based in Berlin, working with creative code, performance, and digital collage.",
+      "in_pool": false,
+      "left_out_reason": "Swapped out to bring Pekko Koskinen in and keep the table 50:50 (fewest votes among the men on the earlier list)."
+    },
+    {
+      "id": "gunseli-yalcinkaya",
+      "name": "Günseli Yalcinkaya",
+      "gender": "woman",
+      "tags": [
+        "writer",
+        "internet folklore",
+        "research"
+      ],
+      "bio": "Writer, researcher, and internet folklorist focused on online culture, technology, and the myths embedded in digital systems.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "bani-brusadin",
+      "name": "Bani Brusadin",
+      "gender": "man",
+      "tags": [
+        "curation",
+        "critical tech",
+        "education"
+      ],
+      "bio": "Curator, educator, and researcher exploring critical technologies, digital culture, and planetary infrastructures. Founder of The Influencers.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "dan-hassler-forest",
+      "name": "Dan Hassler-Forest",
+      "gender": "man",
+      "tags": [
+        "media studies",
+        "culture",
+        "critique"
+      ],
+      "bio": "Media scholar and assistant professor whose work examines popular culture, power, and capitalism.",
+      "in_pool": false,
+      "left_out_reason": "Left out to keep the table 50:50, at the curator's request."
+    },
+    {
+      "id": "erik-swyngedouw",
+      "name": "Erik Swyngedouw",
+      "gender": "man",
+      "tags": [
+        "geography",
+        "political ecology",
+        "urbanism"
+      ],
+      "bio": "Professor of geography whose work explores governance, participation, natural resources, and urbanisation.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "felix-fritsch",
+      "name": "Felix Fritsch",
+      "gender": "man",
+      "tags": [
+        "crypto commons",
+        "political economy",
+        "research"
+      ],
+      "bio": "Researcher working on the political economy of crypto and co-founder of the Crypto Commons Association.",
+      "in_pool": false,
+      "left_out_reason": "Left out to keep the table 50:50, at the curator's request."
+    },
+    {
+      "id": "geert-lovink",
+      "name": "Geert Lovink",
+      "gender": "man",
+      "tags": [
+        "media theory",
+        "internet criticism",
+        "network cultures"
+      ],
+      "bio": "Dutch media theorist and internet critic, focused on digital culture and online platforms.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "james-bridle",
+      "name": "James Bridle",
+      "gender": "man",
+      "tags": [
+        "artist",
+        "writer",
+        "technology"
+      ],
+      "bio": "Writer, artist, and technologist working across literature, networks, and political questions raised by technology.",
+      "in_pool": false,
+      "left_out_reason": "Left out to keep the table 50:50, at the curator's request."
+    },
+    {
+      "id": "jeff-emmett",
+      "name": "Jeff Emmett",
+      "gender": "man",
+      "tags": [
+        "token engineering",
+        "commons",
+        "regenerative economies"
+      ],
+      "bio": "Researcher and engineering communicator at BlockScience, advisor to Commons Stack and related commons-oriented projects.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "jo-lindsay-walton",
+      "name": "Jo Lindsay Walton",
+      "gender": "man",
+      "tags": [
+        "arts",
+        "climate",
+        "speculation"
+      ],
+      "bio": "Research fellow in Arts, Climate and Technology at the University of Sussex, and writer/editor working across speculative and political culture.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "joshua-davila",
+      "name": "Joshua Dávila",
+      "gender": "man",
+      "tags": [
+        "blockchain politics",
+        "writing",
+        "cooperation"
+      ],
+      "bio": "Writer and researcher on the political economy of blockchain, founder of The Blockchain Socialist, and co-founder of Bread Cooperative.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "keir-milburn",
+      "name": "Keir Milburn",
+      "gender": "man",
+      "tags": [
+        "political economy",
+        "research",
+        "organisation"
+      ],
+      "bio": "Writer, researcher, and co-director of Abundance, working on economic democracy, organisation, and political strategy.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "mark-cinkevich",
+      "name": "Mark Cinkevich",
+      "gender": "man",
+      "tags": [
+        "artist",
+        "research",
+        "infrastructure"
+      ],
+      "bio": "Belarus-born interdisciplinary researcher and artist exploring infrastructural and social landscapes, extractivism, and critical speculation.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "matthew-slater",
+      "name": "Matthew Slater",
+      "gender": "man",
+      "tags": [
+        "community currencies",
+        "software",
+        "mutual credit"
+      ],
+      "bio": "Open-source developer and theorist of community currencies, Community Forge, and the Credit Commons.",
+      "in_pool": false,
+      "left_out_reason": "Left out to keep the table 50:50, at the curator's request."
+    },
+    {
+      "id": "max-haiven",
+      "name": "Max Haiven",
+      "gender": "man",
+      "tags": [
+        "radical imagination",
+        "political economy",
+        "writing"
+      ],
+      "bio": "Writer, teacher, and Canada Research Chair in the Radical Imagination, working on culture, value, and post-capitalist critique.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "pekko-koskinen",
+      "name": "Pekko Koskinen",
+      "gender": "man",
+      "tags": [
+        "game design",
+        "social forms",
+        "play"
+      ],
+      "bio": "Artist and designer whose work experiments with modified, playful structures and new forms of everyday life.",
+      "in_pool": true,
+      "left_out_reason": null
+    },
+    {
+      "id": "srecko-horvat",
+      "name": "Srećko Horvat",
+      "gender": "man",
+      "tags": [
+        "philosophy",
+        "politics",
+        "writing"
+      ],
+      "bio": "Philosopher, writer, and political activist working across contemporary politics, Europe, and the new left.",
+      "in_pool": false,
+      "left_out_reason": "Left out to keep the table 50:50, at the curator's request."
+    },
+    {
+      "id": "vuk-cosic",
+      "name": "Vuk Ćosić",
+      "gender": "man",
+      "tags": [
+        "net art",
+        "media art",
+        "internet history"
+      ],
+      "bio": "Pioneer of net.art known for ASCII-based work and foundational internet art practice.",
+      "in_pool": false,
+      "left_out_reason": "Left out to keep the table 50:50 (fewest votes on the earlier list)."
+    },
+    {
+      "id": "wassim-alsindi",
+      "name": "Wassim Z. Alsindi",
+      "gender": "man",
+      "tags": [
+        "cryptoeconomics",
+        "philosophy",
+        "p2p systems"
+      ],
+      "bio": "Researcher and creative director of 0xSalon focused on peer-to-peer systems, cryptoeconomic design, and post-disciplinary knowledge practices.",
+      "in_pool": false,
+      "left_out_reason": "Left out to keep the table 50:50, at the curator's request."
+    },
+    {
+      "id": "sarah-stein-lubrano",
+      "name": "Sarah Stein Lubrano",
+      "gender": "woman",
+      "tags": [
+        "political theory",
+        "psychology",
+        "writing"
+      ],
+      "bio": "Writer and researcher whose work looks at political life and its relationship to psychology. Author of Don't Talk About Politics (2025).",
+      "in_pool": true,
+      "left_out_reason": null
+    }
+  ]
+}

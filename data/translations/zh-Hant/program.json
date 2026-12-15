@@ -1,0 +1,274 @@
+{
+ "series": {
+  "name": "每月的論述戰",
+  "summary": "即將推出的每月線上系列：每月一場，有一位策展人、六位玩家、一副包含社群卡牌的牌組，以及一張附有新圖像的委託卡牌。系列將在這個平台上進行，並在所有相關人士同意下，預設記錄並加入典藏庫。其他場次可以隨意多用或少用這個平台，並自行決定要分享什麼。",
+  "format": "線上進行。約 90 分鐘，含開場介紹與結尾討論。六位玩家分成兩隊、每隊三人，在有 8 個場域的棋盤上進行。每場結束時為共有基金募款，像節慶中傳帽子般一路傳遞。"
+ },
+ "curators": [
+  {
+   "id": "rok-kranjc",
+   "role": "Game-Changers 的設計者。正邀請 Aksioma、Shu Lea Cheang 及 Yukiko Shikata 與他一同策展開幕場次。",
+   "bio": "《Game-Changers: The Game》的設計者，也是 Game Commons 的發起人。"
+  },
+  {
+   "id": "shu-lea-cheang",
+   "role": "受邀共同策展開幕場次。",
+   "bio": "橫跨網路藝術、電影、裝置與表演的藝術家與電影工作者。她的《BRANDON》（1998-99）是古根漢美術館首件委託並典藏的網路藝術作品。她與 Armin Medosch 及 Yukiko Shikata 於 2004 年發起了 Game Commons 徵集。",
+   "links": [
+    {
+     "label": "Aksioma 簡介"
+    }
+   ]
+  },
+  {
+   "id": "yukiko-shikata",
+   "role": "受邀共同策展開幕場次。",
+   "bio": "日本的媒體藝術策展人與評論家，多摩美術大學與東京造形大學客座教授。她的研究追蹤藝術與科學之間的資訊流動。她與 Shu Lea Cheang 及 Armin Medosch 於 2004 年發起了 Game Commons 徵集。",
+   "links": [
+    {
+     "label": "網站"
+    }
+   ]
+  },
+  {
+   "id": "aksioma",
+   "name": "Aksioma - 盧布爾雅那當代藝術機構",
+   "role": "受邀共同策展開幕場次。曾主辦「從共有資源到 NFT」版本。",
+   "bio": "位於盧布爾雅那的當代藝術機構。曾在其「從共有資源到 NFT」計畫中，主辦一場 Game-Changers 場次。",
+   "links": [
+    {
+     "label": "場次頁面"
+    }
+   ]
+  },
+  {
+   "id": "panke-gallery",
+   "role": "可能的客座策展人。曾主辦 panke.gallery 版本。",
+   "bio": "位於柏林的藝廊，曾主辦獨立的 Game-Changers panke.gallery 版本。"
+  },
+  {
+   "id": "ela-kagel",
+   "role": "可能的客座策展人。也會參與遊玩。",
+   "bio": "數位策略師與文化製作人，專注於以共有資源為基礎的經濟、合作主義與公平的數位基礎設施。來自柏林的 SUPERMARKT 與德國平台合作社（Platform Cooperatives Germany）。"
+  },
+  {
+   "id": "ruth-catlow",
+   "role": "可能的客座策展人。",
+   "bio": "藝術家、策展人與研究者。Furtherfield 的共同創辦人與共同總監，也是其去中心化藝術實驗室 DECAL 的總監。與蛇形畫廊（Serpentine Galleries）的區塊鏈實驗室共同主持。"
+  },
+  {
+   "id": "max-haiven",
+   "role": "可能的客座策展人。也會參與遊玩。",
+   "bio": "作家、教師，也是激進想像加拿大研究講座教授，研究文化、價值與後資本主義批判。"
+  },
+  {
+   "id": "participatory-futures-global-swarm",
+   "role": "可能的客座策展人。",
+   "bio": "一個為全球各地實踐參與式未來的人所設的合作社與社群平台，支持由人民主導的未來。"
+  },
+  {
+   "id": "keir-milburn",
+   "role": "可能的客座策展人。也會參與遊玩。",
+   "bio": "作家、研究者與 Abundance 的共同總監，研究經濟民主、組織與政治策略。"
+  },
+  {
+   "id": "jayne-engle",
+   "role": "可能的客座策展人。",
+   "bio": "Dark Matter Labs 的使命共同負責人，在那裡與原住民社群及市政夥伴共同主持 7GenCities。研究公民系統變革與參與式未來。"
+  },
+  {
+   "id": "maja-kuzmanovic",
+   "role": "可能的客座策展人。",
+   "bio": "FoAM 的創辦人，FoAM 是介於藝術、科學、自然與日常生活之間的推想文化實驗室。她把可能的未來當作創意實驗來打造原型。"
+  },
+  {
+   "id": "tatiana-bazzichelli",
+   "role": "可能的客座策展人。",
+   "bio": "柏林 Disruption Network Lab 的創辦人暨總監，也是 Disruption Network Institute 的總監。研究駭客行動主義、網路文化、藝術與吹哨者。"
+  },
+  {
+   "id": "bani-brusadin",
+   "role": "可能的客座策展人。也會參與遊玩。",
+   "bio": "策展人、教育工作者與研究者，探索批判性技術、數位文化與行星尺度的基礎設施。The Influencers 的創辦人。"
+  },
+  {
+   "id": "barbara-cueto",
+   "role": "可能的客座策展人。屬於 Game-Changers Game Commons 網路的一員。",
+   "bio": "常駐柏林的獨立策展人與研究者，工作領域在當代藝術、數位文化與新興科技的交會處。"
+  },
+  {
+   "id": "brandon-rosenbluth",
+   "role": "可能的客座策展人。",
+   "bio": "常駐盧布爾雅那的音樂策展人與實踐者。ARIA 的共同創作者與策展人，也是 Indigo 藝術節音樂節目的策展人。主持 ŠUM 與 Cartogenesis 播客。",
+   "links": [
+    {
+     "label": "個人簡介"
+    }
+   ]
+  },
+  {
+   "id": "tjasa-pogacar",
+   "role": "可能的客座策展人。",
+   "bio": "ŠUM 的策展人暨總編輯，ŠUM 是盧布爾雅那的藝術與理論小說雜誌與平台。她的研究把展覽與策展視為打造世界的方式。",
+   "links": [
+    {
+     "label": "ŠUM"
+    }
+   ]
+  }
+ ],
+ "layer_options": {
+  "theme": {
+   "curated": "由策展人決定。",
+   "options": "策展人提出幾個主題，由社群投票。",
+   "proposed": "由社群提出主題，審核人員篩選，所有人投票。",
+   "contextual": "主題來自這個版本所屬的活動或社群。"
+  },
+  "players": {
+   "invited": "策展人邀請所有人。",
+   "split": "策展人挑選一部分玩家，社群挑選其餘的。",
+   "open-call": "公開徵集並投票，由策展人平衡。",
+   "nominated": "每個人提名並投票，決定誰來玩、站在哪一方。"
+  },
+  "cards": {
+   "curated": "由策展人與受邀的作者撰寫牌組。",
+   "open-call": "公開徵件。策展人從投稿中挑選。",
+   "open-call-vote": "公開徵件。社群按讚，得票最多的卡牌進入牌組。",
+   "live": "觀眾在遊玩時撰寫卡牌。"
+  },
+  "commissions": {
+   "curated": "由策展人挑選研究者與藝術家。",
+   "shortlist-vote": "策展人提出短名單，由社群投票。",
+   "open": "由社群提名並投票。"
+  }
+ },
+ "editions": [
+  {
+   "id": "opening-session",
+   "title": "開幕場次",
+   "bundle": "策展人決定、社群有發言權",
+   "players": {
+    "brief": "至少兩位女性、兩位男性與一位非二元或性別多元者，第六個席位開放給任何人。這是最低限度，不是配額，每個人自行描述自己的性別。性別以外，絕不詢問或統計性傾向。整個賽季中，官方系列也力求在地區與背景上取得平衡，以整體計算，不要求任何人代表某個群體發言。",
+    "candidate_pool": "人選池包含至今玩過的所有人（不論是否已有記錄）、策展人提出的人選，以及社群的提名。經過第一輪審核後，提名會公開顯示，並逐一詢問當事人：沒有人在未表示同意前被列出。曾經玩過的人會被標示出來。Aksioma、Shu Lea Cheang、Yukiko Shikata 與 Rok Kranjc 各選出一位玩家並先行宣布，讓社群的兩位可以補足平衡。",
+    "sides": "每位玩家加入哪一隊，在牌桌確定後才決定。玩家可以表達偏好的一方，策展人也可以因為經驗或其他原因邀請某人加入某一方。其餘由社群投票決定。",
+    "seats": [
+     {
+      "by": [
+       "aksioma"
+      ]
+     }
+    ]
+   },
+   "deck": {
+    "note": "其中五張加入牌組，每一張都附上創作者的姓名。"
+   },
+   "facilitation": "Rok Kranjc、Ela Kagel 與 Jeremy Akers（Liberating Structures、Regens Unite）擔任引導者，仍須與每一位商定；引導者同時擔任司儀。至少三位講評者詮釋各個行動，從玩家池與策展人邀請的人中選出，因為並非所有事情都交付投票。所有人的酬勞都由基金支付。",
+   "commission": {
+    "researcher": "一位該主題的研究者撰寫這場次的內容：四張挑戰、四張介入、兩張一般萬用牌、一張情境萬用牌，以及八個模組化的場域（可受既有場域啟發）。其中一則提示語成為這場次的委託卡牌，由一位藝術家創作全新圖像，並由社群投票決定是哪一則。其餘提示語保留為文字卡牌。研究者與藝術家的酬勞由 Game Commons 基金支付。",
+    "artist": "一位藝術家為被選中的提示語創作圖像。",
+    "paid_from": "Game Commons 基金"
+   },
+   "steps": [
+    {
+     "id": "curation",
+     "label": "策展",
+     "text": "策展人決定主題、這場對戰的標題與兩支隊伍的名稱，並附上簡短說明，主題不交付投票。Aksioma、Shu Lea Cheang、Yukiko Shikata 與 Rok Kranjc 各選出一位玩家，可以是還沒玩過的人。確認後公布。"
+    },
+    {
+     "id": "invitations",
+     "label": "邀請",
+     "text": "任何人都可以提名還沒玩過的玩家，或提名研究者與藝術家，策展人也會加入幾個自己的名字。經過第一輪審核後，提名會公開顯示，社群可以表示支持。每位被提名者都會被詢問，沒有人在未表示同意前被列出。玩家池確定後，才開始玩家投票。"
+    },
+    {
+     "id": "contributions",
+     "label": "社群貢獻",
+     "text": "任何人都可以為這個主題投稿挑戰、介入與萬用牌，審核人員會檢查。接著由社群為卡牌按讚，並從玩家池與表示同意的被提名者中選出兩位玩家。玩家可以表達偏好的一方，策展人也可以因為經驗或其他原因邀請某人加入某一方。其餘由社群投票決定。之後公布牌組與牌桌。"
+    },
+    {
+     "id": "commissions",
+     "label": "委託創作",
+     "text": "社群從策展人的短名單中選出研究者與藝術家，兩者的酬勞都由 Game Commons 基金支付。研究者針對主題撰寫三到五則提示語。社群投票決定哪一則獲得圖像，勝出者交給藝術家。其餘保留為文字卡牌。"
+    },
+    {
+     "id": "play",
+     "label": "遊玩",
+     "text": "場次在線上進行，玩家與觀眾皆遠端參與。日期會與玩家一同公布。"
+    },
+    {
+     "id": "documentation",
+     "label": "記錄",
+     "text": "錄音錄影這次不經審核，直接放上網站，行動、分數與署名隨後補上。每一場表演都與典藏庫中的卡牌與場域相連。"
+    }
+   ],
+   "funding": "不論是否已有資金，開幕場次都會舉行。如果在基金能夠支付之前，講者需要酬勞，由 Rok Kranjc 以個人名義或以他爭取到的資金負擔。",
+   "note": "這是目前的計畫，一個仍在與此處所列人物與機構一同擘劃中的願景。開幕日期尚待公布，在他們表示同意之前，一切都尚未確認。",
+   "place": "線上。一面鏡像在遊戲進行時即時描繪對戰地圖。",
+   "layers": {
+    "theme": "策展",
+    "players": "分配"
+   },
+   "curators": [
+    "aksioma"
+   ]
+  },
+  {
+   "id": "second-session",
+   "title": "第二場",
+   "bundle": "與客座策展人一起決定",
+   "teaser": "正與共有資源網絡中的一位策展人規劃中。尚待公布。"
+  },
+  {
+   "id": "third-session",
+   "title": "第三場",
+   "bundle": "與客座策展人一起決定",
+   "teaser": "尚未決定。尚待公布。"
+  }
+ ],
+ "events": [
+  {
+   "id": "radical-liberal-abundance-2026-11-01",
+   "title": "激進與自由派豐裕版本",
+   "with": "Abundance 團隊成員（Keir Milburn 與 Bertie Russell）",
+   "text": "一場以《Radical Abundance》一書為基礎的 Game-Changers 現場場次，與 Abundance 團隊成員共同製作。它的錄音錄影將會被處理並作為示範加入典藏庫，連同詮釋資料、與卡牌及場域相連的表演、音訊，以及遊玩中產生的新卡牌。它由 48 張卡牌、八個遊玩場域組成的牌組是提議版本：一半的卡牌已在典藏庫中，另一半是書中的提議，等待 Abundance 團隊確認或修改。書中的四張卡牌以既有照片開放贊助，在那裡捐出的款項會為 Radical Abundance 分支募款。預設情況下，三分之一進入分支基金，由分支共同管理者轉給各個行動，三分之一給平台，三分之一給共有基金，而藝術家或圖像背後的行動團體可以為自己申請一份。",
+   "link": {
+    "label": "Games Transformed 節目"
+   },
+   "book": {
+    "title": "Radical Abundance",
+    "subtitle": "如何贏得綠色民主的未來",
+    "authors": [
+     "Kai Heron",
+     "Keir Milburn",
+     "Bertie Russell"
+    ],
+    "publisher": "Pluto Press"
+   }
+  },
+  {
+   "id": "another-world-is-playable-2026-12-11",
+   "title": "世界還有別的玩法：一場激進的桌遊之夜",
+   "venue": "Halfway Cafe B1（半路咖啡地下室）",
+   "blurb": "與遊戲設計師 Max Haiven 和 Rok Kranjc 共度的桌遊之夜，還有三款可以下載列印、帶回自己遊戲夜的遊戲。",
+   "text": "誰規定了錢最多的玩家就贏？搬張椅子來，與遊戲設計師 Max Haiven 和 Rok Kranjc 共度一晚桌遊。他們的遊戲會問你：如果只能用虎鯨的叫聲和同伴溝通，你要如何擊沉億萬富翁的遊艇？如果你得為對立的一方辯護，你會講述什麼改變世界的故事？以及，是不是該對億萬富翁階級來一點小小的桌上報復？回合之間，可以翻閱低飽和小誌圖書館（Low Saturation Zine Library），那裡有來自整個區域、談論抵抗與反主流文化的獨立出版品。活動的英文名稱是 Another World Is Playable。",
+   "games": [
+    {
+     "title": "Billionaires & Guillotines",
+     "by": "Max Haiven"
+    },
+    {
+     "title": "Comrade Orca",
+     "by": "Max Haiven"
+    },
+    {
+     "title": "Game-Changers: The Game",
+     "by": "Rok Kranjc"
+    }
+   ],
+   "credits": "由 Open Contemporary Art Center (OCAC)、Halfway Cafe 與 Cloudscape Media Art Platform 共同召集。",
+   "image_alt": "當晚的海報：長著雷射眼的插畫億萬富翁、附有木製虎鯨棋子的 Comrade Orca 棋盤，以及在咖啡館裡圍著桌子玩遊戲的人們。",
+   "link": {
+    "label": "Facebook 活動頁面"
+   }
+  }
+ ]
+}

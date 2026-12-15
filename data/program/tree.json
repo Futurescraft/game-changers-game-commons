@@ -1,0 +1,211 @@
+{
+  "_comment": "The tree of Game-Changers editions. trunk: the original deck, made by Rok Kranjc from his research and interviews, about 2017 to 2019 (the cards of the Base Game Edition, the ones with no special credit). nodes: editions and branches, each based on another (parent). An edition is on the tree only with its makers' consent. A branch needs at least half of the minimum set of challenges and interventions for its board to be new, its own (own >= half of min_set; min_set comes from board_fields in branches.json for branches, and is own + reused otherwise). Wildcards and fields do not count. own and reused are counted from the card data where origin_editions is given, and set by hand otherwise. pending: played, not processed yet. event_of: not an edition but an event played with the cards of that edition, drawn on its row. thread: a card-making experiment that is not an edition yet. growing: a bud that aims to become a branch. The one_year view is imagined: it shows where the practice could go, it is not a forecast and not a target. The five_year view is generated in lib/tree.js, also imagined.",
+  "trunk": {
+    "id": "game-changers",
+    "title": "Game-Changers: the original deck",
+    "by": "Rok Kranjc",
+    "years": "2017 to 2019",
+    "method": "Research and interviews",
+    "base_origin": "Base Game Edition",
+    "link": "/cards"
+  },
+  "nodes": [
+    {
+      "id": "commons-to-nfts-2022",
+      "title": "From Commons to NFTs Edition",
+      "parent": "game-changers",
+      "kind": "book",
+      "year": 2022,
+      "place": "Aksioma, Ljubljana",
+      "origin_editions": ["From Commons to NFTs Edition"],
+      "sessions": 1,
+      "session": "commons-to-nfts-2022",
+      "note": "Cards from the book From Commons to NFTs (Aksioma, 2022), by authors who were not at the table, and from the people who played. An early try at expanded publishing: the book as a deck you can argue with.",
+      "link": "/sessions/commons-to-nfts-2022"
+    },
+    {
+      "id": "commons-hub",
+      "title": "Commons Hub Edition",
+      "parent": "game-changers",
+      "kind": "event",
+      "year": 2024,
+      "place": "Commons Hub, Austria",
+      "origin_editions": ["Commons Hub Edition"],
+      "sessions": 1,
+      "pending": true,
+      "note": "One card from the 4th Crypto Commons Gathering at the Commons Hub in 2024. The game was played there and the session is not processed yet.",
+      "link": "/sessions#past"
+    },
+    {
+      "id": "panke-gallery-2023",
+      "title": "panke.gallery Edition",
+      "parent": "commons-to-nfts-2022",
+      "kind": "event",
+      "year": 2023,
+      "place": "panke.gallery, Berlin, and online",
+      "origin_editions": ["panke.gallery Edition", "Panke Gallery Edition"],
+      "sessions": 1,
+      "session": "panke-gallery-edition",
+      "note": "Builds on the From Commons to NFTs Edition and brings cards of its own.",
+      "link": "/sessions/panke-gallery-edition"
+    },
+    {
+      "id": "regen-alliances-2024",
+      "title": "Regen Alliances Unconference",
+      "event_of": "panke-gallery-2023",
+      "parent": "game-changers",
+      "kind": "event",
+      "year": 2024,
+      "place": "Online",
+      "origin_editions": [],
+      "own": 0,
+      "sessions": 1,
+      "session": "regen-alliances-edition",
+      "note": "Not an edition: an event played with the panke.gallery Edition cards, with none of its own.",
+      "link": "/sessions/regen-alliances-edition"
+    },
+    {
+      "id": "matadero-medialab-2025",
+      "title": "Matadero Medialab Edition",
+      "parent": "game-changers",
+      "kind": "event",
+      "year": 2025,
+      "place": "Matadero Madrid",
+      "origin_editions": ["Matadero Medialab Edition"],
+      "sessions": 1,
+      "session": "matadero-medialab-2025",
+      "note": "Had its own card and field sourcing for the event, so it counts as an edition.",
+      "link": "/sessions/matadero-medialab-2025"
+    },
+    {
+      "id": "radical-abundance",
+      "title": "Radical vs. Liberal Abundance Edition",
+      "parent": "game-changers",
+      "kind": "book",
+      "year": 2026,
+      "place": "Games Transformed, London",
+      "branch": "radical-abundance",
+      "session": "radical-vs-liberal-abundance-2026",
+      "sessions": 1,
+      "link": "/editions/radical-abundance"
+    },
+    {
+      "id": "accelerating-just-climate-transitions",
+      "title": "Accelerating Just Climate Transitions Edition",
+      "parent": "game-changers",
+      "kind": "research",
+      "year": 2026,
+      "place": "Utrecht University",
+      "branch": "accelerating-just-climate-transitions",
+      "sessions": 0,
+      "link": "/editions/accelerating-just-climate-transitions"
+    },
+    {
+      "id": "stuck-on-the-platform",
+      "title": "Stuck on the Platform Edition",
+      "parent": "game-changers",
+      "kind": "book",
+      "year": 2026,
+      "place": "University Cafe, Taipei",
+      "branch": "stuck-on-the-platform",
+      "sessions": 0,
+      "link": "/editions/stuck-on-the-platform"
+    },
+    {
+      "id": "peerticipatory-worldplay",
+      "title": "Peerticipatory Worldplay",
+      "thread": true,
+      "parent": "game-changers",
+      "kind": "thread",
+      "note": "For now a card-making experiment with ten interventions and no challenges of its own, so a thread and not an edition.",
+      "year": 2026,
+      "place": "School of Commons",
+      "branch": "peerticipatory-worldplay",
+      "sessions": 0,
+      "link": "/editions/peerticipatory-worldplay"
+    },
+    {
+      "id": "loose-cards",
+      "title": "Loose Cards",
+      "thread": true,
+      "pile": true,
+      "parent": "game-changers",
+      "kind": "thread",
+      "note": "A pile of cards the original designer writes as they turn up, with no theme and no board. It can be gathered into an edition at any time.",
+      "year": 2026,
+      "origin_editions": ["Loose Cards"],
+      "reused": 0,
+      "sessions": 0,
+      "link": "/editions/loose-cards"
+    },
+    {
+      "id": "governable-spaces",
+      "title": "Governable Spaces",
+      "thread": true,
+      "pile": true,
+      "parent": "game-changers",
+      "kind": "book",
+      "note": "A reading of Nathan Schneider's book: eight cards, with no board of their own yet.",
+      "year": 2026,
+      "origin_editions": ["Governable Spaces"],
+      "reused": 0,
+      "sessions": 0,
+      "link": "/editions/governable-spaces"
+    },
+    {
+      "id": "pluriverse",
+      "title": "Pluriverse",
+      "thread": true,
+      "pile": true,
+      "parent": "game-changers",
+      "kind": "book",
+      "note": "A reading of the post-development dictionary: eight cards, with no board of their own yet.",
+      "year": 2026,
+      "origin_editions": ["Pluriverse"],
+      "reused": 0,
+      "sessions": 0,
+      "link": "/editions/pluriverse"
+    },
+    {
+      "id": "dismantling-green-colonialism",
+      "title": "Dismantling Green Colonialism",
+      "thread": true,
+      "pile": true,
+      "parent": "game-changers",
+      "kind": "book",
+      "note": "A reading of the book on energy and climate justice in the Arab region: eight cards, with no board of their own yet.",
+      "year": 2026,
+      "origin_editions": ["Dismantling Green Colonialism"],
+      "reused": 0,
+      "sessions": 0,
+      "link": "/editions/dismantling-green-colonialism"
+    }
+  ],
+  "one_year": {
+    "label": "A year from now (imagined)",
+    "changes": { "radical-abundance": { "sessions": 3 } },
+    "nodes": [
+      { "id": "y1-rent", "title": "Reading group edition on rent and housing", "parent": "game-changers", "kind": "book", "year": 2027, "own": 11, "reused": 13, "sessions": 2 },
+      { "id": "y1-tenants", "title": "A tenants' union research branch", "parent": "game-changers", "kind": "movement", "year": 2027, "own": 15, "reused": 9, "sessions": 4 },
+      { "id": "y1-tenants-street", "title": "Street-level fork of the tenants' branch", "parent": "y1-tenants", "kind": "quest", "year": 2027, "own": 12, "reused": 12, "sessions": 1 },
+      { "id": "y1-care", "title": "Interviews with care workers", "parent": "game-changers", "kind": "quest", "year": 2027, "own": 13, "reused": 11, "sessions": 2 },
+      { "id": "y1-archivist", "title": "An archivist's edition nobody has played yet", "parent": "game-changers", "kind": "solo", "year": 2027, "own": 24, "reused": 0, "sessions": 0 },
+      { "id": "y1-headlines", "title": "Headlines Edition: we have seen this before", "parent": "game-changers", "kind": "meme", "year": 2027, "own": 9, "reused": 15, "sessions": 0, "growing": true },
+      { "id": "y1-council", "title": "Radical Abundance for a city council", "parent": "radical-abundance", "kind": "movement", "year": 2027, "own": 13, "reused": 11, "sessions": 2 },
+      { "id": "y1-library", "title": "Played at a library", "parent": "y1-care", "kind": "event", "year": 2027, "own": 1, "reused": 23, "sessions": 1 },
+      { "id": "y1-festival", "title": "Played at a festival", "parent": "radical-abundance", "kind": "event", "year": 2027, "own": 0, "reused": 24, "sessions": 1 },
+      { "id": "y1-school", "title": "A school's classroom edition", "parent": "y1-rent", "kind": "event", "year": 2027, "own": 3, "reused": 21, "sessions": 2 }
+    ],
+    "links": [
+      { "a": "y1-tenants", "b": "y1-rent", "kind": "cards", "n": 4 },
+      { "a": "y1-council", "b": "y1-tenants", "kind": "players", "n": 2 },
+      { "a": "y1-care", "b": "y1-headlines", "kind": "cards", "n": 3 }
+    ]
+  },
+  "five_year": {
+    "label": "Five years from now (imagined)",
+    "seed": 2031,
+    "count": 72,
+    "link_count": 26
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "session": "regen-alliances-edition",
+  "moves": [
+    {
+      "id": "regen-alliances-edition-m01",
+      "order": 1,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 1897,
+      "end_seconds": null,
+      "card": "challenge-07",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "ecovillage"
+      },
+      "player": "Jeff Emmett",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": "Keep them busy growing broccoli off-grid, and they won’t be able to oppose our agenda.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m02",
+      "order": 2,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 2352,
+      "end_seconds": null,
+      "card": "intervention-19",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "ecovillage"
+      },
+      "player": "Sune",
+      "team": "commonism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": "That broccoli is no normal broccoli — it’s making its way back through the city.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1,
+        "notes": [
+          "quote is an edited paraphrase of the transcript (word overlap 0.64)"
+        ]
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m03",
+      "order": 3,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 2743,
+      "end_seconds": null,
+      "card": "challenge-12",
+      "field": {
+        "buzzword": "post-carbon",
+        "arena": "renewable-energy"
+      },
+      "player": "Yinesy Mota",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": "We’re going to repackage liquid natural gas as renewable energy and saturate the airwaves with it.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m04",
+      "order": 4,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 3166,
+      "end_seconds": null,
+      "card": "intervention-18",
+      "field": {
+        "buzzword": "post-carbon",
+        "arena": "renewable-energy"
+      },
+      "player": "Max Semenchuk",
+      "team": "commonism",
+      "score": 5,
+      "dice_roll": null,
+      "quote": "We’ll run a pilot, distribute tokens, and support local energy cooperatives from the ground up.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m05",
+      "order": 5,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 3753,
+      "end_seconds": null,
+      "card": "challenge-03",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "platform-coop"
+      },
+      "player": "Jeff Emmett",
+      "team": "capitalism",
+      "score": 5,
+      "dice_roll": null,
+      "quote": "They’re so tired and burned out from their jobs that they don’t have time to organise a cooperative.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m06",
+      "order": 6,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 4081,
+      "end_seconds": null,
+      "card": "intervention-25",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "platform-coop"
+      },
+      "player": "Sune",
+      "team": "commonism",
+      "score": 5,
+      "dice_roll": null,
+      "quote": "If the job is that bad, go find something to do — go cart tomatoes, find friends, help out.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m07",
+      "order": 7,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 4454,
+      "end_seconds": null,
+      "card": "challenge-08",
+      "field": {
+        "buzzword": "post-carbon",
+        "arena": "carbon-credits"
+      },
+      "player": "Yinesy Mota",
+      "team": "capitalism",
+      "score": 5,
+      "dice_roll": null,
+      "quote": "Climate change is actually an opportunity — carbon sequestration is the next unicorn industry.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m08",
+      "order": 8,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 4724,
+      "end_seconds": null,
+      "card": "intervention-17",
+      "field": {
+        "buzzword": "post-carbon",
+        "arena": "carbon-credits"
+      },
+      "player": "Sune",
+      "team": "commonism",
+      "score": 6,
+      "dice_roll": null,
+      "quote": "You know where you can stick those carbon credits.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1,
+        "notes": [
+          "owner-confirmed: Sune (gralal): \"you know where you can stick those carbon credits\", the perfect 6"
+        ]
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m09",
+      "order": 9,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 5249,
+      "end_seconds": null,
+      "card": "challenge-05",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "doughnut"
+      },
+      "player": "Jeff Emmett",
+      "team": "capitalism",
+      "score": 5,
+      "dice_roll": 1,
+      "quote": "Nobody is going to transact in donuts — they’re the worst possible medium of exchange.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1,
+        "notes": [
+          "owner-confirmed: Jeff scored 5 and rolled 1"
+        ]
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m10",
+      "order": 10,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 5617,
+      "end_seconds": null,
+      "card": "intervention-08",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "doughnut"
+      },
+      "player": "Luiz Fernando",
+      "team": "commonism",
+      "score": 5,
+      "dice_roll": null,
+      "quote": "Local communities are building networks of translocal solidarity that win by the size of the network.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m11",
+      "order": 11,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 6135,
+      "end_seconds": null,
+      "card": "intervention-11",
+      "field": {
+        "buzzword": "post-carbon",
+        "arena": "carbon-credits"
+      },
+      "player": "Sune",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": "Okay, we're doing an epic nudist performance.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1,
+        "notes": [
+          "card matched fuzzily (0.91)",
+          "quote is an edited paraphrase of the transcript (word overlap 0.00)"
+        ]
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m12",
+      "order": 12,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 6512,
+      "end_seconds": null,
+      "card": "challenge-24",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "co-ownership"
+      },
+      "player": "Jeff Emmett",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": "We can water down co-ownership by saying we already have this in capitalism, we just need tripple bottom line, more growth of the organisation.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1,
+        "notes": [
+          "quote is an edited paraphrase of the transcript (word overlap 0.00)"
+        ]
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m13",
+      "order": 13,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 6807,
+      "end_seconds": null,
+      "card": "intervention-10",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "co-ownership"
+      },
+      "player": "Sune",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": null,
+      "quote": "Game design lets people explore different organisational models and bring out different skills.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1,
+        "notes": [
+          "quote is an edited paraphrase of the transcript (word overlap 0.77)"
+        ]
+      }
+    },
+    {
+      "id": "regen-alliances-edition-m14",
+      "order": 14,
+      "round": null,
+      "recording": "main",
+      "start_seconds": 7170,
+      "end_seconds": null,
+      "card": "challenge-22",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "platform-coop"
+      },
+      "player": "Jeff Emmett",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": null,
+      "quote": "All these free and open-source platforms are just burning out the developers behind them.",
+      "quote_source": "manual",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js",
+        "confidence": 1
+      }
+    }
+  ]
+}

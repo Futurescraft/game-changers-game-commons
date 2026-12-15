@@ -1,0 +1,88 @@
+{
+  "_comment": "Threads without a board: piles of cards that are not an edition. The cards of a thread carry its `origin` as their origin_edition in data/cards/cards.json, and the thread is a node on the tree (data/program/tree.json) with `pile: true`. kind notebook is the designer's own pile, kind reading is a book on the Reading Shelf, its cards in the order of the book. `books` gives the shelf the details of a book whose edition does not carry them. `book_cards` lists the cards of an edition that really come from its book, when it also has cards from elsewhere. Written 2026-12-08.",
+  "book_cards": {
+    "commons-to-nfts-2022": ["challenge-20", "challenge-21", "intervention-22"]
+  },
+  "books": {
+    "stuck-on-the-platform": {
+      "title": "Stuck on the Platform",
+      "subtitle": "Reclaiming the Internet",
+      "authors": ["Geert Lovink"],
+      "publisher": "Valiz",
+      "year": 2022,
+      "url": "https://valiz.nl/en/publications/stuck-on-the-platform",
+      "cover": "assets/reference/stuck-on-the-platform-cover.jpg"
+    }
+  },
+  "threads": [
+    {
+      "id": "governable-spaces",
+      "title": "Governable Spaces",
+      "kind": "reading",
+      "origin": "Governable Spaces",
+      "since": "2026-12-08",
+      "book": {
+        "title": "Governable Spaces",
+        "subtitle": "Democratic Design for Online Life",
+        "authors": ["Nathan Schneider"],
+        "publisher": "University of California Press",
+        "year": 2024,
+        "url": "https://nathanschneider.info/books/governable-spaces/",
+        "cover": "assets/reference/governable-spaces-cover.jpg"
+      },
+      "blurb": "Online spaces are political, and can be designed so that their people have a say.",
+      "text": "Nathan Schneider's Governable Spaces argues that online spaces are political and can be designed so that the people in them have a say. These cards come from its examples, from the rules a ride-hailing app can change overnight and the sale of a platform with its community to a shadow assembly of Twitter users.",
+      "note": "A reading is a pile of cards drawn from one book, and it is not an edition. If it grows a board and enough cards of its own, it can become one."
+    },
+    {
+      "id": "pluriverse",
+      "title": "Pluriverse",
+      "kind": "reading",
+      "origin": "Pluriverse",
+      "since": "2026-12-08",
+      "book": {
+        "title": "Pluriverse",
+        "subtitle": "A Post-Development Dictionary",
+        "authors": ["Ashish Kothari", "Ariel Salleh", "Arturo Escobar", "Federico Demaria", "Alberto Acosta"],
+        "edited": true,
+        "publisher": "Tulika Books and AuthorsUpFront",
+        "year": 2019,
+        "url": "https://authorsupfront.com/product/pluriverse-a-post-development-dictionary/",
+        "cover": "assets/reference/pluriverse-cover.jpg"
+      },
+      "blurb": "A dictionary of alternatives to development.",
+      "text": "Pluriverse is an edited dictionary of entries on alternatives to development and to the global economy as it stands. These cards come from its entries, from seed libraries and wages for housework to a citizens' audit of national debt.",
+      "note": "A reading is a pile of cards drawn from one book, and it is not an edition. If it grows a board and enough cards of its own, it can become one."
+    },
+    {
+      "id": "dismantling-green-colonialism",
+      "title": "Dismantling Green Colonialism",
+      "kind": "reading",
+      "origin": "Dismantling Green Colonialism",
+      "since": "2026-12-08",
+      "book": {
+        "title": "Dismantling Green Colonialism",
+        "subtitle": "Energy and Climate Justice in the Arab Region",
+        "authors": ["Hamza Hamouchene", "Katie Sandwell"],
+        "edited": true,
+        "publisher": "Pluto Press",
+        "year": 2023,
+        "url": "https://www.tni.org/en/publication/dismantling-green-colonialism",
+        "cover": "assets/reference/dismantling-green-colonialism-cover.jpg"
+      },
+      "blurb": "Who gains and who loses from the energy transition in the Arab region.",
+      "text": "Dismantling Green Colonialism looks at who gains and who loses from the energy transition in Morocco, Tunisia, Jordan, Western Sahara and the Gulf. These cards come from its chapters.",
+      "note": "A reading is a pile of cards drawn from one book, and it is not an edition. If it grows a board and enough cards of its own, it can become one."
+    },
+    {
+      "id": "loose-cards",
+      "title": "Loose Cards",
+      "kind": "notebook",
+      "origin": "Loose Cards",
+      "since": "2026-12-08",
+      "blurb": "Cards that turn up, written down as they come.",
+      "text": "Cards that turn up. Rok Kranjc, the game's first designer, writes them down as they come: from conversations, the news, things he reads, or an idea that arrives out of nowhere. There is no theme, and no schedule beyond roughly one card a week.",
+      "note": "The original deck stays as it is. Loose Cards is a pile that keeps growing, with each card dated. Its cards can be borrowed into any deck or edition, and they can be gathered into an edition of their own whenever there are enough of them and the author feels like it. A card that fits the Peerticipatory Worldplay thread goes there instead."
+    }
+  ]
+}

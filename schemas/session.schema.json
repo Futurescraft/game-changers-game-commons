@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gamechangers.example/schemas/session.schema.json",
+  "title": "Game-Changers session (session.json in a session bundle)",
+  "type": "object",
+  "required": ["schema_version", "slug", "title", "status", "date", "format", "board", "teams", "recordings"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "slug": { "$ref": "#/$defs/slug" },
+    "title": { "type": "string", "minLength": 1 },
+    "status": { "enum": ["draft", "published"] },
+    "date": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$", "description": "ISO date, or YYYY-MM / YYYY when the day is unknown." },
+    "format": { "enum": ["online", "in_person", "hybrid"] },
+    "location": { "type": "string", "description": "Free-text place or context, e.g. 'Berlin, panke.gallery'." },
+    "summary": { "type": "string", "description": "The longer description, shown on the session's own page." },
+    "blurb": { "type": "string", "description": "An optional short version of the summary for the session lists; the summary is used when it is missing." },
+    "book": {
+      "type": "object",
+      "description": "A book the edition was built around; shown as a book card on the session page. cover is a path under assets/.",
+      "required": ["title", "authors", "publisher", "year", "url", "cover"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string" },
+        "subtitle": { "type": ["string", "null"] },
+        "authors": { "type": "array", "items": { "type": "string" } },
+        "publisher": { "type": "string" },
+        "year": { "type": "integer" },
+        "url": { "type": "string" },
+        "cover": { "type": "string" }
+      }
+    },
+    "notes": { "type": "string" },
+    "board": {
+      "type": "object",
+      "required": ["size_wedges", "wedges"],
+      "additionalProperties": false,
+      "properties": {
+        "size_wedges": { "enum": [2, 3, 4, 6, 8], "description": "8 only for the older board of the 2022 edition." },
+        "wedges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["buzzword", "arenas"],
+            "additionalProperties": false,
+            "properties": {
+              "buzzword": { "$ref": "#/$defs/slug" },
+              "arenas": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/$defs/slug" } }
+            }
+          }
+        }
+      }
+    },
+    "teams": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "players"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "name": { "type": "string" },
+          "notes": { "type": "string" },
+          "players": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name"],
+              "additionalProperties": false,
+              "properties": {
+                "name": { "type": "string", "minLength": 1 },
+                "aliases": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          }
+        }
+      }
+    },
+    "recordings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "platform", "url"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "platform": { "enum": ["youtube", "peertube", "vimeo", "soundcloud", "funkwhale", "other"] },
+          "url": { "type": "string", "format": "uri" },
+          "video_id": { "type": "string", "description": "The id of the recording at the platform. For Funkwhale it is the track's listen id, and the audio is played from the server in url." },
+          "offset_seconds": { "type": "number", "description": "Add to a transcript time to get the video time." },
+          "transcript": { "type": "string", "description": "Bundle-relative file name, .vtt." },
+          "transcript_untimed": { "type": "string", "description": "Bundle-relative file name of a text transcript without timestamps." },
+          "needs_verification": { "type": "boolean" }
+        }
+      }
+    },
+    "assets": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "board_image": { "type": "string" },
+        "event_image": { "type": "string" }
+      }
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "format": "uri" }
+    },
+    "credits": { "type": "string" },
+    "provenance": {
+      "type": "object",
+      "description": "How this bundle was produced; free-form but should name the tool and source files.",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+  }
+}

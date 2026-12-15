@@ -1,0 +1,240 @@
+{
+  "anticipatory": [
+    "predictive-analytics",
+    "citizens-as-sensors",
+    "measuring-the-unmeasurable",
+    "world-futures-simulations-games",
+    "algorithmic-governance"
+  ],
+  "care": [
+    "unpaid-care-work",
+    "self-care",
+    "wellbeing-budget",
+    "ubs",
+    "housing-coop",
+    "civic-protocol-economies"
+  ],
+  "circular": [
+    "zero-waste",
+    "fairphone",
+    "fablab",
+    "wikihouse",
+    "doughnut",
+    "giveaway-shop",
+    "repair-workshop",
+    "materials-depot",
+    "public-purchasing"
+  ],
+  "collaborative": [
+    "co-ownership",
+    "something-dao",
+    "skill-sharing",
+    "fablab",
+    "p2p-platform",
+    "participatory-budgeting"
+  ],
+  "cooperative": [
+    "platform-coop",
+    "cooperative-governance",
+    "co-ownership",
+    "workers-council",
+    "balanced-job-complex",
+    "housing-coop",
+    "repair-workshop",
+    "renewable-energy",
+    "participatory-budgeting",
+    "public-purchasing",
+    "initiative-funding"
+  ],
+  "crypto": [
+    "de-fi",
+    "nft-collection",
+    "reputation-system",
+    "something-dao",
+    "regenerative-finance",
+    "network-state"
+  ],
+  "cyber": [
+    "internet-of-things",
+    "digital-passport",
+    "algorithmic-governance",
+    "reputation-system",
+    "predictive-analytics"
+  ],
+  "decolonial": [
+    "rights-of-nature",
+    "carbon-credits",
+    "community-currency",
+    "digital-inclusion",
+    "eco-social-transformation"
+  ],
+  "e-governance": [
+    "liquid-edemocracy",
+    "participatory-budgeting",
+    "digital-passport",
+    "algorithmic-governance",
+    "something-dao",
+    "civic-protocol-economies"
+  ],
+  "feminist": [
+    "feminist-economics",
+    "unpaid-care-work",
+    "self-care",
+    "wellbeing-budget",
+    "housing-coop"
+  ],
+  "inclusive": [
+    "digital-inclusion",
+    "ubs",
+    "participatory-budgeting",
+    "community-currency",
+    "time-bank",
+    "car-sharing",
+    "street-space",
+    "disaster-recovery",
+    "neighbourhood-planning",
+    "public-transport",
+    "water-allocation"
+  ],
+  "net-zero": [
+    "net-zero-arena",
+    "carbon-credits",
+    "renewable-energy",
+    "geoengineering",
+    "ecosystem-services"
+  ],
+  "open-source": [
+    "copyleft",
+    "fablab",
+    "wikihouse",
+    "p2p-platform",
+    "fairphone"
+  ],
+  "participatory": [
+    "participatory-budgeting",
+    "workers-council",
+    "liquid-edemocracy",
+    "citizens-as-sensors",
+    "something-dao",
+    "co-design",
+    "decision-making-power",
+    "neighbourhood-planning",
+    "initiative-funding"
+  ],
+  "post-carbon": [
+    "renewable-energy",
+    "carbon-credits",
+    "net-zero-arena",
+    "ecovillage",
+    "urban-eco-futurism"
+  ],
+  "post-growth": [
+    "beyond-gdp",
+    "wellbeing-budget",
+    "doughnut",
+    "happiness",
+    "eco-social-transformation",
+    "ubs"
+  ],
+  "posthuman": [
+    "anthropocene",
+    "rights-of-nature",
+    "geoengineering",
+    "internet-of-things",
+    "algorithmic-governance"
+  ],
+  "regenerative": [
+    "doughnut",
+    "ecovillage",
+    "regenerative-finance",
+    "rights-of-nature",
+    "ecosystem-services"
+  ],
+  "resilient": [
+    "community-currency",
+    "time-bank",
+    "ecovillage",
+    "cwb",
+    "renewable-energy",
+    "zero-waste",
+    "street-space",
+    "disaster-recovery",
+    "public-transport",
+    "water-allocation"
+  ],
+  "sharing": [
+    "ride-sharing",
+    "house-sharing",
+    "skill-sharing",
+    "time-bank",
+    "p2p-platform",
+    "car-sharing",
+    "giveaway-shop",
+    "co-ownership",
+    "digital-inclusion",
+    "materials-depot",
+    "bike-sharing",
+    "data-sharing"
+  ],
+  "smart": [
+    "internet-of-things",
+    "predictive-analytics",
+    "algorithmic-governance",
+    "digital-passport",
+    "citizens-as-sensors"
+  ],
+  "solarpunk": [
+    "ecovillage",
+    "renewable-energy",
+    "wikihouse",
+    "fairphone",
+    "urban-eco-futurism"
+  ],
+  "solidarity": [
+    "ubs",
+    "community-currency",
+    "time-bank",
+    "housing-coop",
+    "cwb"
+  ],
+  "sustainable": [
+    "ecosystem-services",
+    "carbon-credits",
+    "zero-waste",
+    "renewable-energy",
+    "doughnut"
+  ],
+  "wellbeing": [
+    "happiness",
+    "self-care",
+    "wellbeing-budget",
+    "beyond-gdp",
+    "unpaid-care-work",
+    "ubs",
+    "digital-wellbeing"
+  ],
+  "imagination-infrastructure": [
+    "world-futures-simulations-games",
+    "institutional-fiction"
+  ],
+  "new-urbanism": [
+    "new-convenience",
+    "urban-eco-futurism"
+  ],
+  "development": [
+    "transition",
+    "housing-and-land"
+  ],
+  "abundance": [
+    "de-risking",
+    "growth"
+  ],
+  "wealth": [
+    "cwb",
+    "social-values"
+  ],
+  "platform": [
+    "alternative-social-media",
+    "house-sharing"
+  ]
+}

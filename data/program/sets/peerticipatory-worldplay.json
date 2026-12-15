@@ -1,0 +1,381 @@
+{
+  "_comment": "The proposed set of the Peerticipatory Worldplay Edition: ten intervention cards from Rok Kranjc's essay for ISSUES (School of Commons, 2026), also in the card archive, with the pictures of the image atlas of 26 November 2026 as artworks (some replaced, see TODO.md). It has no challenges of its own, so the eight challenges are borrowed from the archive, two for each of the four fields. The board is a proposal made from fields and a buzzword that are already in the vocabulary.",
+  "id": "peerticipatory-worldplay",
+  "teams": [
+    "Capitalism",
+    "Commonism"
+  ],
+  "note": "The ten interventions of this edition come from the Peerticipatory Worldplay project that Rok Kranjc and Pablo Somonte Ruano took part in at School of Commons in 2026: from Rok's essay for ISSUES, the yearly publication of that year's cohort, which is also the basis of the radio show The Last Party on Radio WORM. Their wording is game wording, and each card names what it builds on. There are no challenges of its own, so eight are borrowed from the archive to give each field the two it needs, and the board is a proposal made from fields already in the archive.",
+  "intro": "Cards can be played across fields: the placement here is a reading route, not a hand size, a rule or a predetermined answer. Each card also links to other fields of this board.",
+  "related_fields": {
+    "pw-i01": [
+      "institutional-fiction"
+    ],
+    "pw-i02": [
+      "world-futures-simulations-games",
+      "platform-coop"
+    ],
+    "pw-i03": [
+      "world-futures-simulations-games"
+    ],
+    "pw-i04": [
+      "balanced-job-complex"
+    ],
+    "pw-i05": [
+      "platform-coop",
+      "balanced-job-complex"
+    ],
+    "pw-i06": [
+      "world-futures-simulations-games",
+      "platform-coop"
+    ],
+    "pw-i07": [
+      "institutional-fiction"
+    ],
+    "pw-i08": [
+      "institutional-fiction",
+      "balanced-job-complex"
+    ],
+    "pw-i09": [
+      "institutional-fiction"
+    ],
+    "pw-i10": [
+      "world-futures-simulations-games"
+    ]
+  },
+  "fields": [
+    {
+      "id": "world-futures-simulations-games",
+      "buzzword": "imagination-infrastructure",
+      "reading": {
+        "name": "World Futures Simulations / Games",
+        "text": "Games, role-plays and simulations that let people live inside a possible future before it exists.",
+        "market": "A planning and training tool. Organisations rehearse scenarios to anticipate risks and markets, and what is learned stays with whoever paid for it.",
+        "commons": "A shared practice of imagining. The worlds, the rules and the results are open to remix, so the people who play get to change the future they rehearse.",
+        "source": "Written for this edition, from the Peerticipatory Worldplay project."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-17",
+            "why": "Public images of the future are mostly dystopias, which a worldplay session sets out to change."
+          },
+          {
+            "id": "challenge-04",
+            "why": "The story that people only follow their own interest is what a mutualist simulation has to play against."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "pw-i01"
+          },
+          {
+            "id": "pw-i05"
+          },
+          {
+            "id": "pw-i08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "institutional-fiction",
+      "buzzword": "imagination-infrastructure",
+      "reading": {
+        "name": "Institutional Fiction",
+        "text": "Made-up institutions, parties, newspapers and broadcasts that act in the real world as if they already existed.",
+        "market": "Branding. A fictional organisation sells a story, an experience or a product, and attention is the return.",
+        "commons": "A shared fiction that grows into real organising. The institution is written together and people start acting through it, until it no longer needs to be fiction.",
+        "source": "Written for this edition, from the Peerticipatory Worldplay project."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-23",
+            "why": "A party anyone can convene answers democracies that stopped inventing their own institutions."
+          },
+          {
+            "id": "challenge-12",
+            "why": "A broadcast from a parallel present takes on a fractured sense of what is real."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "pw-i02"
+          },
+          {
+            "id": "pw-i03"
+          },
+          {
+            "id": "pw-i10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "balanced-job-complex",
+      "buzzword": "cooperative",
+      "reading": {
+        "name": "Balanced Job Complex",
+        "text": "Sharing out the work of a community so that nobody has only the dull jobs or only the empowering ones.",
+        "market": "A staffing method. Balancing jobs lifts morale and output without changing who owns the business.",
+        "commons": "A way for a community to share out drudgery and decision-making fairly, deciding together what work is needed and who takes which part.",
+        "source": "Written for this edition, from the Peerticipatory Worldplay project."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-03",
+            "why": "A balanced job complex starts from people having no time left over for each other."
+          },
+          {
+            "id": "challenge-24",
+            "why": "Imagining the working week you would choose is a step away from optimising yourself."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "pw-i06"
+          },
+          {
+            "id": "pw-i07"
+          }
+        ]
+      }
+    },
+    {
+      "id": "platform-coop",
+      "buzzword": "cooperative",
+      "reading": {
+        "name": "Platform Cooperative",
+        "text": "An online platform owned and governed by the people who use it or work through it.",
+        "market": "A different ownership structure for a platform business. Members share the profits, and it still has to compete for customers and growth.",
+        "commons": "Digital infrastructure held in common, where workers, users and makers decide together and the surplus goes back into shared projects.",
+        "source": "Written for this edition, from the Peerticipatory Worldplay project."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "challenge-27",
+            "why": "Small mutual-aid agreements work until the moment they have to scale or federate."
+          },
+          {
+            "id": "challenge-05",
+            "why": "Local initiatives that cannot connect: stores that federate their agreements are one way through."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "pw-i04"
+          },
+          {
+            "id": "pw-i09"
+          }
+        ]
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "pw-i01",
+      "type": "intervention",
+      "title": "Community Futures LARP",
+      "text": "Invent a radically different society together. Role-play daily life there, revise its world and rules from experience, and repeat.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i01.jpg",
+      "photo": {
+        "title": "Rajakatse Larp dress in the Finnish Museum of Games",
+        "creator": "Olimar",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rajakatse_Larp_dress_01.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i01.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i02",
+      "type": "intervention",
+      "title": "Political Party as an Open Protocol",
+      "text": "Devise a partly fictional political party anyone can convene to write radical policies and design public or online performances showing how they could work.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i02.jpg",
+      "photo": {
+        "title": "Election campaign posters in Stuttgart",
+        "creator": "Ideophagous",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Election_campaign_posters_in_Stuttgart_-_rejuvenation_party.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i02.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i03",
+      "type": "intervention",
+      "title": "Radio from a Parallel Present",
+      "text": "Researchers, artists and practitioners co-produce news from an imagined postcapitalist society. Listeners call in as inhabitants to question reports and shape events.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i03.jpg",
+      "photo": {
+        "title": "CHIP 101.9 community radio studio, Pontiac",
+        "creator": "KarineLLWriter",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Studio_de_radio_communautaire.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i03.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i04",
+      "type": "intervention",
+      "title": "Protocolitos for Mutual Provision",
+      "text": "Organise mutual aid through small, voluntary agreements that groups can try, revise and combine.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i04.jpg",
+      "photo": {
+        "title": "Gratis Grove Community Fridge, Woodside, New York, 2024",
+        "creator": "CastIronSeasoner",
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gratis_Grove_Community_Fridge,_Woodside,_New_York,_2024.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i04.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i05",
+      "type": "intervention",
+      "title": "Mutualist Economy Simulator",
+      "text": "Simulate founding a self-organised economy. Let players negotiate how to sustain it through shortages, growth and changing needs.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i05.jpg",
+      "photo": {
+        "title": "The Landlord’s Game — 1904 patent drawing",
+        "creator": "Lizzie J. Magie",
+        "licence": "Public domain",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:BoardGamePatentMagie.png"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i05.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i06",
+      "type": "intervention",
+      "title": "Balanced Job Complex Simulator",
+      "text": "Build a website where people sketch the working week they’d choose beyond capitalism. Pool their proposed hours and skills to see which projects they could sustain together.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i06.jpg",
+      "photo": {
+        "title": "Repair Café Amsterdam-Oost",
+        "creator": "Ilvy Njiokiktjien",
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Repair_Cafe_by_Ilvy_Njiokiktjien.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i06.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i07",
+      "type": "intervention",
+      "title": "Postcapitalist Flash Mob",
+      "text": "Organise a flash mob that goes about its everyday business as if postcapitalism were already here.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i07.jpg",
+      "photo": {
+        "title": "Parking Day Metzstraße Kiel 2021 3",
+        "creator": "Michael Brandtner",
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Parking_Day_Metzstra%C3%9Fe_Kiel_2021_3.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i07.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i08",
+      "type": "intervention",
+      "title": "Worldplay Missions",
+      "text": "Post daily short-video dares to do something odd in public that makes perfect sense in a postcapitalist economy.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i08.jpg",
+      "photo": {
+        "title": "Yarn bombing on a footpath sign at Solfach",
+        "creator": "Kmtextor",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yarn-bombing-solfach.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i08.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i09",
+      "type": "intervention",
+      "title": "Hyperstitional Merch Cooperative",
+      "text": "Sell merchandise from events and organisations that don’t exist but perhaps should. Pay makers and fund grassroots speculative design with any surplus.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i09.jpg",
+      "photo": {
+        "title": "Hands screen-printing at North Tyneside Art Studio",
+        "creator": "North Tyneside Art Studio",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Screen_printing_at_NTAS.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i09.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pw-i10",
+      "type": "intervention",
+      "title": "Wayforward Machine",
+      "text": "Build a portal linking websites from imagined postcapitalist futures and transitions. Find existing sites and commission new ones.",
+      "where": "Rok Kranjc, essay for ISSUES (School of Commons, 2026)",
+      "image": "cards/Peerticipatory Worldplay/photos/pw-i10.jpg",
+      "photo": {
+        "title": "La Sortie de l’opéra en l’an 2000 — an imagined future Paris",
+        "creator": "Albert Robida",
+        "licence": "Public domain",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sortie_de_l%27op%C3%A9ra_en_l%27an_2000-2.jpg"
+      },
+      "card_image": "cards/Peerticipatory Worldplay/pw-i10.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "variants": []
+}

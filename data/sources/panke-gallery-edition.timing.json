@@ -1,0 +1,33 @@
+{
+  "_comment": "Hand-chosen for the Panke session. Quotes are word for word from the edited transcript (checked by gc-session migrate-legacy). Event times are seconds in the YouTube recording, read from the auto-captions: lightning round announcements and the moment each wheel die is rolled. Keys: lightning:<round>, wheel:<after_round>; quotes are keyed <round>:<team>.",
+  "events": {
+    "lightning:1": 2093,
+    "lightning:2": 2818,
+    "wheel:6": 6094,
+    "wheel:7": 6520,
+    "wheel:8": 6996,
+    "wheel:9": 7449
+  },
+  "quotes": {
+    "1:capitalism": "We are self-maximizing individuals who are out for number one, and we're all number one, and we can all be number one in one system.",
+    "1:commonism": "What is happiness if our planet is being destroyed? How can we be happy if the source of our lives, the very basics, the fundamentals of our being, is being destroyed on a daily basis?",
+    "2:capitalism": "I would say that the safest way to avoid a colonialist mindset for skill-sharing would be to keep it in a closed container.",
+    "2:commonism": "If you are born without money and your parents always keep you short, you don't get the education you deserve for developing your skills.",
+    "3:capitalism": "A million different kinds of currencies that nobody can exchange with anybody, and it's a problem.",
+    "3:commonism": "It might be easier to imagine the end of the world than the end of capitalism, but crypto tokens make it just a little bit easier to tap into the end of capitalism for those funds that we will need to build new worlds.",
+    "4:capitalism": "There are many different NGOs that are competing in the space to provide Universal Basic this, Universal Basic that, and let's face it, they're quite cynical actors.",
+    "4:commonism": "It is the power to say no, no to bullshit jobs, no to people co-opting your time.",
+    "5:capitalism": "It doesn't become a donut, it just becomes, like, the void inside the donut.",
+    "5:commonism": "Everyone can contribute with sensors and other forms of measurable data to prove that there is a limit of your expansion.",
+    "6:capitalism": "Participatory budgeting is definitely a nice idea, I'm not saying it isn't. But we need to educate the society and the community who does participate in budgeting in order to be skilled enough to do it.",
+    "6:commonism": "We see huge evidence for communities that already spontaneously develop local cooperation and share goods and services and favors with one another without the necessity for any financial schemes on top of that.",
+    "7:capitalism": "We don't have a lot of patience at this moment for a bunch of basically abstract ideas that might work for 10 or even 100 people but are not going to work for 8 billion people.",
+    "7:commonism": "Opt out of this game, opt out of this space, opt out of the logic that keeps you here in this room, and just ask yourself the question: Who are you? What are your needs? Why are you here?",
+    "8:capitalism": "I think it's good to take back time banking and other types of resource sharing from having to be put forward into these endless discussions.",
+    "8:commonism": "I think it's really about seeing the time now, and how you can react to certain situations. It's not always about imagining, but being able to react in time.",
+    "9:capitalism": "This is a fake reality, this is a story that is being told, and the reality is that, at least in the system that we have, you can work in a job, you put in the hours, and you know how much time afterwards you are free to do whatever you want.",
+    "9:commonism": "Utopias only live in the realm of the abstract until someone makes them real or starts to bring them into people's minds.",
+    "10:capitalism": "An archipelago of isolated Ecovillages is not going to change this world.",
+    "10:commonism": "What we would like to see here is a truly collective movement which is also strengthened by local policy-makers."
+  }
+}

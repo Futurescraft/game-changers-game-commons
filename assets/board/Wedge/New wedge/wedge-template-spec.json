@@ -1,0 +1,65 @@
+{
+  "name": "game-commons-wedge",
+  "version": "1.0.0",
+  "source_geometry": {
+    "width": 660.809,
+    "height": 427.452,
+    "derived_from_demo_html": true,
+    "slot_positions": {
+      "buzzword": {
+        "x": 26.853,
+        "y": 26.593,
+        "width": 607.301,
+        "height": 69.32
+      },
+      "arenaLeft": {
+        "x": 26.853,
+        "y": 122.325,
+        "width": 290.635,
+        "height": 278.727
+      },
+      "arenaRight": {
+        "x": 343.52,
+        "y": 123.236,
+        "width": 290.635,
+        "height": 278.729
+      }
+    },
+    "text_centers": {
+      "buzzword": {
+        "x": 330.504,
+        "y": 61.253
+      },
+      "arenaLeft": {
+        "x": 172.171,
+        "y": 261.689
+      },
+      "arenaRight": {
+        "x": 488.837,
+        "y": 262.601
+      }
+    }
+  },
+  "editable_text_ids": {
+    "buzzword": "buzzword-text",
+    "arenaLeft": "arena-left-text",
+    "arenaRight": "arena-right-text"
+  },
+  "editable_shape_ids": {
+    "wedgeBase": "wedge-body",
+    "buzzwordTile": "buzzword-slot",
+    "arenaLeftTile": "arena-left-slot",
+    "arenaRightTile": "arena-right-slot"
+  },
+  "default_colors": {
+    "wedge": "#000000",
+    "tiles": "#ffffff",
+    "text": "#000000",
+    "outerBackground": "transparent"
+  },
+  "notes": [
+    "The SVG is cropped to the wedge bounds, so there is no extra white margin outside the black wedge.",
+    "The three text IDs intentionally match the demo HTML wiring.",
+    "For browser editing, inline the SVG in the DOM rather than using it only as an <img>, so the text nodes remain directly editable."
+  ]
+}

@@ -1,0 +1,145 @@
+{
+ "products": [
+  {
+   "id": "print-and-play",
+   "name": "Archivos para imprimir y jugar",
+   "text": "Las reglas, cartas y campos de juego imprimibles y plantillas para hacer los tuyos. Gratis para que todo el mundo imprima. Paga lo que quieras."
+  },
+  {
+   "id": "card-edition",
+   "name": "Edición de cartas",
+   "text": "El mazo completo ilustrado: desafíos, intervenciones, comodines y comodines de escenario, con las palabras de moda y los campos de juego. Sin tablero."
+  },
+  {
+   "id": "modular-edition",
+   "name": "Edición modular",
+   "text": "El mazo completo, el tablero modular cortado con láser, las piezas de palabras de moda y las reglas impresas. El juego táctil completo."
+  },
+  {
+   "id": "pick-and-mix",
+   "name": "Juego a la carta",
+   "text": "Tu propio juego, impreso: las cartas que guardaste, en una caja. Una manera de empezar tu recorrido o de ampliar el juego que ya tienes."
+  },
+  {
+   "id": "organisation-edition",
+   "name": "Edición para organizaciones",
+   "text": "Dos ejemplares de la edición modular y materiales de facilitación, para una escuela, una biblioteca, una cooperativa o una institución. Las instituciones pagan más, lo que mantiene las demás ediciones al alcance de las personas."
+  },
+  {
+   "id": "build-your-set",
+   "name": "Arma tu juego",
+   "text": "Elige las palabras de moda, los campos de juego y las cartas para las luchas que quieres enfrentar, y las imprimimos como un solo juego. O añade a un juego que ya tienes."
+  }
+ ],
+ "discount_tiers": [
+  {
+   "name": "Mecenas"
+  },
+  {
+   "name": "Amistad"
+  },
+  {
+   "name": "Patrocinio"
+  },
+  {
+   "name": "Patrocinio fundador"
+  }
+ ],
+ "first_edition": {
+  "title": "La primera edición ilustrada",
+  "text": "Las cartas actuales usan ilustraciones provisionales. La primera edición totalmente ilustrada encargaría ilustraciones originales para la mayoría de las cartas a artistas invitadas, en series y con un honorario justo. Imprimiría las ediciones de cartas y modular.",
+  "budget": [
+   {
+    "name": "Encargos a artistas",
+    "note": "la parte más grande"
+   },
+   {
+    "name": "Impresión, tablero y embalaje"
+   },
+   {
+    "name": "Diseño del juego, dirección de arte y pruebas"
+   },
+   {
+    "name": "Coordinación y trabajo",
+    "note": "mostrado abiertamente"
+   },
+   {
+    "name": "Campaña, plataforma y comisiones de pago"
+   },
+   {
+    "name": "Web y archivo abierto"
+   },
+   {
+    "name": "Imprevistos"
+   }
+  ],
+  "thresholds": [
+   {
+    "name": "Hacerlo realidad",
+    "text": "Las ediciones completas ilustradas de cartas y modular, con los archivos abiertos para imprimir y jugar."
+   },
+   {
+    "name": "Dejarlo crecer",
+    "text": "Primero mejores honorarios para las artistas. Luego más cartas encargadas, una primera expansión, traducciones y más juegos públicos."
+   },
+   {
+    "name": "Crear capacidad",
+    "text": "Un fondo de encargos para series y expansiones posteriores, y trabajo jurídico y de plataforma. Nunca funciones que compren influencia."
+   }
+  ],
+  "principles": [
+   "El dinero que pasa de la meta paga primero más a las artistas, antes que cualquier otra cosa.",
+   "El apoyo compra el juego y ayuda a los comunes. Nunca compra un voto ni una voz sobre lo que significa una carta.",
+   "Las artistas reciben encargos. No compiten por votos."
+  ],
+  "before_opening": [
+   "Ya hay presupuestos reales de impresión, del tablero y del envío.",
+   "Se publica el presupuesto, con el trabajo de las personas que lo coordinan.",
+   "Se eligen las artistas, con las series que ilustrarán y sus honorarios.",
+   "La meta se fija a partir de esos presupuestos. Los 25.000 son una cifra de trabajo."
+  ]
+ },
+ "mix": {
+  "sizes": [
+   {
+    "id": "duel",
+    "name": "Duelo",
+    "good_for": "Demostraciones, plug-ins y duelos uno a uno"
+   },
+   {
+    "id": "workshop",
+    "name": "Taller",
+    "good_for": "Talleres y aprender mientras se juega"
+   },
+   {
+    "id": "event",
+    "name": "Evento",
+    "good_for": "Eventos públicos y la serie mensual"
+   },
+   {
+    "id": "deep-dive",
+    "name": "Inmersión profunda",
+    "good_for": "Comunidades y sesiones largas"
+   }
+  ]
+ },
+ "first_run": {
+  "title": "La tirada fundadora",
+  "text": "La producción empieza cuando llegan 101 pedidos. La primera tirada está numerada. Las cartas que apoyaste llevan tu insignia de apoyo, y tu nombre va en la hoja de créditos si quieres que aparezca. Después del coste de fabricar la tirada, las comisiones de pago y el 10% de la plataforma, el resto va al fondo como su primer dinero semilla. Los archivos siguen siendo gratuitos para que todo el mundo los imprima.",
+  "note": "Decir que te interesa no cuesta nada y no es un pedido. Cuando abra la versión compartida, te pediremos que lo confirmes por correo. Solo los pedidos confirmados cuentan para los 101.",
+  "ways": [
+   {
+    "title": "Pasar la gorra",
+    "text": "Cada sesión mensual termina con una colecta para el fondo. Se pasa como se pasa la gorra en un festival, y el total se lee en voz alta antes de que todo el mundo se vaya."
+   },
+   {
+    "title": "Cartas impresas con ilustración libre",
+    "text": "Cuando una artista comparte su ilustración libremente y no quiere cobrar, la carta impresa cuesta lo que cuesta fabricarla. Tras la comisión de pago y el 10% de la plataforma, el resto va al fondo."
+   },
+   {
+    "title": "Cartas solidarias",
+    "text": "Cada artista puede mantener la ilustración libre para todo el mundo y aun así ofrecer una impresión de la carta, o el original, en venta o subasta para financiar un proyecto propio. La plataforma lo publica. El dinero es para esa persona."
+   }
+  ]
+ }
+}

@@ -1,0 +1,833 @@
+{
+  "_comment": "The proposed set of the Stuck on the Platform Edition, made for the event around the Traditional Chinese translation of Geert Lovink's book at University Cafe, Taipei, in January 2026. Its 24 cards are also published in the card archive, with the pictures of the image atlas of 26 November 2026 as switchable artworks; the gallery default is the first picture of each card. The 8 borrowed cards are already in the archive.",
+  "id": "stuck-on-the-platform",
+  "teams": [
+    "Platform Capitalism",
+    "Commonism"
+  ],
+  "note": "The cards of this edition were adapted from Geert Lovink's book Stuck on the Platform: Reclaiming the Internet, for an afternoon of talks and play at University Cafe in Taipei on the occasion of its Traditional Chinese translation. Their wording is game wording, not a full quotation. The afternoon was not recorded, so there is no session page: the cards, the board and the photograph are what is kept. Eight cards are borrowed from the archive to fill the board, and two of them are in the photograph of the table.",
+  "intro": "Cards can be played across fields: the placement here is a reading route, not a hand size, a rule or a predetermined answer. Each card also links to another field of this board.",
+  "related_fields": {
+    "sotp-c01": [
+      "bike-sharing",
+      "data-sharing"
+    ],
+    "sotp-c02": [
+      "house-sharing",
+      "something-dao"
+    ],
+    "sotp-c03": [
+      "bike-sharing",
+      "ubs"
+    ],
+    "sotp-c04": [
+      "digital-wellbeing",
+      "alternative-social-media"
+    ],
+    "sotp-c05": [
+      "digital-wellbeing",
+      "data-sharing"
+    ],
+    "sotp-c06": [
+      "alternative-social-media",
+      "participatory-budgeting"
+    ],
+    "sotp-c07": [
+      "data-sharing",
+      "something-dao"
+    ],
+    "sotp-c08": [
+      "alternative-social-media",
+      "ubs"
+    ],
+    "sotp-c09": [
+      "alternative-social-media",
+      "digital-wellbeing"
+    ],
+    "sotp-c10": [
+      "something-dao",
+      "alternative-social-media"
+    ],
+    "sotp-c11": [
+      "data-sharing",
+      "participatory-budgeting"
+    ],
+    "sotp-c12": [
+      "digital-wellbeing",
+      "something-dao"
+    ],
+    "sotp-i01": [
+      "house-sharing",
+      "participatory-budgeting"
+    ],
+    "sotp-i02": [
+      "alternative-social-media",
+      "something-dao"
+    ],
+    "sotp-i03": [
+      "bike-sharing",
+      "participatory-budgeting"
+    ],
+    "sotp-i04": [
+      "bike-sharing",
+      "alternative-social-media"
+    ],
+    "sotp-i05": [
+      "digital-wellbeing",
+      "something-dao"
+    ],
+    "sotp-i06": [
+      "ubs",
+      "alternative-social-media"
+    ],
+    "sotp-i07": [
+      "alternative-social-media",
+      "ubs"
+    ],
+    "sotp-i08": [
+      "data-sharing",
+      "house-sharing"
+    ],
+    "sotp-i09": [
+      "data-sharing",
+      "alternative-social-media"
+    ],
+    "sotp-i10": [
+      "data-sharing",
+      "alternative-social-media"
+    ],
+    "sotp-i11": [
+      "bike-sharing",
+      "something-dao"
+    ],
+    "sotp-i12": [
+      "something-dao",
+      "data-sharing"
+    ]
+  },
+  "fields": [
+    {
+      "id": "data-sharing",
+      "buzzword": "sharing",
+      "reading": {
+        "name": "Data Sharing",
+        "text": "Data about people, places and things being pooled, traded or held back, and who decides which.",
+        "market": "Data is an asset. Platforms collect it, combine it and sell what it tells them, and sharing means access on their terms in return for a service.",
+        "commons": "Data belongs to the people it comes from and the places it describes. Sharing is agreed, limited and held in common, and saying no is allowed.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c04"
+          },
+          {
+            "id": "sotp-c06"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i03"
+          },
+          {
+            "id": "sotp-i11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bike-sharing",
+      "buzzword": "sharing",
+      "reading": {
+        "name": "Bike Sharing",
+        "text": "Bikes you unlock with a card or an app and leave at any station, such as the U-Bike in Taiwan. Who runs the scheme, who gets the data and who fixes the bikes is up for debate.",
+        "market": "A service run for profit under contract. The operator keeps the fares and the advertising, and the city gets a network it did not have to build.",
+        "commons": "A piece of public transport owned or run by the people who ride it. The city, the riders and the staff decide fares, station sites and what happens to the data.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c02"
+          },
+          {
+            "id": "challenge-15",
+            "why": "The lobbying power and media sway of the big firms, which is what a city bargains with when it hires an operator."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i01"
+          },
+          {
+            "id": "intervention-25",
+            "why": "Sharing goods and services without a platform in the middle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "something-dao",
+      "buzzword": "collaborative",
+      "reading": {
+        "name": "Something DAO",
+        "text": "An organisation whose rules are written into software and run by its members through votes and shared funds.",
+        "market": "A fast way to raise money and take decisions without a company behind it. Token holders vote, and whoever holds the most tokens decides the most.",
+        "commons": "A tool for a group to look after a shared resource by its own rules. Everyone affected has a say, whatever they hold.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c11"
+          },
+          {
+            "id": "challenge-20",
+            "why": "Economic life moving onto software faster than anyone can name what is being lost."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i09"
+          },
+          {
+            "id": "intervention-19",
+            "why": "A structure you can opt into that switches on once enough people have joined."
+          }
+        ]
+      }
+    },
+    {
+      "id": "participatory-budgeting",
+      "buzzword": "collaborative",
+      "reading": {
+        "name": "Participatory Budgeting",
+        "text": "Residents decide how a part of a public budget is spent.",
+        "market": "A small, well-run vote on local projects that makes the budget look open while the large decisions stay where they were.",
+        "commons": "A way to decide together about common money, with the right to ask what the budget is and who sets its limits.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c07"
+          },
+          {
+            "id": "sotp-c09"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i02"
+          },
+          {
+            "id": "intervention-04",
+            "why": "Budgeting by vote on a platform whose rules you can read."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ubs",
+      "buzzword": "wellbeing",
+      "reading": {
+        "name": "Universal Basic Something",
+        "text": "The basics for everyone, and the open question of what counts as basic.",
+        "market": "A safety net that keeps people working and buying, and lets companies deliver the basics as paid services.",
+        "commons": "The basics provided as shared public services, owned and run in common, so that nobody depends on a platform's goodwill.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c10"
+          },
+          {
+            "id": "challenge-21",
+            "why": "It was on the table in Taipei."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i12"
+          },
+          {
+            "id": "intervention-08",
+            "why": "Initiatives from different places connecting directly, without a platform between them."
+          }
+        ]
+      }
+    },
+    {
+      "id": "digital-wellbeing",
+      "buzzword": "wellbeing",
+      "reading": {
+        "name": "Digital Wellbeing",
+        "text": "Living well with your devices and apps, and whose job it is to make that possible.",
+        "market": "A feature of the product: screen-time dashboards, focus modes and nudges, sold by the platforms whose business is your attention.",
+        "commons": "A condition of public life, protected by rules and shared spaces instead of left to each person's willpower against the platform's design.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c08"
+          },
+          {
+            "id": "challenge-12",
+            "why": "It was on the table in Taipei."
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i06"
+          },
+          {
+            "id": "sotp-i07"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alternative-social-media",
+      "buzzword": "platform",
+      "reading": {
+        "name": "Alternative Social Media",
+        "text": "Social networks that are not run for advertising money, from small federated servers to community-run apps.",
+        "market": "A smaller product with a different pitch, such as privacy or a calmer feed, which still has to find a business model and keep growing.",
+        "commons": "A network owned and moderated by the people on it, on open protocols that let you leave and take your contacts with you.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c05"
+          },
+          {
+            "id": "sotp-c12"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i05"
+          },
+          {
+            "id": "sotp-i08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-sharing",
+      "buzzword": "platform",
+      "reading": {
+        "name": "House-Sharing Platform",
+        "text": "Renting out rooms and homes through a platform, and what that does to a neighbourhood.",
+        "market": "A marketplace that lets people earn from a spare room, with the platform taking a fee and setting the rules.",
+        "commons": "Homes shared by agreement among neighbours or members, to house people and not to extract rent from the neighbourhood.",
+        "source": "Written for this edition, from the board played in Taipei."
+      },
+      "cards": {
+        "challenge": [
+          {
+            "id": "sotp-c01"
+          },
+          {
+            "id": "sotp-c03"
+          }
+        ],
+        "intervention": [
+          {
+            "id": "sotp-i04"
+          },
+          {
+            "id": "sotp-i10"
+          }
+        ]
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "sotp-c01",
+      "type": "challenge",
+      "title": "Win-Win-Win Promise",
+      "text": "The platform promises everyone benefits: producers, customers, founders. This win-win-win story numbs people’s suspicion.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c01.jpg",
+      "photo": {
+        "title": "Amazon Pantry box",
+        "creator": "NurKochen",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_Pantry_Online-Supermarkt.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c01.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c02",
+      "type": "challenge",
+      "title": "Hypergrowth Lottery",
+      "text": "Venture capital seeks hypergrowth in the shortest amount of time. While very few will become billionaires, the lottery aspect of the ruthless Darwinist strategy still attracts many.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c02.jpg",
+      "photo": {
+        "title": "Slot machines, Las Vegas",
+        "creator": "Antoine Taveneaux",
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Slot_machines.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c02.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c03",
+      "type": "challenge",
+      "title": "Private Profits, Shared Costs",
+      "text": "The core of the capitalist rationale remains socializing costs while privatizing profits under the banner of personal choice and convenience. Externalities are a feature, not a bug.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c03.jpg",
+      "photo": {
+        "title": "Pile of damaged Ofo shared bicycles",
+        "creator": "MasaneMiyaPA",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:20170814%E6%8D%9F%E5%9D%8F%E7%9A%84ofo%E5%8D%95%E8%BD%A6%E5%A0%86.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c03.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c04",
+      "type": "challenge",
+      "title": "Resigned to Tracking",
+      "text": "Out of resignation and frustration, consumers accept being tracked and surrender their personal data, even if ideally they would prefer not to.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c04.jpg",
+      "photo": {
+        "title": "A row of surveillance cameras",
+        "creator": "Santeri Viinamäki",
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:CCTV_Security_cameras.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c04.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c05",
+      "type": "challenge",
+      "title": "Platform Realism",
+      "text": "Big tech, in a few short years, has managed to instill within the public a state of platform realism. So many are unable to imagine how global communication, media, search, etc. could ever function without it.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c05.jpg",
+      "photo": {
+        "title": "Phone use on the Taipei Metro",
+        "creator": "ThomasYehYeh",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Most_of_the_commuters_are_absorbed_by_their_cell_phones_in_a_Taipei_Metro_train.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c05.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c06",
+      "type": "challenge",
+      "title": "Invisible Governance",
+      "text": "The explicit task of companies is to remain invisible and thus unaccountable. Their guidance is felt as abstract “algorithmic governance,” the rule of AI and big data.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c06.jpg",
+      "photo": {
+        "title": "The gate of Google’s Changhua data centre",
+        "creator": "Kai3952",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_main_gate,_Google's_Taiwan_data_center_in_Xianxi,_Changhua,_as_taken_on_7_March_2021.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c06.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c07",
+      "type": "challenge",
+      "title": "Regulating the Regulated",
+      "text": "How can regulators and governance structures have any teeth when their internet is heavily reliant on the very products and services they are supposed to regulate?",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c07.jpg",
+      "photo": {
+        "title": "European Parliament, Espace Léopold, Brussels",
+        "creator": "Paasikivi",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:European_parliament_(Espace_L%C3%A9opold,_Brussels).jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c07.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c08",
+      "type": "challenge",
+      "title": "Diagnosis Overload",
+      "text": "Too much hand-wringing and theoretical diagnosis overload may block the action that is needed. There are too many scandals and not enough stories about alternatives and their progress.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c08.jpg",
+      "photo": {
+        "title": "ACES_Nov202012_0006: stack of newspapers",
+        "creator": "University of Illinois Library",
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:ACES_Nov202012_0006_(8292611634).jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c08.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c09",
+      "type": "challenge",
+      "title": "Cacophony and Burnout",
+      "text": "The chattering multitudes create an unintelligible cacophony. Without a coherent and stabilizing narrative, movements remain reactive, disaggregated and precarious, always at risk of burnout and disillusion.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c09.jpg",
+      "photo": {
+        "title": "Cone-speaker 1: festival loudspeakers in Tiruvannamalai",
+        "creator": "A.D.Balasubramaniyan",
+        "licence": "CC BY-SA 3.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cone-speaker_1.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c09.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c10",
+      "type": "challenge",
+      "title": "Room for Minor Networks",
+      "text": "Minor networks cannot come into being in the bright spotlights of a platform. Applied autonomy is both a skill and a basic right. Without it, self-organization becomes random, short-lived and reactive.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c10.jpg",
+      "photo": {
+        "title": "Hackerspaceworkshop: workshop with Mitch Altman at HackerspaceSG",
+        "creator": "mengwong",
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hackerspaceworkshop.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c10.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c11",
+      "type": "challenge",
+      "title": "Decentralisation for Whom?",
+      "text": "Decentralization on its own is not a panacea. We only need to look at speculative finance and libertarian crypto dreams to find clues about who feels most excited about decentralization and why.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c11.jpg",
+      "photo": {
+        "title": "Bitcoin ATM: GBTC Finance storefront in Barcelona",
+        "creator": "Paul Asman and Jill Lenoble",
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bitcoin_ATM_(53340013257).jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c11.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-c12",
+      "type": "challenge",
+      "title": "Software That Exhausts",
+      "text": "The “good” software exists, but it breaks, confuses, and exhausts even its own makers. Ordinary users bounce back to Big Tech out of sheer functionality.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-c12.jpg",
+      "photo": {
+        "title": "Computer Problems",
+        "creator": "CollegeDegrees360",
+        "licence": "CC BY-SA 2.0",
+        "licence_note": null,
+        "source_url": "https://www.flickr.com/photos/83633410@N07/7658225516/"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-c12.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i01",
+      "type": "intervention",
+      "title": "Meeting Points",
+      "text": "Instead of platforms, build meeting points. Such hubs or nodes can be designed as points of aggregation, temporary centers of activity. While the platform is aimed at economic exchange and (data) extraction, your aim is to create commonality.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i01.jpg",
+      "photo": {
+        "title": "A g0v hackathon as a meeting point, Taiwan",
+        "creator": "Kirby Wu",
+        "licence": "CC BY 2.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:G0v_hackath9n_DSC_1666_%2814567215064%29.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i01.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i02",
+      "type": "intervention",
+      "title": "From Likes to Decisions",
+      "text": "Create a social media app that is goal-driven and not for sharing for the sake of sharing. In this way, we move from profiles to projects, from likes to decisions.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i02.jpg",
+      "photo": {
+        "title": "Ballot dropped into a ballot box, Brastad, 2024",
+        "creator": "W.carter",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ballot_dropped_into_ballot_box_2024_Swedish_EU_election_at_St%C3%A5ngen%C3%A4sskolan,_Brastad.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i02.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i03",
+      "type": "intervention",
+      "title": "Public Digital Infrastructure",
+      "text": "Deplatform the platform paradigm - place public digital infrastructure at the core of each sovereignty strategy and migrate from a platform to a protocol economy",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i03.jpg",
+      "photo": {
+        "title": "Freifunk community-network antenna, Essen",
+        "creator": "Klischka",
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Freifunk_Essen_Klinkestra%C3%9Fe.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i03.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i04",
+      "type": "intervention",
+      "title": "Data Prevention, Not Protection",
+      "text": "Alternatives to Airbnb or Uber can be based on data prevention, not protection. Give P2P a chance. Create other ways of searching for information, and each other.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i04.jpg",
+      "photo": {
+        "title": "Hitch hiking sign near road",
+        "creator": "rawpixel.com",
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hitch_hiking_sign_near_road_(Unsplash).jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i04.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i05",
+      "type": "intervention",
+      "title": "Exodus from Big Tech",
+      "text": "Campaign for exodus and migration from Big Tech to already-existing alternatives. (Optional) Use powerful memes to your advantage.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i05.jpg",
+      "photo": {
+        "title": "Leaving Facebook for the Fediverse",
+        "creator": "david.lohner",
+        "licence": "CC0 1.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fedi-facebook.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i05.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i06",
+      "type": "intervention",
+      "title": "Offline Matters",
+      "text": "An “offline matters” campaign that concentrates on the poetry and aesthetics of (self)organization that goes beyond political parties, local initiatives, coops, and the traditional model of trade unions.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i06.jpg",
+      "photo": {
+        "title": "Chaos Communication Camp after dark",
+        "creator": "Felix Dreissig (F30)",
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chaos_Communication_Camp_2023_01.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i06.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i07",
+      "type": "intervention",
+      "title": "Slow Media",
+      "text": "Create \"slow media\" that actively and intentionally works against the platform capitalist idea that speed and efficiency is always desirable and productive.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i07.jpg",
+      "photo": {
+        "title": "Letterpress printing at Printopia 2024",
+        "creator": "Tatiana Harper",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Letterpress_printing_at_Printopia_2024_by_Tatiana_Harper.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i07.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i08",
+      "type": "intervention",
+      "title": "Turning Platforms Against Themselves",
+      "text": "Projects that infiltrate Big Tech platforms and help users turn themselves away from them.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i08.jpg",
+      "photo": {
+        "title": "Trojan Horse in the town square",
+        "creator": "Mtheletter",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Trojan_Horse_in_the_town_square.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i08.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i09",
+      "type": "intervention",
+      "title": "Bandung Protocols",
+      "text": "Bandung Protocols - organized networks that develop and implement internet alternatives beyond Silicon Valley and Beijing.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i09.jpg",
+      "photo": {
+        "title": "BANG research group gathering, South Africa (2017)",
+        "creator": "Billtucker",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:SAVE_20171105_064413.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i09.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i10",
+      "type": "intervention",
+      "title": "A Public Stack",
+      "text": "How does one fix a broken internet? By making the Internet Sexy Again. Make a \"Public Stack\", a collection of open, fair, and safe alternatives.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i10.jpg",
+      "photo": {
+        "title": "Framasoft campaign: Services (2017)",
+        "creator": "David Revoy",
+        "licence": "CC BY 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017-10-09_framasoft-campaign_1_Services_by-David-Revoy.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i10.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i11",
+      "type": "intervention",
+      "title": "Socialise the Infrastructure",
+      "text": "Reverse Big Tech's silent takeover of internet governance bodies and socialize vital infrastructures such as cloud services, data centers, and fiber networks, including undersea cables.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i11.jpg",
+      "photo": {
+        "title": "North Central Telephone Cooperative rural broadband (USDA)",
+        "creator": "USDAgov",
+        "licence": "Public domain",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:North_Central_Telephone_Cooperative_Rural_Broadband_keeps_TN_and_KY_High-Speed_-_RUS_(20180927-RD-LSC-1001).jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i11.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "sotp-i12",
+      "type": "intervention",
+      "title": "Many Worlds of Technology",
+      "text": "Break the “global governance” consensus. From Lagos to Lahore and Bandung to Berlin, we need to come together and collectively create a future cosmotechnics that is able to sabotage planetary destiny.",
+      "where": "Geert Lovink, Stuck on the Platform: Reclaiming the Internet (Valiz, 2022)",
+      "image": "cards/Stuck on the Platform/photos/sotp-i12.jpg",
+      "photo": {
+        "title": "Wikimania 2018 hackathon, day 2, Cape Town",
+        "creator": "Zenith4237; crop by Marcus Cyron",
+        "licence": "CC BY-SA 4.0",
+        "licence_note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hackathon_at_Wikimania_2018_%E2%80%93_Day_2.jpg"
+      },
+      "card_image": "cards/Stuck on the Platform/sotp-i12.jpg",
+      "render_focus": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "variants": []
+}

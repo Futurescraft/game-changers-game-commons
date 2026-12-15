@@ -1,0 +1,155 @@
+{
+  "_comment": "The effect each regular wildcard has by default, and other effects that could fit its narrative. A card's default text is its in_game_effect. Candidates are for tweaking: an edition or a table can swap one in. Mechanics are in wildcard-mechanics.json; params fill its rule.",
+  "wildcard-02": {
+    "default": { "mechanic": "on-our-own", "params": { "target": "both", "rounds": 3 }, "text": "For the next 3 rounds, all teams must build their stories without collaboration." },
+    "candidates": [
+      { "mechanic": "visibility-shift", "params": { "target": "both", "variant": "closed", "rounds": 3 }, "text": "For the next 3 rounds, hands are closed: nobody shows or discusses their cards.", "why": "With no signal there is no talking, so the blackout reaches the hands and not only the stories." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 3 }, "text": "The blackout happens. For the next 3 moves every story has to say how it affects what the story proposes.", "why": "The narrative does the work and the rules stay as they are." },
+      { "mechanic": "time-squeeze", "params": { "target": "both", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, both teams lose 20 seconds from the storytelling timer on every move.", "why": "Without tools, everything takes longer to prepare." }
+    ]
+  },
+  "wildcard-03": {
+    "default": { "mechanic": "time-squeeze", "params": { "target": "drawing", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, the team that drew this card loses 20 seconds from its storytelling timer." },
+    "candidates": [
+      { "mechanic": "power-down", "params": { "target": "both", "tag": "technology", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, both teams get -1 to the average score of cards tagged technology.", "why": "The infrastructure is down, so anything that leans on it is weaker." },
+      { "mechanic": "momentum", "params": { "target": "drawing", "moves": 1, "amount": -1 }, "text": "The average score of the next move of the team that drew this card changes by -1.", "why": "A single setback for the team that was relying on the system." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say who maintains what it relies on, and who pays them.", "why": "It makes the unpaid labour behind the infrastructure the subject." }
+    ]
+  },
+  "wildcard-04": {
+    "default": { "mechanic": "on-our-own", "params": { "target": "second", "rounds": 1 }, "text": "For the next round, the transformation team must build its story without collaboration." },
+    "candidates": [
+      { "mechanic": "time-squeeze", "params": { "target": "second", "seconds": 20, "rounds": 1 }, "text": "For the next round, the transformation team loses 20 seconds from its storytelling timer.", "why": "Switching to another tool costs time, not only conversation." },
+      { "mechanic": "power-down", "params": { "target": "both", "tag": "communications", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, both teams get -1 to the average score of cards tagged communications.", "why": "The tool every group depends on is gone, so cards about communicating are weaker." },
+      { "mechanic": "event-thread", "params": { "target": "second", "variant": "card", "moves": 1 }, "text": "For the next move, the transformation team has to say what it does when the tool it relied on is gone.", "why": "It turns the outage into an argument about open tools." }
+    ]
+  },
+  "wildcard-05": {
+    "default": { "mechanic": "field-shock", "params": { "target": "both", "field": "one chosen field", "amount": -1, "rounds": 2 }, "text": "For the next 2 rounds, choose one project field. Both teams get -1 to their average score there." },
+    "candidates": [
+      { "mechanic": "agenda-setting", "params": { "target": "other" }, "text": "The team that drew this card chooses a field, and the other team must play its next move there.", "why": "Whoever holds the supplies decides where the argument is held." },
+      { "mechanic": "sabotage", "params": { "target": "trailing", "variant": "reset-hand" }, "text": "The team that is behind makes one opponent discard their whole hand and draw a new set.", "why": "The supply grab shakes the game up for whoever is behind, and it costs the other side cards, not only points." },
+      { "mechanic": "time-squeeze", "params": { "target": "both", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, both teams lose 20 seconds from the storytelling timer on every move.", "why": "Scarcity is felt by everyone." }
+    ]
+  },
+  "wildcard-06": {
+    "default": { "mechanic": "outlaw", "params": { "target": "second", "field": "one chosen field", "rounds": 2 }, "text": "For the next 2 rounds, the transformation team may not play cards on one chosen project field." },
+    "candidates": [
+      { "mechanic": "outlaw", "params": { "target": "second", "tag": "futures", "rounds": 2 }, "text": "For the next 2 rounds, the transformation team may not play cards tagged futures.", "why": "Envisioning futures is what is outlawed, so the ban follows the theme and not a place." },
+      { "mechanic": "momentum", "params": { "target": "second", "moves": 2, "amount": -1 }, "text": "The average score of the next 2 moves of the transformation team changes by -1.", "why": "Repression makes every attempt harder, short of forbidding it." },
+      { "mechanic": "time-squeeze", "params": { "target": "second", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team loses 20 seconds from its storytelling timer.", "why": "Little room to speak." }
+    ]
+  },
+  "wildcard-07": {
+    "default": { "mechanic": "power-up", "params": { "target": "both", "tag": "technology", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, tech-related interventions and challenges get +1 to their average score." },
+    "candidates": [
+      { "mechanic": "switch-up", "params": { "target": "drawing", "variant": "top-three" }, "text": "A player of the team that drew this card picks one card from the top three of the deck for their side and swaps it for a card in their hand.", "why": "A new genus means new options: a chance to pick something that fits the moment." },
+      { "mechanic": "momentum", "params": { "target": "leader", "moves": 1, "amount": 1 }, "text": "The average score of the next move of the team in the lead changes by +1.", "why": "Free markets favour whoever is already ahead." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "audience", "moves": 2 }, "text": "The audience picks a word or a phrase. For the next 2 moves every story has to use it.", "why": "The audience names what the new genus is called, and both teams have to work with it." }
+    ]
+  },
+  "wildcard-08": {
+    "default": { "mechanic": "time-gift", "params": { "target": "second", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team gains 20 extra seconds of storytelling time." },
+    "candidates": [
+      { "mechanic": "phone-a-friend", "params": { "target": "second" }, "text": "Once, the transformation team brings someone from the audience in as an extra player for one move.", "why": "Millions join her, so the audience joins the team." },
+      { "mechanic": "momentum", "params": { "target": "second", "moves": 2, "amount": 1 }, "text": "The average score of the next 2 moves of the transformation team changes by +1.", "why": "A movement that grows makes each next claim easier to believe." },
+      { "mechanic": "token-gift", "params": { "target": "second", "token": "trojan-horse" }, "text": "The transformation team gains a Trojan Horse token.", "why": "A mass movement can get inside institutions, which is what the token is for." }
+    ]
+  },
+  "wildcard-09": {
+    "default": { "mechanic": "immunity", "params": { "target": "second", "tag": "ecology", "rounds": 2 }, "text": "For the next 2 rounds, ecology-related interventions may not be co-opted or challenged." },
+    "candidates": [
+      { "mechanic": "power-up", "params": { "target": "both", "tag": "ecology", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, both teams get +1 to the average score of cards tagged ecology.", "why": "A change in law lifts the whole theme, for either side to use." },
+      { "mechanic": "weak-ties", "params": { "target": "second" }, "text": "Held. The transformation team can always collaborate, and can cancel one We're On Our Own that is in play.", "why": "Standing in the law gives groups something to lean on when they are cut off." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say what a river, a forest or a species would ask for.", "why": "It makes the new rights something the players have to speak for." }
+    ]
+  },
+  "wildcard-10": {
+    "default": { "mechanic": "leak", "params": { "target": "drawing" }, "text": "Once, the team that drew this card looks at one opponent's hand.", "why": "The files are released, so what was hidden is seen. Leak is the one rule in the game about information coming out." },
+    "candidates": [
+      { "mechanic": "momentum", "params": { "target": "leader", "moves": 1, "amount": -1 }, "text": "The average score of the next move of the team in the lead changes by -1.", "why": "A scandal lands on whoever is on top. Nobody is in the lead when the score is level, and then it does nothing." },
+      { "mechanic": "visibility-shift", "params": { "target": "both", "variant": "open", "rounds": 2 }, "text": "For the next 2 rounds, hands are open: players on the same team may look at each other's cards and talk about them.", "why": "Nothing is kept back for a while, so teams plan out in the open." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say what would change if what the powerful keep hidden came out.", "why": "The release is the subject of the argument, and the rules stay as they are." }
+    ]
+  },
+  "wildcard-11": {
+    "default": { "mechanic": "same-card-other-field", "params": { "target": "drawing" }, "text": "Held. Once, after the other team has chosen a card and a field, the team that drew this card may make them tell the story of the same card on a different field of its choosing.", "why": "When everyone can be predicted, a team can see the other's move coming and bend it. That is what the card does: it overrides the field the other team chose." },
+    "candidates": [
+      { "mechanic": "power-down", "params": { "target": "both", "tag": "imagination", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, both teams get -1 to the average score of cards tagged imagination.", "why": "A fully predictable world leaves little to imagine, so imaginative cards are harder to sell." },
+      { "mechanic": "visibility-shift", "params": { "target": "both", "variant": "open", "rounds": 2 }, "text": "For the next 2 rounds, hands are open: players on the same team may look at each other's cards and talk about them.", "why": "When everything about a person is known, nobody can keep a hand to themselves." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 3 }, "text": "For the next 3 moves every story has to say what it means for what it proposes that everyone's life can be predicted.", "why": "It puts the dystopia into the argument and leaves the rules as they are." }
+    ]
+  },
+  "scenario-olympiad-a": {
+    "default": { "mechanic": "time-gift", "params": { "target": "first", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, the status quo team gains 20 extra seconds of storytelling time.", "why": "A world fair is a stage, and the team whose story it confirms gets the floor." },
+    "candidates": [
+      { "mechanic": "power-up", "params": { "target": "first", "tag": "neoliberalism", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the status quo team gets +1 to the average score of cards tagged neoliberalism.", "why": "The fair is a showcase for the agenda itself, so the cards that carry it are stronger." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say who gets a stand at the fair and who is kept outside.", "why": "It turns the fair into the question of who is invited, without changing any rule." }
+    ]
+  },
+  "scenario-olympiad-b": {
+    "default": { "mechanic": "power-up", "params": { "target": "second", "tag": "community", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team gets +1 to the average score of cards tagged community.", "why": "Local co-creation makes community-based proposals more believable." },
+    "candidates": [
+      { "mechanic": "phone-a-friend", "params": { "target": "second" }, "text": "Held. Once, the transformation team brings someone from the audience in as an extra player for one move.", "why": "Co-creation starts with the people in the room, so the audience becomes part of the team." },
+      { "mechanic": "pass-the-mic", "params": { "target": "both", "rounds": 2 }, "text": "For the next 2 rounds, each move of both teams must be told by a player who did not tell the previous one.", "why": "Co-creating solutions means more than one voice, so everyone has to speak." }
+    ]
+  },
+  "scenario-automation-a": {
+    "default": { "mechanic": "on-our-own", "params": { "target": "second", "rounds": 2 }, "text": "For the next 2 rounds, the transformation team must build its story without collaboration.", "why": "Free time spent alone, on platforms owned by someone else: the world where people have time and no way of organising it." },
+    "candidates": [
+      { "mechanic": "power-up", "params": { "target": "first", "tag": "technology", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the status quo team gets +1 to the average score of cards tagged technology.", "why": "Those who own the machines gain the most from them." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say who owns the machines and who gets the free time.", "why": "It puts the question of who gains from automation into every argument." }
+    ]
+  },
+  "scenario-automation-b": {
+    "default": { "mechanic": "time-gift", "params": { "target": "second", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team gains 20 extra seconds of storytelling time.", "why": "The scenario is about time, so the team gets time." },
+    "candidates": [
+      { "mechanic": "power-up", "params": { "target": "second", "tag": "cooperation", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team gets +1 to the average score of cards tagged cooperation.", "why": "People with time to spare spend it on working together." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say what people do with the time that automation has freed.", "why": "It makes the new free time the subject of the argument." }
+    ]
+  },
+  "scenario-rioters-a": {
+    "default": { "mechanic": "event-thread", "params": { "target": "both", "variant": "audience", "moves": 2 }, "text": "The audience picks a word or a phrase. For the next 2 moves every story has to use it.", "why": "In a post-truth world the story is bent around whatever the room throws at it, and the audience gets to decide what." },
+    "candidates": [
+      { "mechanic": "power-up", "params": { "target": "first", "tag": "ideology", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the status quo team gets +1 to the average score of cards tagged ideology.", "why": "When facts count for less, belief carries more." },
+      { "mechanic": "power-down", "params": { "target": "both", "tag": "knowledge", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, both teams get -1 to the average score of cards tagged knowledge.", "why": "Evidence is worth less when nobody agrees on what is true." }
+    ]
+  },
+  "scenario-rioters-b": {
+    "default": { "mechanic": "token-gift", "params": { "target": "second", "token": "trojan-horse" }, "text": "The transformation team gains a Trojan Horse token.", "why": "When the police join the rioters, the movement is inside the institution, which is what the token is for." },
+    "candidates": [
+      { "mechanic": "momentum", "params": { "target": "second", "moves": 2, "amount": 1 }, "text": "The average score of the next 2 moves of the transformation team changes by +1.", "why": "They are not leaving, and each next claim is easier to believe." },
+      { "mechanic": "immunity", "params": { "target": "second", "tag": "activism", "rounds": 2 }, "text": "For the next 2 rounds, a field the transformation team claims with cards tagged activism cannot be taken with a Co-optation or Trojan Horse token.", "why": "The police no longer act against the protest, so activism is protected for a while." }
+    ]
+  },
+  "scenario-covid-a": {
+    "default": { "mechanic": "power-up", "params": { "target": "first", "tag": "technology", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the status quo team gets +1 to the average score of cards tagged technology.", "why": "A technological fix in record time makes the technological case easier to believe." },
+    "candidates": [
+      { "mechanic": "token-gift", "params": { "target": "first", "token": "co-optation" }, "text": "The status quo team gains a Co-optation token.", "why": "The crisis is turned into a market, which is what the token is for." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say who owns the solution and who can afford it.", "why": "It puts the ownership of the cure into every argument." }
+    ]
+  },
+  "scenario-covid-b": {
+    "default": { "mechanic": "power-up", "params": { "target": "second", "tag": "commons", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team gets +1 to the average score of cards tagged commons.", "why": "Public services are commons, and people now want more of them." },
+    "candidates": [
+      { "mechanic": "power-down", "params": { "target": "first", "tag": "corporations", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the status quo team gets -1 to the average score of cards tagged corporations.", "why": "People are asking what matters, and corporations are not the answer." },
+      { "mechanic": "event-thread", "params": { "target": "both", "variant": "card", "moves": 2 }, "text": "For the next 2 moves every story has to say what a quality public service would look like in what it proposes.", "why": "It makes the question people are asking the question of the table." }
+    ]
+  },
+  "scenario-government-a": {
+    "default": { "mechanic": "outlaw", "params": { "target": "second", "tag": "community", "rounds": 1 }, "text": "For the next round, the transformation team may not play cards tagged community.", "why": "A crackdown is a ban, and community is the theme being banned. One round keeps it from deciding the game." },
+    "candidates": [
+      { "mechanic": "power-down", "params": { "target": "second", "tag": "commons", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team gets -1 to the average score of cards tagged commons.", "why": "A softer reading: the activity is still allowed, but it is harder to argue for." },
+      { "mechanic": "time-squeeze", "params": { "target": "second", "seconds": 20, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team loses 20 seconds from its storytelling timer.", "why": "Permits and red tape take time from those who want to share." },
+      { "mechanic": "sabotage", "params": { "target": "first", "variant": "choose-two" }, "text": "The status quo team looks at one opponent's hand and chooses two cards for them to discard. They draw two new ones.", "why": "The crackdown confiscates what the team was about to use." }
+    ]
+  },
+  "scenario-government-b": {
+    "default": { "mechanic": "power-up", "params": { "target": "second", "tag": "infrastructure", "amount": 1, "rounds": 2 }, "text": "For the next 2 rounds, the transformation team gets +1 to the average score of cards tagged infrastructure.", "why": "A fund pays for platforms, so proposals that build them are more believable." },
+    "candidates": [
+      { "mechanic": "immunity", "params": { "target": "second", "tag": "community", "rounds": 2 }, "text": "For the next 2 rounds, a field the transformation team claims with cards tagged community cannot be taken with a Co-optation or Trojan Horse token.", "why": "Public backing protects local platforms from being taken over." },
+      { "mechanic": "anyones-card", "params": { "target": "second", "rounds": 2 }, "text": "For the next 2 rounds, the transformation team may play a card from any teammate's hand, not only from the player whose round it is.", "why": "A shared fund is pooled: the team draws on everything it has." },
+      { "mechanic": "switch-up", "params": { "target": "second", "variant": "everyone-blind" }, "text": "Every player on the transformation team swaps one card in their hand for a new one, drawn blind.", "why": "Money buys new options." }
+    ]
+  }
+}

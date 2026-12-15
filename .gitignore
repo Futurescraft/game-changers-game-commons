@@ -1,0 +1,61 @@
+# Dependencies and build output (rebuilt with npm install / npm run build)
+node_modules/
+platform/build/
+platform/build-static/
+platform/.svelte-kit/
+platform/test-results/
+platform/playwright-report/
+
+# Local state, secrets, deploy bookkeeping
+.env
+platform/var/
+platform/.build-version.json
+platform/.deploy-manifest.json
+platform/tmp-*
+*.log
+.DS_Store
+Thumbs.db
+
+# Internal or superseded documents (the Learn section of the site replaces them)
+/ACT-kaarten-NL/
+/assets/guides/
+/docs/Whitepaper*
+/docs/Game-Changers_*
+/docs/ai-brief.md
+/docs/TODO.md
+
+# Artworks whose licence is unconfirmed, needs permission, or is non-commercial.
+# Their entries stay in data/cards/artworks.json so the rights status stays visible.
+/assets/cards/Candidates/challenge-08--c07-a.jpg
+/assets/cards/Candidates/challenge-08--c07-b.jpg
+/assets/cards/Candidates/challenge-15--c14-a.jpg
+/assets/cards/Candidates/challenge-16--c15-a.jpg
+/assets/cards/Candidates/challenge-16--c15-b.jpg
+/assets/cards/Candidates/challenge-17--c16-b.jpg
+/assets/cards/Candidates/challenge-17--c16-c.jpg
+/assets/cards/Candidates/challenge-20--c19-b.jpg
+/assets/cards/Candidates/challenge-27--m2.jpg
+/assets/cards/Candidates/challenge-28--m1.jpg
+/assets/cards/Candidates/intervention-03--02-a.jpg
+/assets/cards/Candidates/intervention-05--04-a.jpg
+/assets/cards/Candidates/intervention-05--04-b.jpg
+/assets/cards/Candidates/intervention-05--04-c.jpg
+/assets/cards/Candidates/intervention-06--05-a.jpg
+/assets/cards/Candidates/intervention-07--06-a.jpg
+/assets/cards/Candidates/intervention-08--07-c.jpg
+/assets/cards/Candidates/intervention-09--08-a.jpg
+/assets/cards/Candidates/intervention-10--09-a.jpg
+/assets/cards/Candidates/intervention-10--09-b.jpg
+/assets/cards/Candidates/intervention-13--12-a.jpg
+/assets/cards/Candidates/intervention-18--17-c.jpg
+/assets/cards/Candidates/intervention-19--18-c.jpg
+/assets/cards/Candidates/intervention-22--20-a.jpg
+/assets/cards/Candidates/intervention-24--xi24b.jpg
+/assets/cards/Candidates/scenario-government-b--m1.jpg
+/assets/cards/Candidates/scenario-olympiad-a--s02-a.jpg
+/assets/cards/Candidates/scenario-olympiad-a--s02-c.jpg
+/assets/cards/Candidates/scenario-olympiad-b--s01-b.jpg
+/assets/cards/Candidates/wildcard-05--w04-b.jpg
+/assets/cards/Candidates/wildcard-11--m1.jpg
+/assets/cards/Loose Cards/lc-i01--c.jpg
+/assets/cards/Stuck on the Platform/sotp-i09--b.jpg

@@ -1,0 +1,174 @@
+{
+  "name": "game-commons-board-3",
+  "version": "1.0.0",
+  "viewBox": [
+    0,
+    0,
+    919,
+    803
+  ],
+  "derived_from": {
+    "pdf": "GAMECHANGERS_3-wedges.pdf",
+    "page": 1,
+    "referenceScreenshot": "wedge-3.png",
+    "notes": "This exact-match version uses the supplied board art as the shell inside the SVG and places the editable wedge text as true SVG nodes on top. Side horse/briefcase token columns are omitted, matching the stripped screenshots."
+  },
+  "wedgeIndexMap": [
+    {
+      "index": 0,
+      "prefix": "wedge-0",
+      "orientationDegrees": -60.0
+    },
+    {
+      "index": 1,
+      "prefix": "wedge-1",
+      "orientationDegrees": 60.0
+    },
+    {
+      "index": 2,
+      "prefix": "wedge-2",
+      "orientationDegrees": 0.0
+    }
+  ],
+  "textIds": {
+    "0": {
+      "buzzword": "wedge-0-buzzword-text",
+      "arenaLeft": "wedge-0-arena-left-text",
+      "arenaRight": "wedge-0-arena-right-text"
+    },
+    "1": {
+      "buzzword": "wedge-1-buzzword-text",
+      "arenaLeft": "wedge-1-arena-left-text",
+      "arenaRight": "wedge-1-arena-right-text"
+    },
+    "2": {
+      "buzzword": "wedge-2-buzzword-text",
+      "arenaLeft": "wedge-2-arena-left-text",
+      "arenaRight": "wedge-2-arena-right-text"
+    }
+  },
+  "slotIds": {
+    "0": {
+      "buzzword": "wedge-0-buzzword-slot",
+      "arenaLeft": "wedge-0-arena-left-slot",
+      "arenaRight": "wedge-0-arena-right-slot"
+    },
+    "1": {
+      "buzzword": "wedge-1-buzzword-slot",
+      "arenaLeft": "wedge-1-arena-left-slot",
+      "arenaRight": "wedge-1-arena-right-slot"
+    },
+    "2": {
+      "buzzword": "wedge-2-buzzword-slot",
+      "arenaLeft": "wedge-2-arena-left-slot",
+      "arenaRight": "wedge-2-arena-right-slot"
+    }
+  },
+  "slotBounds": {
+    "0": {
+      "buzzword": {
+        "center": [
+          339.7,
+          387.3
+        ],
+        "size": [
+          334.3,
+          38.0
+        ],
+        "angle": -60.0
+      },
+      "arenaLeft": {
+        "center": [
+          200.3,
+          407.5
+        ],
+        "size": [
+          160.6,
+          154.1
+        ],
+        "angle": -60.0
+      },
+      "arenaRight": {
+        "center": [
+          287.9,
+          256.9
+        ],
+        "size": [
+          160.5,
+          154.1
+        ],
+        "angle": -60.0
+      }
+    },
+    "1": {
+      "buzzword": {
+        "center": [
+          580.9,
+          387.2
+        ],
+        "size": [
+          334.6,
+          38.0
+        ],
+        "angle": 60.0
+      },
+      "arenaLeft": {
+        "center": [
+          633.0,
+          256.5
+        ],
+        "size": [
+          160.6,
+          154.1
+        ],
+        "angle": 60.0
+      },
+      "arenaRight": {
+        "center": [
+          719.8,
+          407.7
+        ],
+        "size": [
+          160.5,
+          154.1
+        ],
+        "angle": 60.0
+      }
+    },
+    "2": {
+      "buzzword": {
+        "center": [
+          460.0,
+          595.5
+        ],
+        "size": [
+          334.0,
+          37.0
+        ],
+        "angle": 0.0
+      },
+      "arenaLeft": {
+        "center": [
+          373.0,
+          705.5
+        ],
+        "size": [
+          160.0,
+          153.0
+        ],
+        "angle": 0.0
+      },
+      "arenaRight": {
+        "center": [
+          547.5,
+          706.5
+        ],
+        "size": [
+          159.0,
+          153.0
+        ],
+        "angle": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "id": "anticipatory",
+    "name": "Anticipatory",
+    "image": "assets/board/Buzzwords/anticipatory.jpg",
+    "status": "published"
+  },
+  {
+    "id": "care",
+    "name": "Care",
+    "image": "assets/board/Buzzwords/care.jpg",
+    "status": "published"
+  },
+  {
+    "id": "circular",
+    "name": "Circular",
+    "image": "assets/board/Buzzwords/circular.jpg",
+    "status": "published"
+  },
+  {
+    "id": "collaborative",
+    "name": "Collaborative",
+    "image": "assets/board/Buzzwords/collaborative.jpg",
+    "status": "published"
+  },
+  {
+    "id": "cooperative",
+    "name": "Cooperative",
+    "image": "assets/board/Buzzwords/cooperative.jpg",
+    "status": "published"
+  },
+  {
+    "id": "crypto",
+    "name": "Crypto",
+    "image": "assets/board/Buzzwords/crypto.jpg",
+    "status": "published"
+  },
+  {
+    "id": "cyber",
+    "name": "Cyber",
+    "image": "assets/board/Buzzwords/cyber.jpg",
+    "status": "published"
+  },
+  {
+    "id": "decolonial",
+    "name": "Decolonial",
+    "image": "assets/board/Buzzwords/decolonial.jpg",
+    "status": "published"
+  },
+  {
+    "id": "e-governance",
+    "name": "E-Governance",
+    "image": "assets/board/Buzzwords/e-governance.jpg",
+    "status": "published"
+  },
+  {
+    "id": "feminist",
+    "name": "Feminist",
+    "image": "assets/board/Buzzwords/feminist.jpg",
+    "status": "published"
+  },
+  {
+    "id": "inclusive",
+    "name": "Inclusive",
+    "image": "assets/board/Buzzwords/inclusive.jpg",
+    "status": "published"
+  },
+  {
+    "id": "net-zero",
+    "name": "Net Zero",
+    "image": "assets/board/Buzzwords/net-zero.jpg",
+    "status": "published"
+  },
+  {
+    "id": "open-source",
+    "name": "Open Source",
+    "image": "assets/board/Buzzwords/open-source.jpg",
+    "status": "published"
+  },
+  {
+    "id": "participatory",
+    "name": "Participatory",
+    "image": "assets/board/Buzzwords/participatory.jpg",
+    "status": "published"
+  },
+  {
+    "id": "post-carbon",
+    "name": "Post-Carbon",
+    "image": "assets/board/Buzzwords/post-carbon.jpg",
+    "status": "published"
+  },
+  {
+    "id": "post-growth",
+    "name": "Post-Growth",
+    "image": "assets/board/Buzzwords/post-growth.jpg",
+    "status": "published"
+  },
+  {
+    "id": "posthuman",
+    "name": "Posthuman",
+    "image": "assets/board/Buzzwords/posthuman.jpg",
+    "status": "published"
+  },
+  {
+    "id": "regenerative",
+    "name": "Regenerative",
+    "image": "assets/board/Buzzwords/regenerative.jpg",
+    "status": "published"
+  },
+  {
+    "id": "resilient",
+    "name": "Resilient",
+    "image": "assets/board/Buzzwords/resilient.jpg",
+    "status": "published"
+  },
+  {
+    "id": "sharing",
+    "name": "Sharing",
+    "image": "assets/board/Buzzwords/sharing.jpg",
+    "status": "published"
+  },
+  {
+    "id": "smart",
+    "name": "Smart",
+    "image": "assets/board/Buzzwords/smart.jpg",
+    "status": "published"
+  },
+  {
+    "id": "solarpunk",
+    "name": "Solarpunk",
+    "image": "assets/board/Buzzwords/solarpunk.jpg",
+    "status": "published"
+  },
+  {
+    "id": "solidarity",
+    "name": "Solidarity",
+    "image": "assets/board/Buzzwords/solidarity.jpg",
+    "status": "published"
+  },
+  {
+    "id": "sustainable",
+    "name": "Sustainable",
+    "image": "assets/board/Buzzwords/sustainable.jpg",
+    "status": "published"
+  },
+  {
+    "id": "wellbeing",
+    "name": "Wellbeing",
+    "image": "assets/board/Buzzwords/wellbeing.jpg",
+    "status": "published"
+  },
+  {
+    "id": "imagination-infrastructure",
+    "name": "Imagination Infrastructure",
+    "image": null,
+    "status": "proposed"
+  },
+  {
+    "id": "new-urbanism",
+    "name": "New Urbanism",
+    "image": null,
+    "status": "proposed"
+  },
+  {
+    "id": "development",
+    "name": "Development",
+    "image": null,
+    "status": "proposed"
+  },
+  {
+    "id": "abundance",
+    "name": "Abundance",
+    "image": null,
+    "status": "proposed"
+  },
+  {
+    "id": "wealth",
+    "name": "Wealth",
+    "image": null,
+    "status": "proposed"
+  },
+  {
+    "id": "platform",
+    "name": "Platform",
+    "image": null,
+    "status": "proposed"
+  }
+]

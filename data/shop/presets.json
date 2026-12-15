@@ -1,0 +1,65 @@
+{
+  "_comment": "Starting points for the set builder, one for each struggle. Each is only a list to begin from: the visitor can change every part of it. Buzzwords have two published playing fields each. The cards come from the archive (data/cards/cards.json) and the editions in data/program/sets. Working collections for Rok to review.",
+  "presets": [
+    {
+      "id": "platform-power",
+      "name": "Platform power",
+      "text": "Who owns the platforms we live on, and what could we run together instead. Built around the Stuck on the Platform edition.",
+      "wedges": [
+        { "buzzword": "cyber", "fields": ["digital-passport", "reputation-system"] },
+        { "buzzword": "open-source", "fields": ["copyleft", "p2p-platform"] },
+        { "buzzword": "e-governance", "fields": ["liquid-edemocracy", "something-dao"] },
+        { "buzzword": "collaborative", "fields": ["participatory-budgeting", "skill-sharing"] }
+      ],
+      "cards": [
+        "sotp-c01", "sotp-c02", "sotp-c03", "sotp-c04", "sotp-c05", "sotp-c06", "sotp-c07", "sotp-c08", "sotp-c09", "sotp-c10", "sotp-c11", "sotp-c12", "challenge-08", "challenge-12",
+        "sotp-i01", "sotp-i02", "sotp-i03", "sotp-i04", "sotp-i05", "sotp-i06", "sotp-i07", "sotp-i08", "sotp-i09", "sotp-i10", "sotp-i11", "sotp-i12", "intervention-16", "intervention-18"
+      ]
+    },
+    {
+      "id": "care-and-work",
+      "name": "Care and work",
+      "text": "Unpaid care, tiring jobs and who looks after whom. Cards from the base game, the climate edition and the Peerticipatory Worldplay edition.",
+      "wedges": [
+        { "buzzword": "care", "fields": ["unpaid-care-work", "wellbeing-budget"] },
+        { "buzzword": "feminist", "fields": ["feminist-economics", "housing-coop"] },
+        { "buzzword": "solidarity", "fields": ["ubs", "time-bank"] },
+        { "buzzword": "wellbeing", "fields": ["happiness", "beyond-gdp"] }
+      ],
+      "cards": [
+        "challenge-03", "challenge-04", "challenge-22", "challenge-24", "act-n19", "act-n20", "sotp-c09", "act-n01", "act-n03", "act-c13", "act-c23", "ra-c01", "ra-c08", "act-c08",
+        "pw-i06", "ra-i11", "ra-i08", "act-n02", "act-i13", "act-i01", "act-i16", "intervention-25", "act-i43", "act-i10", "ra-i06", "ra-i03", "act-n23", "pw-i04", "intervention-08"
+      ]
+    },
+    {
+      "id": "climate-and-abundance",
+      "name": "Climate and abundance",
+      "text": "A fair way through the climate crisis: what we use, what we share and who pays. Cards from the climate and the abundance editions.",
+      "wedges": [
+        { "buzzword": "net-zero", "fields": ["net-zero-arena", "geoengineering"] },
+        { "buzzword": "post-carbon", "fields": ["carbon-credits", "ecovillage"] },
+        { "buzzword": "regenerative", "fields": ["doughnut", "ecosystem-services"] },
+        { "buzzword": "circular", "fields": ["zero-waste", "fairphone"] }
+      ],
+      "cards": [
+        "challenge-02", "challenge-09", "challenge-14", "act-c12", "act-c13", "act-n03", "act-c01", "act-c06", "ra-c07", "ra-c11", "ra-c12", "ra-c10", "challenge-08", "act-c08",
+        "intervention-12", "intervention-15", "intervention-17", "intervention-20", "act-i07", "act-i10", "act-i20", "act-i43", "act-n04", "act-n23", "ra-i09", "ra-i10", "act-i40", "act-i06"
+      ]
+    },
+    {
+      "id": "commons-and-money",
+      "name": "Commons and money",
+      "text": "Who controls money, land and shared wealth, and how a commons can pay for itself. Cards from the base game, the Commons to NFTs edition and the abundance edition.",
+      "wedges": [
+        { "buzzword": "crypto", "fields": ["de-fi", "network-state"] },
+        { "buzzword": "cooperative", "fields": ["platform-coop", "housing-coop"] },
+        { "buzzword": "solidarity", "fields": ["community-currency", "cwb"] },
+        { "buzzword": "collaborative", "fields": ["co-ownership", "something-dao"] }
+      ],
+      "cards": [
+        "challenge-18", "challenge-20", "challenge-21", "challenge-15", "challenge-07", "challenge-27", "ra-c01", "ra-c02", "ra-c04", "ra-c05", "ra-c08", "ra-c10", "sotp-c11", "act-c05",
+        "intervention-04", "intervention-19", "intervention-22", "intervention-24", "intervention-25", "ra-i02", "ra-i03", "ra-i04", "ra-i05", "ra-i06", "act-n24", "pw-i05", "pw-i09", "ra-i11"
+      ]
+    }
+  ]
+}

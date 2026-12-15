@@ -1,0 +1,981 @@
+{
+  "_comment": "SIMULATED figures for the governance prototype (Commons pool and open patronage). Nothing here is real money, real votes or real people. The artists are made up and the pictures are existing works used as stand-ins. In `patronage`, `raised` is what supporters have given so far (not the recipient's part), and `ask` is the rate: the artist's rate for a commission, the fund's ask for a branch card. A card with no `ask` is one to adopt. `claim` is a share of each gift that an artist or initiative has agreed to (0 to 50%). `treasury`: total = promised + free, and promised is the cost of the proposals marked decided. `themes` are candidate themes for later sessions: each names two teams and one hot topic. The first team named is the status quo team, which argues for change that leaves things much as they are, plays the challenges and opens. The second is the transformation team, which argues for radical, transformative change and plays the interventions. Curators can take one as it is or twist it. A theme that has been played moves to `played_themes`. The example cycle, the candidates and the proposals are examples of what the page will show.",
+  "treasury": {
+    "total": 4680,
+    "promised": 1580,
+    "free": 3100,
+    "slice_percent": 30
+  },
+  "budgets": {
+    "voice": 25
+  },
+  "cycle": {
+    "current": "contributions",
+    "month": "December",
+    "open_now": [
+      { "id": "nominate", "label": "Nominate a player, a researcher or an artist", "closes": "Closes on 14 December", "to": "who-plays" },
+      { "id": "theme", "label": "Back a theme for a later session", "closes": "Open all month", "to": "next-session" },
+      { "id": "card", "label": "Submit a card for the theme", "closes": "Closes on 14 December", "to": "/make/card" },
+      { "id": "prompt", "label": "Back the proposal that pays the artwork for the community's prompt", "closes": "Votes run from 15 to 21 December", "to": "proposals" }
+    ]
+  },
+  "candidates_note": "These are made-up examples of how a nomination moves along. They are not real people and nobody has been asked.",
+  "candidates": [
+    { "id": "example-1", "name": "Mira Tolland", "tags": ["game design", "social forms"], "status": "ballot" },
+    { "id": "example-2", "name": "Tomas Reyes", "tags": ["political theory", "writing"], "status": "ballot" },
+    { "id": "example-3", "name": "Ife Okoro", "tags": ["arts", "climate"], "status": "yes" },
+    { "id": "example-4", "name": "Lena Hartmann", "tags": ["political economy", "organising"], "status": "yes" },
+    { "id": "example-5", "name": "Dara Novak", "tags": ["radical imagination", "writing"], "status": "asked" },
+    { "id": "example-6", "name": "Sven Lindqvist", "tags": ["research", "institutions"], "status": "asked" },
+    { "id": "example-7", "name": "Noor Haddad", "tags": ["commons", "regenerative economies"], "status": "nominated" },
+    { "id": "example-8", "name": "Pia Castellanos", "tags": ["theory", "art worlds"], "status": "nominated" },
+    { "id": "example-9", "name": "Jonas Weiss", "tags": ["curation", "internet culture"], "status": "chosen" }
+  ],
+  "played_themes": [
+    { "id": "theme-abundance", "title": "Liberal Abundance vs. Radical Abundance", "played": "1 November 2026" }
+  ],
+  "themes": [
+    {
+      "id": "theme-capitalism-commonism",
+      "title": "Capitalism vs. Commonism",
+      "teams": ["Capitalism", "Commonism"],
+      "topic": "Property",
+      "description": "Should what everyone depends on be owned privately or held in common?",
+      "votes": 52
+    },
+    {
+      "id": "theme-green-degrowth",
+      "title": "Green Growth vs. Degrowth",
+      "teams": ["Green Growth", "Degrowth"],
+      "topic": "Ecology",
+      "description": "Can an economy turn green and still keep growing?",
+      "votes": 64
+    },
+    {
+      "id": "theme-crypto-libertarians",
+      "title": "Crypto Libertarians vs. Crypto Commonists",
+      "teams": ["Crypto Libertarians", "Crypto Commonists"],
+      "topic": "Crypto",
+      "description": "Is a ledger a market to play in, or an institution to share?",
+      "votes": 41
+    },
+    {
+      "id": "theme-vectoralists-hackers",
+      "title": "Vectoralists vs. Hackers",
+      "teams": ["Vectoralists", "Hackers"],
+      "topic": "Class and data",
+      "description": "Who owns the data, the code and the channels that production now runs on?",
+      "votes": 47
+    },
+    {
+      "id": "theme-gig-coops",
+      "title": "Gig Platforms vs. Platform Co-ops",
+      "teams": ["Gig Platforms", "Platform Co-ops"],
+      "topic": "Labour",
+      "description": "Should the people doing the work own the app?",
+      "votes": 44
+    },
+    {
+      "id": "theme-care",
+      "title": "Care Market vs. Care Commons",
+      "teams": ["Care Market", "Care Commons"],
+      "topic": "Feminism",
+      "description": "Who does the work that keeps life going, and who gets paid for it?",
+      "votes": 55
+    },
+    {
+      "id": "theme-nature-rights",
+      "title": "Natural Capital vs. Rights of Nature",
+      "teams": ["Natural Capital", "Rights of Nature"],
+      "topic": "Multispecies",
+      "description": "Is a river a legal person, or an asset on a balance sheet?",
+      "votes": 49
+    },
+    {
+      "id": "theme-ai",
+      "title": "AI Enclosure vs. AI Commons",
+      "teams": ["AI Enclosure", "AI Commons"],
+      "topic": "Technology",
+      "description": "Who owns the models trained on everyone's writing and art?",
+      "votes": 61
+    },
+    {
+      "id": "theme-reparations",
+      "title": "Climate Aid vs. Climate Reparations",
+      "teams": ["Climate Aid", "Climate Reparations"],
+      "topic": "Decoloniality",
+      "description": "Is climate money from rich countries a gift, or a debt?",
+      "votes": 37
+    },
+    {
+      "id": "theme-creative-city",
+      "title": "Creative City vs. Cultural Commons",
+      "teams": ["Creative City", "Cultural Commons"],
+      "topic": "Art and society",
+      "description": "Who benefits when art makes a neighbourhood desirable?",
+      "votes": 33
+    },
+    {
+      "id": "theme-open-knowledge",
+      "title": "Paywalled Knowledge vs. Open Knowledge",
+      "teams": ["Paywalled Knowledge", "Open Knowledge"],
+      "topic": "Open source",
+      "description": "Who pays for what we know, and who gets to read and reuse it?",
+      "votes": 38
+    }
+  ],
+  "proposals": [
+    {
+      "id": "prop-subtitles-es",
+      "title": "Subtitles and a Spanish transcript for the Radical vs. Liberal Abundance recording",
+      "description": "English captions, a Spanish transcript and Spanish subtitles for the recording of the 1 November session, each checked by a person.",
+      "status": "open",
+      "cost": 420,
+      "breakdown": [
+        { "label": "English captions and review", "amount": 150 },
+        { "label": "Spanish transcript", "amount": 180 },
+        { "label": "Spanish subtitles", "amount": 90 }
+      ],
+      "who": "Proposed by the documentation group",
+      "returns": "The captions, transcript and subtitles go into the archive under the commons license.",
+      "deadline": "Vote closes on 21 December",
+      "backers": 9
+    },
+    {
+      "id": "prop-mandarin",
+      "title": "Mandarin interface and core deck, for the Taipei event",
+      "description": "The interface and the core deck in Traditional Chinese, ready for the event on 11 December.",
+      "status": "decided",
+      "cost": 1100,
+      "breakdown": [
+        { "label": "Interface translation and review", "amount": 500 },
+        { "label": "Core deck translation and review", "amount": 450 },
+        { "label": "Ten printed proof sets", "amount": 150 }
+      ],
+      "who": "Proposed by the translators' group",
+      "returns": "Both translations are published in the commons, free to print.",
+      "deadline": "Decided. Paid as the work is delivered",
+      "backers": 14
+    },
+    {
+      "id": "prop-slovenian",
+      "title": "A Slovenian translation of the core deck",
+      "description": "All the cards of the core deck in Slovenian, with a second person reading them through.",
+      "status": "decided",
+      "cost": 480,
+      "breakdown": [
+        { "label": "Translation", "amount": 360 },
+        { "label": "Second reading", "amount": 120 }
+      ],
+      "who": "Proposed by a translator from the community",
+      "returns": "The Slovenian deck is published in the commons, free to print.",
+      "deadline": "Decided. Paid as the work is delivered",
+      "backers": 8
+    },
+    {
+      "id": "prop-green-party",
+      "title": "Printed sets and a facilitator for a local green party",
+      "description": "A branch initiative of Radical Abundance: a workshop for a local green party working on its programme, with sets they keep.",
+      "status": "open",
+      "cost": 540,
+      "breakdown": [
+        { "label": "Twenty printed card sets", "amount": 180 },
+        { "label": "A facilitator for one workshop", "amount": 240 },
+        { "label": "Venue and travel", "amount": 120 }
+      ],
+      "who": "Proposed by the stewards of the Radical Abundance branch",
+      "returns": "The workshop is documented in the archive and what the group makes is shared under the license.",
+      "deadline": "Vote closes on 21 December",
+      "backers": 6
+    },
+    {
+      "id": "prop-opening-fees",
+      "title": "Fees for the opening session",
+      "description": "A facilitator, three commentators, a researcher and an artist, for one official session. Players' fees, captioning and hosting are not in this figure.",
+      "status": "open",
+      "cost": 1350,
+      "breakdown": [
+        { "label": "Facilitator", "amount": 240 },
+        { "label": "Three commentators, 150 each", "amount": 450 },
+        { "label": "Researcher", "amount": 300 },
+        { "label": "Artist", "amount": 360 }
+      ],
+      "who": "Proposed by the curators",
+      "returns": "The session is documented in the archive, with the consent of the players and others involved.",
+      "deadline": "Vote closes on 21 December",
+      "backers": 14
+    },
+    {
+      "id": "prop-prompt-artwork",
+      "title": "The artwork for the prompt the community picks",
+      "description": "Pays the artist once the community has chosen the prompt. This is the artist's line in the session fees, voted on its own so the artist can start early.",
+      "status": "open",
+      "cost": 360,
+      "breakdown": [
+        { "label": "One artist, one artwork, print-ready", "amount": 360 }
+      ],
+      "who": "Proposed by the curators",
+      "returns": "The card and its artwork are released to everyone under the license.",
+      "deadline": "Vote closes on 21 December",
+      "backers": 11
+    },
+    {
+      "id": "prop-seed-school",
+      "title": "A seed fund for a school or youth group to build its own edition",
+      "description": "A small start for a group that wants an edition around its own struggles and words.",
+      "status": "open",
+      "cost": 750,
+      "breakdown": [
+        { "label": "Facilitation for three workshops", "amount": 300 },
+        { "label": "Printed sets and materials", "amount": 250 },
+        { "label": "Documentation", "amount": 200 }
+      ],
+      "who": "Proposed by a teacher in the community",
+      "returns": "The edition is shared under the license and documented, so other groups can start from it.",
+      "deadline": "Vote closes on 21 December",
+      "backers": 5
+    }
+  ],
+  "fundedLastMonth": [
+    {
+      "id": "last-docs-moderation",
+      "title": "Documentation and moderation cycle",
+      "amount": 210,
+      "outcome": "Session notes were edited, tagged and published with updated metadata.",
+      "to": "/sessions"
+    },
+    {
+      "id": "last-artwork-prototype",
+      "title": "Prototype artwork commission",
+      "amount": 520,
+      "outcome": "A pilot set of three cards was delivered to replace placeholder pictures."
+    },
+    {
+      "id": "last-platform-sprint",
+      "title": "Platform maintenance sprint",
+      "amount": 300,
+      "outcome": "Hosting upgrades and bug fixes shipped."
+    },
+    {
+      "id": "last-captioning",
+      "title": "Captioning for a recorded session",
+      "amount": 120,
+      "outcome": "Captions and transcript cleanup covered one recorded session.",
+      "to": "/sessions"
+    }
+  ],
+  "patronage": [
+    {
+      "id": "pat-atmospheric-relay",
+      "title": "Kites Over the Estuary",
+      "image": "cards/Open Patronage Gallery/showcase/balloon-mapping.jpg",
+      "focus": [50, 40],
+      "artist": {
+        "handle": "Muse Fablab",
+        "place": "Italy",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Grassroot Balloon Mapping",
+        "creator": "Muse Fablab",
+        "year": 2013,
+        "licence": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Grassroot_Balloon_Mapping_(10135019235).jpg"
+      },
+      "ask": 360,
+      "ask_note": "Two weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 270,
+      "supporters": 14,
+      "days_left": 41,
+      "type": "wildcard",
+      "text": "Volunteers fly kites that carry cheap air-quality sensors over the estuary. Their readings go public, and the factory's own figures are suddenly in dispute.",
+      "prompt": {
+        "by": "A researcher",
+        "kind": "researcher",
+        "label": "Commissioned for the opening session"
+      },
+      "effect": {
+        "mechanic": "leak",
+        "name": "Leak",
+        "params": { "target": "drawing" },
+        "text": "Once, the team that drew this card looks at one opponent's hand.",
+        "why": "The sensor readings make public what was meant to stay hidden."
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-climate-shock-window",
+      "title": "One Day's Warning",
+      "image": "cards/Open Patronage Gallery/showcase/flood-team.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Pnlarbi",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "NASA Space Apps flood prediction team, Kumasi",
+        "creator": "Pnlarbi",
+        "year": null,
+        "licence": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NASA_Space_Apps_Flood_Prediction_Team.png"
+      },
+      "ask": 300,
+      "ask_note": "Two weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 113,
+      "supporters": 6,
+      "days_left": 52,
+      "type": "wildcard",
+      "text": "A flood warning comes only a day ahead. Every actor has to improvise a response while the forecasts keep changing.",
+      "prompt": {
+        "by": "A community member",
+        "kind": "community",
+        "label": "Open call for the opening session"
+      },
+      "effect": {
+        "mechanic": "time-squeeze",
+        "name": "Time Squeeze",
+        "params": { "target": "both", "seconds": 20, "rounds": 2 },
+        "text": "For the next 2 rounds, both teams lose 20 seconds from the storytelling timer on every move.",
+        "why": "A day is not enough time to prepare a story."
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-cooperative-threshold",
+      "title": "Cooperative Threshold",
+      "image": "cards/Open Patronage Gallery/showcase/solarpunk-community-center.jpg",
+      "focus": [50, 45],
+      "artist": {
+        "handle": "The.lemonaut.ukr",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "kind": "artwork",
+        "title": "Solarpunk community center",
+        "creator": "The.lemonaut.ukr",
+        "year": 2024,
+        "licence": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Solarpunk_community_center.png"
+      },
+      "ask": 240,
+      "ask_note": "A week of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 306,
+      "supporters": 18,
+      "days_left": 9,
+      "type": "intervention",
+      "text": "Workers and neighbours start cooperatives and community centres, until owning together is an ordinary way to make a living.",
+      "prompt": {
+        "by": "The curators of a session",
+        "kind": "curator",
+        "label": "Curators' commission"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-crisis-rehearsal",
+      "title": "Crisis Rehearsal",
+      "image": "cards/Open Patronage Gallery/showcase/theatre-oppressed.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Jonathan McIntosh",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Theatre of the Oppressed workshop, New York",
+        "creator": "Jonathan McIntosh (Thehero)",
+        "year": 2008,
+        "licence": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Theatre_of_the_Oppressed1.jpg"
+      },
+      "ask": 420,
+      "ask_note": "Three weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 79,
+      "supporters": 4,
+      "days_left": 58,
+      "type": "wildcard",
+      "text": "A crisis drill is staged in public. People act out the emergency and swap roles until the weak points in the plan show.",
+      "prompt": {
+        "by": "An audience member",
+        "kind": "event",
+        "label": "Submitted at a session"
+      },
+      "effect": {
+        "mechanic": "pass-the-mic",
+        "name": "Pass the Mic",
+        "params": { "target": "both", "rounds": 2 },
+        "text": "For the next 2 rounds, each move of both teams must be told by a player who did not tell the previous one.",
+        "why": "In the drill everyone takes a turn in every role."
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-extractive-lock-in",
+      "title": "Extractive Lock-in",
+      "image": "cards/Open Patronage Gallery/showcase/garzweiler.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Arne Müseler",
+        "place": "Germany",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Garzweiler surface mine, bucket-wheel excavator",
+        "creator": "Arne Müseler",
+        "year": 2019,
+        "licence": "CC BY-SA 3.0 DE",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Garzweiler_surface_mine_Bucket-wheel_excavator_2019_1.jpg"
+      },
+      "ask": 300,
+      "ask_note": "Two weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 131,
+      "supporters": 7,
+      "days_left": 47,
+      "type": "challenge",
+      "text": "Mines, pipelines and power plants that are already paid for keep the politics that protects them in place.",
+      "prompt": {
+        "by": "A researcher",
+        "kind": "researcher",
+        "label": "Commissioned for the opening session"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-growth-dependency",
+      "title": "Growth Dependency",
+      "image": "cards/Open Patronage Gallery/showcase/hamster-wheel.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Rlicul",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Hamster standing in exercise wheel",
+        "creator": "Rlicul",
+        "year": 2008,
+        "licence": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hamster_standing_in_exercise_wheel.jpg"
+      },
+      "ask": 280,
+      "ask_note": "Two weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 273,
+      "supporters": 13,
+      "days_left": 22,
+      "type": "challenge",
+      "text": "Budgets, pensions and jobs all depend on growth, so every institution keeps running faster just to stay where it is.",
+      "prompt": {
+        "by": "A community member",
+        "kind": "community",
+        "label": "Open call for the opening session"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-meshwork-remedies",
+      "title": "Street Medics",
+      "image": "cards/Open Patronage Gallery/showcase/street-medics.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Thomon",
+        "place": "France",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Street medics, Paris",
+        "creator": "Thomon",
+        "year": 2019,
+        "licence": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Street_medics_Paris.jpg"
+      },
+      "ask": 480,
+      "ask_note": "Three weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 120,
+      "supporters": 5,
+      "days_left": 55,
+      "type": "intervention",
+      "text": "Neighbourhood medics train each other, share what works, and keep their notes open for anyone to copy.",
+      "prompt": {
+        "by": "An audience member",
+        "kind": "event",
+        "label": "Submitted at a session"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-mutual-aid-infrastructures",
+      "title": "Mutual Aid Infrastructures",
+      "image": "cards/Open Patronage Gallery/showcase/mutual-aid-hive.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "N.O. Bonzo",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "kind": "artwork",
+        "title": "All We Have Is Each Other: Mutual Aid",
+        "creator": "N.O. Bonzo",
+        "year": 2021,
+        "licence": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:All_We_Have_is_Each_Other_-_Mutual_Aid.png"
+      },
+      "raised": 202,
+      "supporters": 11,
+      "type": "intervention",
+      "text": "Neighbours set up food, care and transport networks that run outside the market.",
+      "prompt": {
+        "by": "A community member",
+        "kind": "community",
+        "label": "Open call for the opening session"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-narrative-breakdown",
+      "title": "Narrative Breakdown",
+      "image": "cards/Open Patronage Gallery/showcase/newspaper-kiosk.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "athenswalk",
+        "place": "Greece",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Athens newspaper kiosk",
+        "creator": "athenswalk",
+        "year": 2014,
+        "licence": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Athens_newspaper_kiosk.jpg"
+      },
+      "raised": 45,
+      "supporters": 3,
+      "type": "challenge",
+      "text": "Every group reads a different set of headlines, so there is no shared account of what is happening to act on.",
+      "prompt": {
+        "by": "The curators of a session",
+        "kind": "curator",
+        "label": "Curators' commission"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-platform-capture",
+      "title": "Platform Capture",
+      "image": "cards/Open Patronage Gallery/showcase/google-datacenter.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Tony Webster",
+        "place": "United States",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Google data center, The Dalles, Oregon",
+        "creator": "Tony Webster",
+        "year": 2015,
+        "licence": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Google_Datacenter_-_The_Dalles,_Oregon_(17832143871).jpg"
+      },
+      "ask": 320,
+      "ask_note": "Two weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 320,
+      "supporters": 21,
+      "days_left": 14,
+      "type": "challenge",
+      "text": "Digital infrastructure that could serve the commons is bought up and gated by a few platform companies.",
+      "prompt": {
+        "by": "The Game Commons pool",
+        "kind": "commissioned",
+        "label": "Commissioned prompt"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-post-growth-signal",
+      "title": "Post-Growth Compass",
+      "image": "cards/Open Patronage Gallery/showcase/doughnut.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Kate Raworth",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "kind": "artwork",
+        "title": "Doughnut of social and planetary boundaries",
+        "creator": "Kate Raworth / DoughnutEconomics",
+        "year": 2017,
+        "licence": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Doughnut_(economic_model).jpg"
+      },
+      "ask": 240,
+      "ask_note": "A week of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 120,
+      "supporters": 7,
+      "days_left": 38,
+      "type": "intervention",
+      "text": "A city replaces its GDP figure with a compass: a social floor that everyone stands on and an ecological ceiling that nobody breaks.",
+      "prompt": {
+        "by": "A community member",
+        "kind": "community",
+        "label": "Open call for the opening session"
+      },
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-parallel-commons-infrastructure",
+      "title": "Parallel Commons Infrastructure",
+      "type": "intervention",
+      "for_card": "intervention-19",
+      "for_card_title": "Parallel Commons Infrastructure",
+      "text": "A structure parallel to or a parasite of the economy/governance that people can opt into and that activates with a sufficient number of participants.",
+      "prompt": {
+        "by": "Pekko Koskinen",
+        "kind": "community",
+        "label": "Player submission, From Commons to NFTs Edition"
+      },
+      "commissioned_by": "Rok Kranjc, to replace the placeholder AI artwork",
+      "note": "A human-made artwork to replace the placeholder. If funded it joins the card as a rendition, and the version with the most upvotes is the one shown by default. The patronage itself works like the card: people opt in, and it activates once enough of them have.",
+      "image": "cards/Open Patronage Gallery/showcase/mycelium.jpg",
+      "focus": [50, 45],
+      "artist": {
+        "handle": "FungiFriendly",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "The root-like mycelium of a fungus",
+        "creator": "FungiFriendly",
+        "year": 2022,
+        "licence": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_root-like_Mycelium_of_a_fungus.jpg"
+      },
+      "ask": 360,
+      "ask_note": "Two weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 158,
+      "supporters": 9,
+      "days_left": 44,
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-platform-outage",
+      "title": "Platform Outage",
+      "type": "wildcard",
+      "text": "The platform everyone coordinates through goes dark for a week. Whoever is leading must explain what held up and what fell apart.",
+      "prompt": {
+        "by": "@demo.submitter.8",
+        "kind": "community",
+        "label": "Open call for the opening session"
+      },
+      "effect": {
+        "mechanic": "event-thread",
+        "name": "Event Thread",
+        "params": { "target": "both", "variant": "card", "moves": 2 },
+        "text": "The platform goes dark. Nothing else changes, but for the next 2 moves every story has to say what held up and what fell apart.",
+        "why": "The narrative does the work, as the card asks, and the rules stay as they are."
+      },
+      "image": "cards/Open Patronage Gallery/showcase/server-room.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Johan Fredriksson",
+        "place": "Sweden",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "PDC server room, Royal Institute of Technology, Stockholm",
+        "creator": "Johan Fredriksson (Esquilo)",
+        "year": 2010,
+        "licence": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg"
+      },
+      "ask": 300,
+      "ask_note": "Two weeks of studio time for the artwork, with credit and a print-ready file.",
+      "raised": 56,
+      "supporters": 4,
+      "days_left": 57,
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-invisible-ledger",
+      "title": "Invisible Ledger",
+      "type": "challenge",
+      "text": "What cannot be priced does not appear in the ledger, so it does not appear in the argument either.",
+      "prompt": {
+        "by": "A researcher",
+        "kind": "commissioned",
+        "label": "Researcher commissioned from the Game Commons pool for the opening session"
+      },
+      "commissioned_by": "the Game Commons pool",
+      "image": "cards/Open Patronage Gallery/showcase/ledger.jpg",
+      "focus": [50, 25],
+      "artist": {
+        "handle": "William Samuel Clark",
+        "place": "United States",
+        "bio": ""
+      },
+      "showcase": {
+        "kind": "document",
+        "title": "Millinery Book Ledger, page 105",
+        "creator": "William Samuel Clark",
+        "year": 1899,
+        "licence": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Millinery_Book_Ledger_-_DPLA_-_4e890e62dfe17d454d20da31c89554c8_(page_105).jpg"
+      },
+      "raised": 124,
+      "supporters": 7,
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-care-strike-fund",
+      "title": "Care Strike Fund",
+      "type": "intervention",
+      "text": "Pool money so carers can stop work together for a day without losing a day's pay.",
+      "prompt": {
+        "by": "Curators' commission",
+        "kind": "curator",
+        "label": "Commissioned by the curators for a session"
+      },
+      "commissioned_by": "the curators of a session",
+      "image": "cards/Open Patronage Gallery/showcase/nurses-strike.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Infrogmation",
+        "place": "United States",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Nurses on strike outside University Medical Center, New Orleans, May Day",
+        "creator": "Infrogmation",
+        "year": 2025,
+        "licence": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nurses_on_Strike_ouside_University_Medical_Center_New_Orleans_May_Day_2025_-_1.jpg"
+      },
+      "claim": 0.2,
+      "claim_note": "The photographer has agreed that 20% of each gift goes to a strike fund of the people in the picture.",
+      "raised": 68,
+      "supporters": 5,
+      "artwork": {
+        "kind": "human"
+      }
+    },
+    {
+      "id": "pat-technocratic-consultation",
+      "title": "Technocratic Consultation",
+      "type": "challenge",
+      "edition": "Radical vs. Liberal Abundance Edition, Games Transformed 2026",
+      "text": "Citizen participation is reduced to technocratic consultation, with no power to make decisions or ensure they are carried out.",
+      "prompt": {
+        "by": "Proposed for the edition",
+        "kind": "book",
+        "label": "Radical Abundance (Pluto Press, 2025)",
+        "note": "A proposal from the book. The Abundance team (Keir Milburn and Bertie Russell) is asked to confirm or change it.",
+        "quote": "Nor is it about the pretensions of ‘participation’ that are sometimes entertained by the bourgeois system, such as citizen assemblies, which often amount to little more than technocratic consultation exercises.",
+        "location": "Inspired by this passage in Radical Abundance, p. 51"
+      },
+      "branch_fund": "radical-abundance",
+      "image": "cards/Open Patronage Gallery/showcase/ra-technocratic-consultation.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "U.S. Army Corps of Engineers",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Mississippi River Commission public hearing, Alton, Illinois",
+        "creator": "U.S. Army Corps of Engineers",
+        "year": 2016,
+        "licence": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mississippi_River_Commission_Public_Hearing_(29238169412).jpg"
+      },
+      "ask": 270,
+      "ask_note": "What the Radical Abundance fund needs for initiatives that use this card.",
+      "raised": 150,
+      "supporters": 6,
+      "days_left": 40,
+      "artwork": {
+        "kind": "human"
+      },
+      "edition_id": "radical-liberal-abundance-2026-11-01"
+    },
+    {
+      "id": "pat-asset-manager-rule",
+      "title": "Asset Manager Rule",
+      "type": "challenge",
+      "edition": "Radical vs. Liberal Abundance Edition, Games Transformed 2026",
+      "text": "Asset managers govern water, energy, transport, farmland, and care without democratic accountability.",
+      "prompt": {
+        "by": "Proposed for the edition",
+        "kind": "book",
+        "label": "Radical Abundance (Pluto Press, 2025)",
+        "note": "A proposal from the book. The Abundance team (Keir Milburn and Bertie Russell) is asked to confirm or change it.",
+        "quote": "As they gain control over infrastructure, asset managers ‘increasingly take on the role of quasi-governments’ while escaping the scrutiny democratic governments at least nominally receive.",
+        "location": "Inspired by this passage in Radical Abundance, p. 97"
+      },
+      "branch_fund": "radical-abundance",
+      "image": "cards/Open Patronage Gallery/showcase/ra-asset-manager-rule.jpg",
+      "focus": [22, 50],
+      "artist": {
+        "handle": "Jim.henderson; perspective correction by Dontworry",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "BlackRock headquarters entrance, New York",
+        "creator": "Jim.henderson; perspective correction by Dontworry",
+        "year": 2008,
+        "licence": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BlackRock_hq51_jeh.JPG"
+      },
+      "ask": 270,
+      "ask_note": "What the Radical Abundance fund needs for initiatives that use this card.",
+      "raised": 270,
+      "supporters": 11,
+      "days_left": 40,
+      "artwork": {
+        "kind": "human"
+      },
+      "edition_id": "radical-liberal-abundance-2026-11-01"
+    },
+    {
+      "id": "pat-power-to-decide",
+      "title": "Power to Decide",
+      "type": "intervention",
+      "edition": "Radical vs. Liberal Abundance Edition, Games Transformed 2026",
+      "text": "Give residents the power not only to make demands, but to decide, implement, supervise, and enforce collective plans.",
+      "prompt": {
+        "by": "Proposed for the edition",
+        "kind": "book",
+        "label": "Radical Abundance (Pluto Press, 2025)",
+        "note": "A proposal from the book. The Abundance team (Keir Milburn and Bertie Russell) is asked to confirm or change it.",
+        "quote": "The common citizen can participate in a variety of matters, not only in formulating demands and supervision, but more fundamentally in making decisions and ensuring they are carried out.",
+        "location": "Inspired by this passage in Radical Abundance, p. 51"
+      },
+      "branch_fund": "radical-abundance",
+      "image": "cards/Open Patronage Gallery/showcase/ra-power-to-decide.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Adrian Sulc",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Landsgemeinde Glarus 2006",
+        "creator": "Adrian Sulc",
+        "year": 2006,
+        "licence": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg"
+      },
+      "ask": 270,
+      "ask_note": "What the Radical Abundance fund needs for initiatives that use this card.",
+      "raised": 60,
+      "supporters": 3,
+      "days_left": 40,
+      "artwork": {
+        "kind": "human"
+      },
+      "edition_id": "radical-liberal-abundance-2026-11-01"
+    },
+    {
+      "id": "pat-common-ownership-of-infrastructure",
+      "title": "Common Ownership of Infrastructure",
+      "type": "intervention",
+      "edition": "Radical vs. Liberal Abundance Edition, Games Transformed 2026",
+      "text": "Transfer essential infrastructure from asset managers into democratically accountable public-common ownership.",
+      "prompt": {
+        "by": "Proposed for the edition",
+        "kind": "book",
+        "label": "Radical Abundance (Pluto Press, 2025)",
+        "note": "A proposal from the book. The Abundance team (Keir Milburn and Bertie Russell) is asked to confirm or change it.",
+        "quote": "As they gain control over infrastructure, asset managers increasingly take on the role of quasi-governments.",
+        "location": "Inspired by this passage in Radical Abundance, p. 97"
+      },
+      "branch_fund": "radical-abundance",
+      "image": "cards/Open Patronage Gallery/showcase/ra-common-ownership-of-infrastructure.jpg",
+      "focus": [50, 50],
+      "artist": {
+        "handle": "Romainbehar",
+        "place": "",
+        "bio": ""
+      },
+      "showcase": {
+        "title": "Eau de Paris public drinking-water dispenser",
+        "creator": "Romainbehar",
+        "licence": "CC0 1.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paris_16e_-_All%C3%A9e_Pil%C3%A2tre_de_Rozier_-_Distributeur_Eau_de_Paris.jpg"
+      },
+      "ask": 270,
+      "ask_note": "What the Radical Abundance fund needs for initiatives that use this card.",
+      "raised": 195,
+      "supporters": 8,
+      "days_left": 40,
+      "artwork": {
+        "kind": "human"
+      },
+      "edition_id": "radical-liberal-abundance-2026-11-01"
+    }
+  ],
+  "moderation": {
+    "email": null
+  },
+  "economy": {
+    "currency": "BREAD",
+    "eur_per_bread": 1,
+    "platform_rate": 0.1,
+    "commission": {
+      "artist_share": 0.8
+    },
+    "beyond": {
+      "artist_share": 0.3333333333333333,
+      "max_over_goal": 0.2
+    },
+    "adopt": {
+      "min_claim": 0,
+      "max_claim": 0.5
+    },
+    "branch": {
+      "default_share": 0.45,
+      "min_share": 0.01,
+      "max_share": 0.8,
+      "max_claim": 0.5,
+      "max_combined": 0.8,
+      "max_over_goal": 1
+    },
+    "window_days": 60,
+    "amounts": [
+      5,
+      10,
+      25,
+      50
+    ]
+  }
+}

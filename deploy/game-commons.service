@@ -1,0 +1,28 @@
+# No container runtime? Run the built app directly under systemd.
+# Build once on any machine:  cd platform && npm ci && npm run build
+# Then copy to the server:    platform/build, platform/package.json, data/, assets/cards, assets/board, assets/icons
+# Install:  copy to /etc/systemd/system/, adjust paths and ORIGIN, then
+#           systemctl daemon-reload && systemctl enable --now game-commons
+
+[Unit]
+Description=Game-Changers Game Commons
+After=network-online.target
+
+[Service]
+User=gamecommons
+WorkingDirectory=/opt/game-commons
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Environment=ORIGIN=https://example.org
+Environment=PROTOCOL_HEADER=x-forwarded-proto
+Environment=HOST_HEADER=x-forwarded-host
+Environment=GC_DATA_DIR=/opt/game-commons/data
+Environment=GC_ASSETS_DIR=/opt/game-commons/assets
+Environment=GC_DB_PATH=/var/lib/game-commons/gc.db
+StateDirectory=game-commons
+ExecStart=/usr/bin/node --no-warnings build
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

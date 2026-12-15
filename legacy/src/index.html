@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game-Changers Game Commons Online Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand sidebar-brand">
+        <img class="brand-logo" src="../assets/board/Board%20Templates/Board-template-3-Wedges.png" alt="Game-Changers Game Commons Online Platform logo" />
+        <div class="platform-title">
+          <span class="platform-main">Game-Changers</span>
+          <span class="platform-sub">Game Commons Online Platform</span>
+        </div>
+      </div>
+      <nav class="nav sidebar-nav" aria-label="Primary">
+        <div class="menu-group menu-personal">
+          <button class="nav-button active" data-section="dashboard">Commons Dashboard</button>
+          <button class="nav-button" data-section="private">User Gallery</button>
+        </div>
+
+        <div class="menu-group menu-libraries">
+          <button class="nav-button" data-section="card-gallery">Card Gallery</button>
+          <button class="nav-button" data-section="discursive-battleground">Discursive Battlegrounds</button>
+          <button class="nav-button" data-section="edition-gallery">Edition Gallery</button>
+        </div>
+
+        <div class="menu-group menu-builders">
+          <button class="nav-button" data-section="maker">Card Maker</button>
+          <button class="nav-button" data-section="deck">Deck Builder</button>
+          <button class="nav-button" data-section="board">Board Builder</button>
+          <button class="nav-button" data-section="edition">Edition Builder</button>
+          <button class="nav-button" data-section="simulator">Tabletop Simulator</button>
+          <div class="sidebar-spacer" aria-hidden="true"></div>
+        </div>
+
+        <div class="menu-group menu-governance">
+          <button class="nav-button" data-section="dao">Game-Changers DAO</button>
+          <button class="nav-button" data-section="open-patronage">Open Patronage Gallery</button>
+        </div>
+      </nav>
+      <div class="sidebar-meta sidebar-footer">
+        <div class="license-text">Governed by the Game Commons Peer Production License</div>
+        <div class="prototype-text muted">Local-first prototype v0.1</div>
+        <div class="sidebar-legal">This site is an artistic work within the Web Residencies program by Akademie Schloss Solitude. © 2026. Akademie Schloss Solitude – Stiftung des öffentlichen Rechts, Stuttgart and Rok Kranjc.</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="module-intro" aria-live="polite">
+        <h1 id="module-title"></h1>
+        <p id="module-description" class="lede"></p>
+        <p class="dao-disclaimer-note">Note: Support figures and team placements shown here are simulated to illustrate how the DAO interface works.</p>
+      </section>
+
+      <section class="section active" id="section-dashboard">
+        <div class="dashboard-layout">
+          <div class="dashboard-main-column">
+            <article class="panel dashboard-hero">
+              <div class="dashboard-hero-head">
+                <div>
+                  <p class="eyebrow">Front Page</p>
+                  <h2 id="dashboard-hero-title">Next Game Commons Session</h2>
+                </div>
+                <div class="dashboard-hero-badges">
+                  <span class="dashboard-status-pill" id="dashboard-hero-event"></span>
+                  <span class="dashboard-status-pill dashboard-hero-status" id="dashboard-hero-status"></span>
+                </div>
+              </div>
+              <div class="dashboard-hero-meta">
+                <p class="dashboard-theme-line" id="dashboard-hero-theme"></p>
+                <p class="dashboard-countdown" id="dashboard-hero-countdown"></p>
+              </div>
+              <p class="dashboard-hero-description" id="dashboard-hero-description"></p>
+              <div class="dashboard-hero-stats" id="dashboard-hero-stats"></div>
+              <div class="dashboard-hero-actions">
+                <button type="button" class="chip dashboard-nav-link" data-target-section="dao">View DAO voting</button>
+                <button type="button" class="chip dashboard-nav-link" data-target-section="card-gallery">Explore featured cards</button>
+                <button type="button" class="chip dashboard-nav-link" data-target-section="edition-gallery">Browse latest edition</button>
+              </div>
+            </article>
+
+            <article class="panel dashboard-panel">
+              <div class="panel-header">
+                <h3>Upcoming In-Person Events</h3>
+                <p class="muted">Live sessions hosted with partner festivals and public gatherings.</p>
+              </div>
+              <div id="dashboard-events-grid" class="dashboard-event-grid"></div>
+            </article>
+
+            <div class="dashboard-split-row">
+              <article class="panel dashboard-panel">
+                <div class="panel-header">
+                  <h3>Featured Cards This Month</h3>
+                  <p class="muted">Top saved prompts across the shared card gallery.</p>
+                </div>
+                <div id="dashboard-featured-cards" class="dashboard-featured-cards"></div>
+              </article>
+
+              <article class="panel dashboard-panel">
+                <div class="panel-header">
+                  <h3>Latest from the Commons</h3>
+                  <p class="muted">Documentation, profile updates, and fresh archive additions.</p>
+                </div>
+                <div id="dashboard-latest-grid" class="dashboard-latest-grid"></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="section-card-gallery">
+        <div class="card-gallery-tabs" role="tablist" aria-label="Card type filters">
+          <button class="chip card-gallery-tab is-active" data-cg-filter="all">All</button>
+          <button class="chip card-gallery-tab" data-cg-filter="challenge">Challenge</button>
+          <button class="chip card-gallery-tab" data-cg-filter="intervention">Intervention</button>
+          <button class="chip card-gallery-tab" data-cg-filter="wildcard">Wildcard</button>
+        </div>
+
+          <div id="card-gallery-tag-filter" class="filter-row tag-filter-row" role="toolbar" aria-label="Card gallery tag filters"></div>
+
+        <div id="card-gallery-grid" class="card-grid" role="list"></div>
+      </section>
+
+      <section class="section" id="section-discursive-battleground">
+        <div class="panel db-controls-panel">
+          <div class="db-controls-top">
+            <div class="db-mode-switch" role="tablist" aria-label="Discursive browsing mode">
+              <button type="button" class="chip db-mode-toggle is-active" data-db-mode="buzzword">Browse by buzzword</button>
+              <button type="button" class="chip db-mode-toggle" data-db-mode="arena">Browse by transition arena</button>
+            </div>
+            <div class="db-search-wrap">
+              <label for="db-search" class="muted">Search</label>
+              <input id="db-search" type="search" placeholder="Search buzzwords or arenas" />
+            </div>
+          </div>
+          <div class="db-filters-row">
+            <div class="db-filter-group">
+              <label for="db-buzzword-filter" class="muted">Filter buzzword</label>
+              <select id="db-buzzword-filter">
+                <option value="all">All buzzwords</option>
+              </select>
+            </div>
+            <div class="db-filter-group">
+              <label for="db-arena-filter" class="muted">Filter transition arena</label>
+              <select id="db-arena-filter">
+                <option value="all">All transition arenas</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="db-layout">
+          <div id="db-main" class="db-main" aria-live="polite"></div>
+          <aside class="panel db-details" id="db-details" aria-label="Selected profile"></aside>
+        </div>
+      </section>
+
+      <section class="section" id="section-dao">
+        <div class="dao-tabs" role="tablist" aria-label="DAO sections">
+          <button class="chip dao-tab is-active" data-tab="next">Next Session</button>
+          <button class="chip dao-tab" data-tab="players">Player Pool</button>
+          <button class="chip dao-tab" data-tab="commons">Game Commons Pool</button>
+        </div>
+
+        <div class="dao-panels">
+          <div class="dao-panel active" id="dao-panel-next" role="tabpanel">
+            <div class="dao-panel-header">
+              <p class="muted" id="dao-vote-remaining">You have 10 votes to distribute.</p>
+            </div>
+
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Theme Vote</h3>
+                <p class="muted">Propose and vote on themes for the next official online session. Themes can be suggested by curators or the community.</p>
+              </div>
+              <div id="dao-theme-list" class="dao-grid"></div>
+            </div>
+
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Player Vote Summary</h3>
+                <p class="muted">Top-ranked players for the next session, grouped by team assignment.</p>
+              </div>
+              <div id="dao-player-summary" class="dao-summary-grid"></div>
+            </div>
+          </div>
+
+          <div class="dao-panel" id="dao-panel-players" role="tabpanel" aria-hidden="true">
+            <div class="dao-panel-header">
+              <p class="muted" id="dao-player-remaining">You have 10 votes to distribute.</p>
+            </div>
+
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Confirmed Players</h3>
+                <p class="muted">Nominate and support players for the upcoming session.</p>
+              </div>
+              <div id="dao-player-list" class="dao-grid players"></div>
+            </div>
+
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Community Nominations</h3>
+                <p class="muted">Community-nominated players awaiting confirmation before joining the active pool.</p>
+              </div>
+              <div id="dao-pending-list" class="dao-grid players"></div>
+            </div>
+
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Nominate a New Player</h3>
+                <p class="muted">Submit a local nomination for future review.</p>
+              </div>
+              <form id="dao-nomination-form" class="dao-form" novalidate>
+                <div class="form-grid">
+                  <label class="form-field">Name
+                    <input type="text" id="dao-nom-name" required placeholder="Name" />
+                  </label>
+                  <label class="form-field">Suggested team
+                    <select id="dao-nom-team">
+                      <option value="either">Either</option>
+                      <option value="reformist">Reformist</option>
+                      <option value="radical">Radical</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="form-field">Why nominate?
+                  <textarea id="dao-nom-reason" rows="2" placeholder="Short reason"></textarea>
+                </label>
+                <div class="form-actions">
+                  <button type="submit" class="primary">Submit nomination</button>
+                  <p id="dao-nomination-status" class="form-success" role="status"></p>
+                  <p id="dao-nomination-error" class="form-error" role="alert"></p>
+                </div>
+              </form>
+              <div class="dao-nominations">
+                <h4>Pending nominations</h4>
+                <ul id="dao-nomination-list" class="dao-activity"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="dao-panel" id="dao-panel-commons" role="tabpanel" aria-hidden="true">
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Game Commons Pool</h3>
+                <p class="muted">The commons pool supports concrete needs around play sessions, documentation, artworks, translations, and stewardship. Some proposals need to reach a minimum to proceed; others can make use of whatever support comes in this month.</p>
+              </div>
+              <div class="dao-stats" id="dao-treasury-stats"></div>
+              <p class="muted" id="dao-support-remaining">Support credits remaining: 0</p>
+            </div>
+
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Active Funding Items</h3>
+                <p class="muted">Threshold funding and flexible monthly support, with clear monthly logic.</p>
+              </div>
+              <div id="dao-proposal-list" class="dao-grid proposals"></div>
+            </div>
+
+            <div class="panel dao-block">
+              <div class="panel-header">
+                <h3>Funded Last Month</h3>
+                <p class="muted">Recent allocations from the previous cycle.</p>
+              </div>
+              <div id="dao-last-month-list" class="dao-grid compact"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="section-challenge">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Deck</p>
+            <h2>Challenge Gallery</h2>
+          </div>
+        </div>
+        <div class="filter-row tag-filter-row" id="challenge-tag-filter" role="toolbar" aria-label="Challenge tag filters"></div>
+        <div id="challenge-grid" class="card-grid" role="list"></div>
+      </section>
+
+      <section class="section" id="section-intervention">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Deck</p>
+            <h2>Intervention Gallery</h2>
+          </div>
+        </div>
+        <div class="filter-row tag-filter-row" id="intervention-tag-filter" role="toolbar" aria-label="Intervention tag filters"></div>
+        <div id="intervention-grid" class="card-grid" role="list"></div>
+      </section>
+
+      <section class="section" id="section-wildcard">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Deck</p>
+            <h2>Wildcard Gallery</h2>
+          </div>
+        </div>
+        <div class="filter-row tag-filter-row" id="wildcard-tag-filter" role="toolbar" aria-label="Wildcard tag filters"></div>
+        <div id="wildcard-grid" class="card-grid" role="list"></div>
+      </section>
+
+      <section class="section" id="section-private">
+        <div class="filter-row" role="toolbar" aria-label="User gallery filters">
+          <button class="chip filter-button user-gallery-filter is-active" data-filter="all">All</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="challenge">Challenges</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="intervention">Interventions</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="wildcard">Wildcards</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="deck">Decks</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="board">Boards</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="edition">Editions</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="buzzword">Buzzwords</button>
+          <button class="chip filter-button user-gallery-filter" data-filter="transition_arena">Transition Arenas</button>
+        </div>
+        <div id="private-grid" class="card-grid" role="list"></div>
+      </section>
+
+      <section class="section" id="section-edition-gallery">
+        <!-- Removed duplicate internal heading; top module intro covers title/description. -->
+
+        <div class="filter-row" role="toolbar" aria-label="Edition filters">
+          <button class="chip filter-button edition-filter is-active" data-filter="all">All</button>
+          <button class="chip filter-button edition-filter" data-filter="platform">Shared Editions</button>
+          <button class="chip filter-button edition-filter" data-filter="historical">Documented Sessions</button>
+        </div>
+        <p class="muted edition-gallery-helper">Shared editions are reusable builds published to the Game Commons. Documented sessions capture past play events and notes.</p>
+
+        <div class="panel edition-panel">
+          <div class="panel-header">
+            <h3>Add Documented Session</h3>
+            <p class="muted">Archive a played session with a few quick fields. Images are optional.</p>
+          </div>
+          <form id="historical-edition-form" class="historical-form" novalidate>
+            <div class="form-grid">
+              <label class="form-field">Title
+                <input type="text" id="hist-title" required placeholder="Commons Lab Residency" />
+              </label>
+              <label class="form-field">Date
+                <input type="text" id="hist-date" placeholder="2024-06-12" />
+              </label>
+              <label class="form-field">Location / Context
+                <input type="text" id="hist-location" placeholder="Ljubljana, symposium" />
+              </label>
+              <label class="form-field">Board size (wedges)
+                <input type="number" id="hist-board-size" min="2" max="6" placeholder="4" />
+              </label>
+            </div>
+            <label class="form-field">Short description
+              <textarea id="hist-description" rows="3" placeholder="What was played or explored"></textarea>
+            </label>
+            <label class="form-field">Notes
+              <textarea id="hist-notes" rows="3" placeholder="Facilitator notes, highlights"></textarea>
+            </label>
+            <div class="form-grid">
+              <label class="form-field">Board image URL (optional)
+                <input type="text" id="hist-board-image" placeholder="http://..." />
+              </label>
+              <label class="form-field">Event image URL (optional)
+                <input type="text" id="hist-event-image" placeholder="http://..." />
+              </label>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="primary">Save Documented Session</button>
+              <p id="historical-status" class="form-success" role="status"></p>
+              <p id="historical-error" class="form-error" role="alert"></p>
+            </div>
+          </form>
+        </div>
+
+        <div id="edition-gallery-grid" class="card-grid" role="list"></div>
+      </section>
+
+      <section class="section" id="section-maker">
+        <div class="maker-layout">
+          <form id="card-maker-form" class="maker-form" novalidate>
+            <div class="form-group">
+              <label for="card-type">Card type*</label>
+              <select id="card-type" name="cardType" required>
+                <option value="">Select a type</option>
+                <option value="challenge">Challenge</option>
+                <option value="intervention">Intervention</option>
+                <option value="wildcard">Wildcard</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="card-title">Title*</label>
+              <input id="card-title" name="title" type="text" placeholder="Platform Lock-In Spiral" required />
+            </div>
+
+            <div class="form-group">
+              <label for="card-text">Prompt text*</label>
+              <textarea id="card-text" name="text" rows="4" placeholder="Describe the barrier, tactic, or shock." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="card-tags">Tags (comma separated)</label>
+              <input id="card-tags" name="tags" type="text" placeholder="platforms, governance, data" />
+              <p id="card-tag-helper" class="muted card-tag-helper">Pick a card type to see suggested tags from existing cards.</p>
+              <div id="card-selected-tags" class="filter-row tag-filter-row card-maker-tag-row" aria-label="Selected tags"></div>
+              <div id="card-suggested-tags" class="filter-row tag-filter-row card-maker-tag-row" aria-label="Suggested tags"></div>
+              <div class="card-custom-tag-input">
+                <input id="card-custom-tag" type="text" placeholder="Add a custom tag" aria-label="Add a custom tag" />
+                <button id="card-add-tag" type="button" class="ghost">Add tag</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="card-author">Author</label>
+                <input id="card-author" name="author" type="text" placeholder="Your name" />
+              </div>
+              <div class="form-group">
+                <label for="card-source">Source</label>
+                <input id="card-source" name="source" type="text" placeholder="Book, link, or context" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button id="save-card" type="submit" class="primary">Save Card</button>
+              <button id="reset-card" type="reset" class="ghost">Reset</button>
+              <p id="card-maker-error" class="form-error" role="alert"></p>
+              <p id="card-maker-status" class="form-success" role="status"></p>
+              <p id="card-maker-mode" class="muted"></p>
+            </div>
+          </form>
+
+          <div class="maker-preview">
+            <p class="eyebrow">Live preview</p>
+            <div id="preview-card" class="preview-card">
+              <canvas id="preview-canvas" width="600" height="840" aria-label="Card preview"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="section-deck">
+        <div class="deck-layout">
+          <div class="deck-editor" aria-label="Deck editor">
+            <div class="deck-type-tabs" role="tablist">
+              <button class="chip deck-type-button is-active" data-decktype="challenge">Challenge Decks</button>
+              <button class="chip deck-type-button" data-decktype="intervention">Intervention Decks</button>
+              <button class="chip deck-type-button" data-decktype="wildcard">Wildcard Decks</button>
+            </div>
+
+            <div class="form-group">
+              <label for="deck-name">Deck name</label>
+              <input id="deck-name" type="text" placeholder="Edition deck" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="deck-board-size">Board size (wedges)</label>
+                <select id="deck-board-size">
+                  <option value="2">2 wedges</option>
+                  <option value="3">3 wedges</option>
+                  <option value="4">4 wedges</option>
+                  <option value="6">6 wedges</option>
+                </select>
+              </div>
+              <div class="deck-counts">
+                <p id="deck-count-selected" class="muted">Selected: 0</p>
+                <p id="deck-count-required" class="muted">Minimum: 0</p>
+                <p id="deck-valid-status" class="form-error"></p>
+              </div>
+            </div>
+
+            <div class="deck-group">
+              <div class="deck-group-header">
+                <h3>Selected cards</h3>
+              </div>
+              <ul id="deck-selected-list" class="deck-card-list"></ul>
+            </div>
+
+            <div class="form-actions">
+              <button id="deck-save" class="primary">Save Deck</button>
+              <button id="deck-new" class="ghost" type="button">New Deck</button>
+              <p id="deck-status" class="form-success" role="status"></p>
+            </div>
+
+            <div class="deck-library">
+              <div class="deck-group-header">
+                <h3>Saved Decks</h3>
+              </div>
+              <div id="deck-library-list" class="deck-library-list"></div>
+            </div>
+          </div>
+
+          <div class="deck-browser" aria-label="Card browser">
+            <div class="deck-browser-group">
+              <div class="section-header">
+                <div>
+                  <p class="eyebrow">Browse</p>
+                  <h3 id="deck-browser-title">Cards</h3>
+                </div>
+              </div>
+              <div id="deck-browse-grid" class="card-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="section-board">
+        <div class="board-builder-layout">
+          <div class="board-column">
+            <div class="panel board-setup-panel">
+              <div class="form-group">
+                <label for="board-name">Board name</label>
+                <input id="board-name" type="text" placeholder="Edition board" />
+              </div>
+              <div class="form-group">
+                <label for="board-size">Board size (wedges)</label>
+                <select id="board-size">
+                  <option value="2">2 wedges</option>
+                  <option value="3">3 wedges</option>
+                  <option value="4">4 wedges</option>
+                  <option value="6">6 wedges</option>
+                </select>
+              </div>
+              <div class="board-actions">
+                <button id="board-save" class="primary">Save Board</button>
+                <button id="board-new" class="ghost" type="button">New Board</button>
+                <button id="board-delete" class="ghost" type="button">Delete</button>
+              </div>
+              <p id="board-status" class="form-success" role="status"></p>
+            </div>
+
+            <div class="panel board-quick-create">
+              <h3>Custom References</h3>
+              <p class="muted board-quick-create-note">Create new buzzwords and transition arenas from the dropdown add-new flow inside each wedge field. The lists below are reference-only.</p>
+              <div class="board-custom-lists">
+                <div class="custom-list">
+                  <div class="custom-list-header">
+                    <h4>Custom Buzzwords</h4>
+                  </div>
+                  <div id="custom-buzzword-list" class="chip-list"></div>
+                </div>
+                <div class="custom-list">
+                  <div class="custom-list-header">
+                    <h4>Custom Transition Arenas</h4>
+                  </div>
+                  <div id="custom-arena-list" class="chip-list"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel board-library-panel">
+              <div class="panel-header">
+                <h3>Saved Boards</h3>
+              </div>
+              <div id="board-library-list" class="board-library-list"></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <div class="panel wedge-builder-panel">
+              <div class="panel-header">
+                <h3>Modular Wedge Builder</h3>
+                <p class="muted">Click a wedge to make it active. Inputs update previews live.</p>
+              </div>
+              <div id="wedge-builder" class="wedge-builder"></div>
+            </div>
+
+            <div class="panel board-preview-panel">
+              <div class="panel-header">
+                <h3>Assembled Preview</h3>
+                <p class="muted">Secondary ring layout using the filled wedges.</p>
+              </div>
+              <div class="board-export-actions">
+                <button id="board-export" class="ghost" type="button">Export Board</button>
+              </div>
+              <div id="board-assembled-preview" class="board-assembled-preview"></div>
+            </div>
+
+            <div class="panel library-panel hidden">
+              <div class="panel-header">
+                <h3>Buzzword Library</h3>
+                <p class="muted">Click to insert into the active wedge.</p>
+              </div>
+              <div id="buzzword-library" class="library-grid"></div>
+            </div>
+
+            <div class="panel library-panel hidden">
+              <div class="panel-header">
+                <h3>Transition Arena Library</h3>
+                <p class="muted">Click to insert into the active wedge slot.</p>
+              </div>
+              <div id="arena-library" class="library-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <datalist id="buzzword-options"></datalist>
+        <datalist id="arena-options"></datalist>
+      </section>
+
+      <section class="section" id="section-edition">
+        <!-- Removed duplicate internal heading; top module intro covers title/description. -->
+
+        <div class="edition-layout">
+          <div class="edition-column">
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Edition basics</h3>
+              </div>
+              <div class="form-group">
+                <label for="edition-name">Edition name</label>
+                <input id="edition-name" type="text" placeholder="eg. Circular Care Edition" />
+              </div>
+              <div class="form-group">
+                <label for="edition-description">Short description</label>
+                <textarea id="edition-description" rows="3" placeholder="One line on what this edition covers"></textarea>
+              </div>
+            </div>
+
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Team names</h3>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="edition-team-a">Team A</label>
+                  <input id="edition-team-a" type="text" placeholder="Green Growth" />
+                </div>
+                <div class="form-group">
+                  <label for="edition-team-b">Team B</label>
+                  <input id="edition-team-b" type="text" placeholder="Degrowth" />
+                </div>
+              </div>
+              <div class="team-preset-row">
+                <p class="muted">Use example pair</p>
+                <div class="chip-list team-preset-list">
+                  <button class="chip team-preset" data-team-a="Green Growth" data-team-b="Degrowth">Green Growth vs Degrowth</button>
+                  <button class="chip team-preset" data-team-a="Capitalism" data-team-b="Commonism">Capitalism vs Commonism</button>
+                  <button class="chip team-preset" data-team-a="Vectoralists" data-team-b="Hackers">Vectoralists vs Hackers</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Required components</h3>
+              </div>
+              <div class="form-group">
+                <label for="edition-board">Board</label>
+                <select id="edition-board"></select>
+                <p id="edition-board-summary" class="muted"></p>
+              </div>
+              <div class="form-group">
+                <label for="edition-challenge-deck">Challenge deck</label>
+                <select id="edition-challenge-deck"></select>
+                <p id="edition-challenge-summary" class="muted"></p>
+              </div>
+              <div class="form-group">
+                <label for="edition-intervention-deck">Intervention deck</label>
+                <select id="edition-intervention-deck"></select>
+                <p id="edition-intervention-summary" class="muted"></p>
+              </div>
+              <div class="form-group">
+                <label for="edition-wildcard-deck">Wildcard deck</label>
+                <select id="edition-wildcard-deck"></select>
+                <p id="edition-wildcard-summary" class="muted"></p>
+              </div>
+            </div>
+
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Validation</h3>
+              </div>
+              <div id="edition-validation" class="edition-validation"></div>
+            </div>
+
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Actions</h3>
+              </div>
+              <div class="edition-actions">
+                <button id="edition-save" class="primary">Save Edition</button>
+                <button id="edition-share" class="ghost" type="button">Share Edition</button>
+                <button id="edition-new" class="ghost" type="button">New Edition</button>
+                <button id="edition-export" class="ghost" type="button">Export Edition</button>
+              </div>
+              <p id="edition-status" class="form-success" role="status"></p>
+            </div>
+          </div>
+
+          <div class="edition-column">
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Board preview</h3>
+              </div>
+              <div id="edition-board-preview" class="edition-board-preview"></div>
+            </div>
+
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Deck summary</h3>
+              </div>
+              <div id="edition-deck-summary" class="edition-deck-summary"></div>
+            </div>
+
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Edition status</h3>
+              </div>
+              <div id="edition-status-block" class="edition-status-block"></div>
+            </div>
+
+            <div class="panel edition-panel">
+              <div class="panel-header">
+                <h3>Contributors</h3>
+                <p class="muted">Authors of prompt cards included in this edition:</p>
+              </div>
+              <div id="edition-contributors" class="edition-contributors"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="section-simulator">
+        <div id="simulator-setup" class="simulator-layout">
+          <div class="simulator-column">
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Setup wizard</h3>
+                <p class="muted">Step 1 of 3</p>
+              </div>
+              <div id="simulator-empty" class="empty-state"></div>
+              <div id="simulator-step-1" class="simulator-step">
+                <div class="form-group">
+                  <label for="simulator-edition-select">Playable edition</label>
+                  <select id="simulator-edition-select"></select>
+                </div>
+                <div id="simulator-edition-details" class="simulator-edition-details"></div>
+              </div>
+            </div>
+
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Resume session</h3>
+              </div>
+              <div id="simulator-session-list" class="simulator-session-list"></div>
+            </div>
+
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Team size & setup</h3>
+                <p class="muted">Step 2 of 3</p>
+              </div>
+              <div id="simulator-step-2" class="simulator-step">
+                <div class="simulator-mode-list" role="radiogroup" aria-label="Team size">
+                  <button type="button" class="chip simulator-mode" data-mode="1v1">1v1</button>
+                  <button type="button" class="chip simulator-mode" data-mode="2v2">2v2</button>
+                  <button type="button" class="chip simulator-mode" data-mode="3v3">3v3</button>
+                  <button type="button" class="chip simulator-mode" data-mode="custom">Custom</button>
+                </div>
+
+                <div id="simulator-standard-players" class="simulator-edition-details"></div>
+
+                <div id="simulator-custom-players" class="simulator-custom-players">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="simulator-custom-challenge">Challenge players</label>
+                      <input id="simulator-custom-challenge" type="number" min="1" max="8" />
+                    </div>
+                    <div class="form-group">
+                      <label for="simulator-custom-intervention">Intervention players</label>
+                      <input id="simulator-custom-intervention" type="number" min="1" max="8" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="simulator-team-a-names">Challenge team players (optional)</label>
+                  <textarea id="simulator-team-a-names" rows="2" placeholder="Comma-separated names"></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="simulator-team-b-names">Intervention team players (optional)</label>
+                  <textarea id="simulator-team-b-names" rows="2" placeholder="Comma-separated names"></textarea>
+                </div>
+
+                <div id="simulator-manual-setup" class="simulator-manual-setup">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="simulator-start-cards">Start cards per player</label>
+                      <input id="simulator-start-cards" type="number" min="0" max="12" />
+                    </div>
+                    <div class="form-group">
+                      <label for="simulator-shared-cards">Shared cards count</label>
+                      <input id="simulator-shared-cards" type="number" min="0" max="12" />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="simulator-draw-rule">Draw rule</label>
+                    <select id="simulator-draw-rule">
+                      <option value="none">None</option>
+                      <option value="draw_after_first">Draw one after first use</option>
+                      <option value="draw_after_first_second">Draw one after first and second use</option>
+                      <option value="draw_after_first_four">Draw one after each of first four uses</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Distribution & visibility</h3>
+                <p class="muted">Step 3 of 3</p>
+              </div>
+              <div id="simulator-step-3" class="simulator-step">
+                <div>
+                  <p class="muted">Hand visibility</p>
+                  <div class="simulator-mode-list" role="radiogroup" aria-label="Hand visibility">
+                    <button type="button" class="chip simulator-hand" data-hand="open">Open hand</button>
+                    <button type="button" class="chip simulator-hand" data-hand="closed">Closed hand</button>
+                  </div>
+                </div>
+                <div>
+                  <p class="muted">Distribution</p>
+                  <div class="simulator-mode-list" role="radiogroup" aria-label="Distribution">
+                    <button type="button" class="chip simulator-distribution" data-distribution="standard">Standard</button>
+                    <button type="button" class="chip simulator-distribution" data-distribution="semi">Semi-curated</button>
+                    <button type="button" class="chip simulator-distribution" data-distribution="random">Fully random</button>
+                  </div>
+                </div>
+                <div id="simulator-profile-summary" class="simulator-edition-details"></div>
+              </div>
+            </div>
+
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Ready</h3>
+              </div>
+              <div class="simulator-step">
+                <button id="simulator-start" class="primary" type="button" disabled>Start Simulator</button>
+                <p id="simulator-start-status" class="muted"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="simulator-column">
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Board preview</h3>
+              </div>
+              <div id="simulator-board-preview" class="edition-board-preview"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="simulator-screen" class="simulator-screen hidden">
+          <div class="simulator-screen-header">
+            <div>
+              <p class="eyebrow">Tabletop Simulator</p>
+              <h2 id="simulator-screen-title"></h2>
+              <p id="simulator-screen-subtitle" class="muted"></p>
+            </div>
+            <div class="simulator-screen-actions">
+              <button id="simulator-back" class="ghost" type="button">Back to setup</button>
+            </div>
+          </div>
+
+          <div class="simulator-screen-grid">
+            <aside class="panel simulator-side-panel" id="simulator-challenge-panel">
+              <div class="panel-header">
+                <h3>Challenge team</h3>
+              </div>
+              <div id="simulator-challenge-roster" class="simulator-roster"></div>
+            </aside>
+
+            <main class="panel simulator-board-panel">
+              <div class="simulator-round-row">
+                <span>Round <strong id="simulator-round"></strong></span>
+                <span>Active team: <strong id="simulator-active-team"></strong></span>
+              </div>
+              <div id="simulator-board-area" class="simulator-board-area"></div>
+              <div class="simulator-hand-row">
+                <div>
+                  <p class="muted">Challenge hand</p>
+                  <div id="simulator-hand-challenge" class="simulator-hand"></div>
+                </div>
+                <div>
+                  <p class="muted">Intervention hand</p>
+                  <div id="simulator-hand-intervention" class="simulator-hand"></div>
+                </div>
+              </div>
+            </main>
+
+            <aside class="panel simulator-side-panel" id="simulator-intervention-panel">
+              <div class="panel-header">
+                <h3>Intervention team</h3>
+              </div>
+              <div id="simulator-intervention-roster" class="simulator-roster"></div>
+            </aside>
+          </div>
+
+          <div class="simulator-screen-grid simulator-screen-grid-secondary">
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Turn engine</h3>
+              </div>
+              <div class="simulator-turn">
+                <p class="muted">Phase: <strong id="simulator-turn-phase"></strong></p>
+                <p class="muted">Selected card: <span id="simulator-selected-card">None</span></p>
+                <p class="muted">Selected field: <span id="simulator-selected-field">None</span></p>
+                <p id="simulator-response-hint" class="muted"></p>
+
+                <div class="simulator-turn-actions">
+                  <button id="simulator-play-card" class="primary" type="button">Play selected card</button>
+                  <button id="simulator-next-phase" class="ghost" type="button">Advance phase</button>
+                </div>
+
+                <div class="simulator-turn-inputs">
+                  <div class="form-group">
+                    <label for="simulator-audience-score">Audience score (1-6)</label>
+                    <input id="simulator-audience-score" type="number" min="1" max="6" />
+                  </div>
+                  <div class="form-group">
+                    <label for="simulator-audience-note">Audience response note</label>
+                    <textarea id="simulator-audience-note" rows="2" placeholder="Optional notes"></textarea>
+                  </div>
+                </div>
+
+                <div class="simulator-turn-actions">
+                  <button id="simulator-roll" class="ghost" type="button">Roll d6</button>
+                  <p class="muted">Roll: <strong id="simulator-roll-value">-</strong></p>
+                </div>
+
+                <div id="simulator-lightning" class="simulator-lightning">
+                  <p class="muted">Lightning mode outcome</p>
+                  <div class="simulator-turn-actions">
+                    <button id="simulator-lightning-challenge" class="ghost" type="button">Challenge wins</button>
+                    <button id="simulator-lightning-intervention" class="ghost" type="button">Intervention wins</button>
+                    <button id="simulator-lightning-tie" class="ghost" type="button">Tie</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Wheel outcomes</h3>
+              </div>
+              <div class="simulator-wheel">
+                <button id="simulator-wheel-trigger" class="ghost" type="button">Trigger wheel</button>
+                <div class="simulator-wheel-options">
+                  <button id="simulator-wheel-challenge" class="chip" type="button">Extra shared card (Challenge)</button>
+                  <button id="simulator-wheel-intervention" class="chip" type="button">Extra shared card (Intervention)</button>
+                  <button id="simulator-wheel-coopt" class="chip" type="button">Co-optation token</button>
+                  <button id="simulator-wheel-trojan" class="chip" type="button">Trojan horse token</button>
+                  <button id="simulator-wheel-wildcard" class="chip" type="button">Regular wildcard</button>
+                  <button id="simulator-wheel-scenario" class="chip" type="button">Scenario wildcard</button>
+                </div>
+              </div>
+            </div>
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Buzzword bonus</h3>
+              </div>
+              <div id="simulator-bonus-panel" class="simulator-bonus"></div>
+            </div>
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Shared cards</h3>
+              </div>
+              <div id="simulator-shared-cards-zone" class="simulator-hand"></div>
+            </div>
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Discards</h3>
+              </div>
+              <div class="simulator-discard-row">
+                <div>
+                  <p class="muted">Challenge</p>
+                  <div id="simulator-discard-challenge" class="simulator-hand"></div>
+                </div>
+                <div>
+                  <p class="muted">Intervention</p>
+                  <div id="simulator-discard-intervention" class="simulator-hand"></div>
+                </div>
+              </div>
+            </div>
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Move log</h3>
+              </div>
+              <div id="simulator-move-log" class="simulator-log"></div>
+            </div>
+            <div class="panel simulator-panel">
+              <div class="panel-header">
+                <h3>Score summary</h3>
+              </div>
+              <div id="simulator-score-summary" class="simulator-score"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="section-open-patronage">
+        <div class="patronage-page"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="card-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div class="modal-body card-modal-body">
+        <div class="modal-image-wrapper">
+          <button id="modal-variant-prev" class="variant-button" aria-label="Previous visual" hidden>‹</button>
+          <img id="modal-image" alt="Card detail" />
+          <button id="modal-variant-next" class="variant-button" aria-label="Next visual" hidden>›</button>
+          <div id="modal-variant-indicator" class="variant-indicator"></div>
+        </div>
+        <div class="card-modal-details">
+          <p class="eyebrow" id="modal-id"></p>
+          <div class="modal-header-row">
+            <h3 id="modal-title" class="modal-title"></h3>
+            <span id="modal-type-pill" class="badge"></span>
+          </div>
+          <p id="modal-text" class="modal-text"></p>
+
+          <div class="meta-grid">
+            <div>
+              <p class="muted">Prompt submitted by</p>
+              <p id="modal-author"></p>
+            </div>
+            <div>
+                <p class="muted">Edition</p>
+                <p id="modal-edition"></p>
+              </div>
+              <div>
+                <p class="muted">Source reference</p>
+                <div id="modal-source" class="source-list"></div>
+            </div>
+            <div>
+              <p class="muted">Artwork</p>
+              <p id="modal-artwork"></p>
+            </div>
+            <div>
+              <p class="muted">Supporter</p>
+              <p id="modal-supporter"></p>
+            </div>
+            <div>
+              <p class="muted">Created</p>
+              <p id="modal-created"></p>
+            </div>
+            <div>
+              <p class="muted">Average audience score</p>
+              <p id="modal-stats"></p>
+            </div>
+          </div>
+
+          <div class="meta-block" id="modal-effect-block" style="display:none;">
+            <p class="muted">In-Game Effect</p>
+            <p id="modal-effect" class="modal-effect-text"></p>
+          </div>
+
+          <div class="meta-block" id="modal-tags-block">
+            <p class="muted">Tags</p>
+            <div id="modal-tags" class="tag-row"></div>
+          </div>
+
+          <div class="meta-block" id="modal-related-block">
+            <p class="muted">Related materials</p>
+            <ul id="modal-related" class="related-list"></ul>
+          </div>
+
+          <div class="meta-block" id="modal-doc-uses" style="display:none;">
+            <p class="muted">Documented uses</p>
+            <div id="modal-doc-uses-list" class="docuse-list"></div>
+          </div>
+
+          <div class="modal-actions">
+            <button id="modal-private" class="chip"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="deck-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="deck-modal-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close="deck" aria-label="Close">×</button>
+      <div class="modal-body deck-modal-body">
+        <div class="deck-modal-details">
+          <p class="eyebrow" id="deck-modal-id"></p>
+          <div class="deck-modal-header">
+            <h3 id="deck-modal-title" class="modal-title"></h3>
+            <span id="deck-modal-type" class="badge"></span>
+          </div>
+          <p id="deck-modal-meta" class="muted"></p>
+          <div class="deck-modal-cards">
+            <p class="muted">Cards in this deck</p>
+            <ul id="deck-modal-list"></ul>
+          </div>
+          <div class="modal-actions">
+            <button id="deck-modal-load" class="primary">Load in Deck Builder</button>
+            <button id="deck-modal-export" class="ghost" type="button">Export PDF</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="share-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="share-modal-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel share-modal-panel">
+      <button class="modal-close" data-close="share" aria-label="Close">×</button>
+      <div class="modal-body share-modal-body">
+        <div class="share-modal-copy">
+          <p class="eyebrow">Save Options</p>
+          <h3 id="share-modal-title">Choose how to share</h3>
+          <p class="muted" id="share-modal-description">Select where this item should live. You can change this later by editing it.</p>
+        </div>
+        <div class="share-option-grid">
+          <button class="share-option" data-sharing="private">
+            <h4>Keep private</h4>
+            <p>Only visible in your User Gallery.</p>
+          </button>
+          <button class="share-option" data-sharing="friends">
+            <h4>Share with friends</h4>
+            <p>Visible in your shared circle.</p>
+          </button>
+          <button class="share-option" data-sharing="commons_pending">
+            <h4>Submit to Game Commons</h4>
+            <p>Submitted openly and subject to moderation.</p>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="edition-detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="edition-detail-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close="edition-detail" aria-label="Close">×</button>
+      <div class="modal-body edition-detail">
+        <div class="edition-detail-preview" id="edition-detail-preview"></div>
+        <div class="edition-detail-meta">
+          <p class="eyebrow" id="edition-detail-kind"></p>
+          <h3 id="edition-detail-title" class="modal-title"></h3>
+          <p id="edition-detail-description" class="modal-text"></p>
+
+          <div class="meta-block" id="edition-detail-context-block">
+            <p class="muted">Context</p>
+            <p id="edition-detail-context"></p>
+          </div>
+
+          <div class="meta-block" id="edition-detail-stats"></div>
+
+          <div class="meta-block" id="edition-detail-notes-block">
+            <p class="muted">Notes</p>
+            <p id="edition-detail-notes"></p>
+          </div>
+
+          <div class="meta-block" id="edition-detail-images">
+            <p class="muted">Documentation</p>
+            <div class="form-grid">
+              <div id="edition-detail-board-image" class="placeholder-box"></div>
+              <div id="edition-detail-event-image" class="placeholder-box"></div>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <div class="modal-action-row">
+              <button id="edition-detail-open" class="primary">Open in Edition Builder</button>
+            </div>
+            <div class="modal-action-row">
+              <button id="edition-detail-save-board" class="ghost">Save board</button>
+              <button id="edition-detail-save-challenge" class="ghost">Save challenge deck</button>
+              <button id="edition-detail-save-intervention" class="ghost">Save intervention deck</button>
+              <button id="edition-detail-save-wildcard" class="ghost">Save wildcard deck</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="edition-export-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="edition-export-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel share-modal-panel">
+      <button class="modal-close" data-close="edition-export" aria-label="Close">×</button>
+      <div class="modal-body share-modal-body">
+        <div class="share-modal-copy">
+          <p class="eyebrow">Export</p>
+          <h3 id="edition-export-title">Export edition</h3>
+          <p class="muted">Export the selected board and decks using the current edition settings.</p>
+        </div>
+        <div class="share-option-grid">
+          <button id="edition-export-board-svg" class="share-option" type="button">Export Board SVG</button>
+          <button id="edition-export-board-png" class="share-option" type="button">Export Board PNG</button>
+          <button id="edition-export-board-pdf-a4" class="share-option" type="button">Export Board PDF (A4)</button>
+          <button id="edition-export-board-pdf-a3" class="share-option" type="button">Export Board PDF (A3)</button>
+          <button id="edition-export-board-pdf-a4-tiled" class="share-option" type="button">Export Board PDF (A4 tiled)</button>
+          <button id="edition-export-decks" class="share-option" type="button">Export Combined Decks PDF</button>
+        </div>
+        <p id="edition-export-status" class="muted"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="board-export-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="board-export-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel share-modal-panel">
+      <button class="modal-close" data-close="board-export" aria-label="Close">×</button>
+      <div class="modal-body share-modal-body">
+        <div class="share-modal-copy">
+          <p class="eyebrow">Export</p>
+          <h3 id="board-export-title">Export board</h3>
+          <p class="muted">Download the assembled board as SVG, PNG, or PDF.</p>
+        </div>
+        <div class="share-option-grid">
+          <button class="share-option" data-board-export="svg">Export SVG</button>
+          <button class="share-option" data-board-export="png">Export PNG</button>
+          <button class="share-option" data-board-export="pdf-a4">Export PDF (A4)</button>
+          <button class="share-option" data-board-export="pdf-a3">Export PDF (A3)</button>
+          <button class="share-option" data-board-export="pdf-a4-tiled">Export PDF (A4 tiled)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="shared-vocabulary.js"></script>
+  <script src="discursive-battleground-mapping.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="app.js"></script>
+</body>
+</html>

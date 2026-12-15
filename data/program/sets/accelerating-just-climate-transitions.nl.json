@@ -1,0 +1,213 @@
+{
+  "_comment": "Dutch wording from the ACT workbook (Kaart and Veld columns), kept for the Dutch version of the edition, which is not built yet.",
+  "cards": {
+    "c01": {
+      "text": "Jullie gedeelde voorziening kan pas beginnen als iemand heeft uitgezocht hoe die verzekerd kan worden."
+    },
+    "c02": {
+      "text": "Als een initiatief groeit, kunnen leden de persoonlijke banden verliezen waardoor ze zaken informeel kunnen regelen."
+    },
+    "c05": {
+      "text": "Een bank wil jullie coöperatie niet als klant, omdat ze de organisatiestructuur te ingewikkeld vindt."
+    },
+    "i01": {
+      "text": "Beheer gedeelde spullen en voorzieningen in kleine groepen waarin mensen elkaar kennen en het gebruik in direct overleg afspreken."
+    },
+    "i04": {
+      "text": "Vraag een ervaren netwerk van coöperaties om nieuwe groepen te helpen met praktische en administratieve zaken bij het opstarten."
+    },
+    "i06": {
+      "text": "Laat mensen een gedeelde voorziening uitproberen op een ontspannen buurtbijeenkomst, met iets te drinken en tijd om elkaar te leren kennen."
+    },
+    "n19": {
+      "text": "Jullie project vraagt mensen om mee te doen en te leren. Zij verwachten dat jullie het werk voor hen doen."
+    },
+    "c12": {
+      "text": "Dagelijkse routines veranderen is lastig als voorzieningen, infrastructuur en beschikbare tijd oude gewoontes in stand houden."
+    },
+    "c13": {
+      "text": "De duurzamere keuze kost meer en zet huishoudens die al moeilijk rondkomen extra onder druk."
+    },
+    "i10": {
+      "text": "Open een werkplaats met gedeeld gereedschap waar mensen samen leren repareren."
+    },
+    "i20": {
+      "text": "Combineer maatregelen die vervuilende activiteiten ontmoedigen met praktische alternatieven die mensen ook echt kunnen gebruiken."
+    },
+    "c08": {
+      "text": "Jullie project neemt alle geschonken spullen aan. Er komt meer binnen dan eruit gaat, maar jullie willen niets weggooien."
+    },
+    "n20": {
+      "text": "Een buurtvoorziening vraagt onbetaalde organisatietijd die mensen met werk en zorgtaken niet altijd hebben."
+    },
+    "i13": {
+      "text": "Heet iedereen welkom en nodig uit om bij te dragen. Bespreek problemen rechtstreeks, zonder over de betrokkenen te oordelen."
+    },
+    "i43": {
+      "text": "Zorg dat materialen die het ene project niet kan gebruiken terechtkomen bij een ander dat ze wel kan benutten."
+    },
+    "n01": {
+      "text": "Er is hulp na een overstroming, maar sommige bewoners begrijpen de taal van de formulieren niet of lopen vast in digitale aanvragen."
+    },
+    "p-c08": {
+      "text": "Een sociaal of ecologisch probleem wordt behandeld alsof technologie het in haar eentje kan oplossen."
+    },
+    "n02": {
+      "text": "Stem steun voor herstel af op wat elk huishouden nodig heeft, in plaats van iedereen hetzelfde te geven."
+    },
+    "n04": {
+      "text": "Breng klimaatrisico's, inkomens en andere achterstanden samen in kaart. Investeer extra waar bewoners veel risico lopen en weinig middelen hebben."
+    },
+    "p-i08": {
+      "text": "Verbind groepen die op verschillende plekken aan verwante onderwerpen werken, zodat ze elkaar via een netwerk kunnen ondersteunen."
+    },
+    "n22": {
+      "text": "Je wilt een gedeeld gebouw aanpassen, maar hebt instemming van anderen nodig, ook om zonnepanelen te plaatsen."
+    },
+    "p-c14": {
+      "text": "Verkiezingscycli bevoordelen snelle resultaten boven langetermijnplannen."
+    },
+    "n23": {
+      "text": "Laat mensen zonder een geschikt dak samen investeren in zonnepanelen op een school of sporthal."
+    },
+    "n24": {
+      "text": "Geef alle coöperatieleden evenveel stemrecht, ongeacht hoeveel geld ze hebben ingelegd."
+    },
+    "c06": {
+      "text": "De gemeente belooft ruimte voor jullie project, maar het grootste deel is nog steeds niet beschikbaar."
+    },
+    "n03": {
+      "text": "Advies over extreem weer is lastig op te volgen zonder genoeg geld, een geschikte woning of flexibiliteit op het werk."
+    },
+    "i07": {
+      "text": "Gebruik ruimte die door delen vrijkomt voor iets anders dat de buurt nodig heeft, zoals tuinen die regenwater opvangen op voormalige parkeerplaatsen."
+    },
+    "p-i05": {
+      "text": "Maak samen een kaart van lokale sociale en ecologische projecten, met hun doelen en de problemen waar ze tegenaan lopen."
+    },
+    "c23": {
+      "text": "Een gedeelde voorziening accepteert alleen betalingen met een pas. Wie op contant geld is aangewezen, kan er geen gebruik van maken."
+    },
+    "c21": {
+      "text": "Mensen worden uitgenodigd om mee te praten, maar het gesprek wordt gevoerd in een taal die ze niet goed spreken."
+    },
+    "c18": {
+      "text": "Plannen voor een ‘gemiddelde gebruiker’ houden geen rekening met mensen die andere behoeften en omstandigheden hebben."
+    },
+    "i40": {
+      "text": "Help mensen persoonlijk op weg met onbekende diensten, zoals het openbaar vervoer of deelvoertuigen."
+    },
+    "i27": {
+      "text": "Bied vertaling, kinderopvang en een vergoeding voor de tijd van deelnemers, en plan bijeenkomsten wanneer zij kunnen komen."
+    },
+    "i25": {
+      "text": "Laat mensen hun dagelijks leven in detail beschrijven, bijvoorbeeld hun reizen, om behoeften te ontdekken die algemene cijfers kunnen missen."
+    },
+    "c19": {
+      "text": "Zelfverzekerde sprekers die blijven aandringen, overheersen een gesprek, terwijl de kennis van anderen niet wordt gehoord."
+    },
+    "c20": {
+      "text": "Mensen worden uitgenodigd om mee te praten over een plan waarvan de belangrijkste keuzes al vaststaan."
+    },
+    "c31": {
+      "text": "Verschillende overheidsafdelingen plannen aparte gesprekken met dezelfde groep, zonder te weten wat de andere afdelingen doen."
+    },
+    "c32": {
+      "text": "Geld gaat naar georganiseerde buurtgroepen. Mensen zonder actieve groep in hun buurt lopen het risico steun mis te lopen."
+    },
+    "i33": {
+      "text": "Benoem voor elke buurtvraag de volgende actie, wie verantwoordelijk is en wat bewoners kunnen beslissen."
+    },
+    "i35": {
+      "text": "Geef projecten van bewoners geld, praktische hulp en contacten binnen de gemeente."
+    },
+    "n15": {
+      "text": "Bespreek ideeën in kleine groepen, zodat mensen hardop kunnen nadenken en bijdragen zonder eerst een uitgewerkt betoog te presenteren."
+    },
+    "i16": {
+      "text": "Breng de gebruikers, organisatoren en eigenaren van een plek samen met de gemeente om behoeften te vergelijken en samenwerking te zoeken."
+    }
+  },
+  "fields": {
+    "ride-sharing": {
+      "name": "Autodelen in de buurt",
+      "text": "Buurtbewoners delen auto's en regelen samen de reserveringen, kosten en het onderhoud."
+    },
+    "skill-sharing": {
+      "name": "Doe-het-zelfwerkplaats",
+      "text": "Buurtbewoners gebruiken samen ruimte en gereedschap om te leren repareren."
+    },
+    "zero-waste": {
+      "name": "Afvalvrij",
+      "text": "Beleid om afval te voorkomen en in te zamelen, met afspraken over verantwoordelijkheid en wie betaalt."
+    },
+    "doughnut": {
+      "name": "Steun na een overstroming",
+      "text": "Hoe huishoudens hulp aanvragen en hoe middelen voor herstel na een overstroming worden verdeeld."
+    },
+    "renewable-energy": {
+      "name": "Hernieuwbare energie",
+      "text": "Systemen voor het opwekken en verdelen van energie uit hernieuwbare bronnen."
+    },
+    "ecosystem-services": {
+      "name": "Regentuinen in de straat",
+      "text": "Beplante plekken in de straat vangen regenwater op. Door minder geparkeerde auto's kan hiervoor meer ruimte ontstaan."
+    },
+    "digital-inclusion": {
+      "name": "Digitale inclusie",
+      "text": "Toegang tot diensten die afhankelijk zijn van digitale informatie, reserveringen of betalingen."
+    },
+    "participatory-budgeting": {
+      "name": "Burgerbegroting",
+      "text": "Bewoners beslissen waaraan een afgebakend deel van een publiek budget wordt besteed."
+    },
+    "car-sharing": {
+      "name": "Autodelen",
+      "text": "Mensen delen het eigendom van een auto en regelen onderling wie hem wanneer gebruikt, wie waarvoor betaalt en wie voor de auto zorgt."
+    },
+    "giveaway-shop": {
+      "name": "Weggeefwinkel",
+      "text": "Een plek waar bruikbare spullen worden gebracht, meegenomen en doorgegeven zonder betaling."
+    },
+    "repair-workshop": {
+      "name": "Reparatiewerkplaats",
+      "text": "Een plek waar gereedschap, onderdelen en kennis samenkomen om alledaagse spullen te repareren."
+    },
+    "co-ownership": {
+      "name": "Gedeeld eigendom",
+      "text": "Meerdere mensen of organisaties bezitten samen iets en regelen het gebruik, de zeggenschap, kosten en opbrengsten."
+    },
+    "street-space": {
+      "name": "Ruimte op straat",
+      "text": "Hoe straatruimte wordt verdeeld over verkeer, parkeren, ontmoeting, groen en andere functies."
+    },
+    "disaster-recovery": {
+      "name": "Herstel na een ramp",
+      "text": "De organisaties, regels en middelen waarmee woningen en het dagelijks leven na een ramp worden hersteld."
+    },
+    "neighbourhood-planning": {
+      "name": "Buurtplanning",
+      "text": "Hoe plannen voor plekken en voorzieningen in de buurt worden gemaakt en wie ze kan veranderen."
+    },
+    "public-transport": {
+      "name": "Openbaar vervoer",
+      "text": "Vervoersdiensten waarvan routes, dienstregelingen, tarieven en toegankelijkheid dagelijkse reizen bepalen."
+    },
+    "materials-depot": {
+      "name": "Materialendepot",
+      "text": "Een plek om herbruikbare bouwmaterialen op te slaan en geschikt te maken voor andere projecten."
+    },
+    "public-purchasing": {
+      "name": "Overheidsinkoop",
+      "text": "De regels en contracten waarmee overheden producten en diensten inkopen."
+    },
+    "water-allocation": {
+      "name": "Verdeling van water",
+      "text": "De regels en voorzieningen die bepalen wie water mag gebruiken, hoeveel en waarvoor."
+    },
+    "initiative-funding": {
+      "name": "Financiering van initiatieven",
+      "text": "Hoe initiatieven aan geld komen en welke voorwaarden daaraan verbonden zijn."
+    }
+  }
+}

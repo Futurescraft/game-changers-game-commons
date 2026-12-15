@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "slug": "commons-to-nfts-2022",
+  "title": "From Commons to NFTs Edition",
+  "status": "published",
+  "date": "2022-11-12",
+  "format": "in_person",
+  "location": "Ljubljana, Kino Šiška, for Aksioma's conference From Commons to NFTs",
+  "blurb": "The first time the game was played before a conference audience, at Kino Šiška in Ljubljana, for Aksioma's From Commons to NFTs. An older version, with figures moving across an eight-buzzword board and cards from the book From Commons to NFTs (Aksioma, 2022). Time ran out in round fifteen.",
+  "summary": "Game-Changers played in front of a conference audience for the first time, on the morning of the conference at Kino Šiška in Ljubljana. It was an older version of the game: every player had a figure that moved across the board, a little like Monopoly, and a few wildcards came with rules of their own from that stage of the design. The board was built for the occasion from eight contested buzzwords of the new economy, from Crypto and Open Source to Solidarity and Regenerative. Most of the prompt cards came from the archive. Others were quotes from the book From Commons to NFTs (Aksioma, 2022), by authors who were not at the table, and a few were written by the players themselves. The book's ideas lived on as cards you could play: an early try at expanded publishing, where the game gives a book more forms to live in, a performance that can be played again and again, and a way for its makers to discuss its topics and gather ideas around them. Pekko Koskinen, Ela Kagel and Anja Blaj played Team Capitalism, who had already taken six fields before the first roll. Felix Fritsch, Filip Dobranić and Gregor Žavcer played Team Commonism, who rolled first. The room voted on every pitch, and two of them grew into real debates, on co-ownership and on DAOs, which suited the day. Time ran out in the fifteenth round, after one last Team Commonism turn.",
+  "notes": "Moves, times and the transcript come from an automatic transcription (Descript) that was checked for structure, not against the recording, and the speaker labels are guesses. Times are those of the YouTube upload, which is the audio of the session with a still image: the long set-up and most of the talk afterwards are cut, so the opening is at 0:00. The lead order of each team is a help for finding turns, not proof of who spoke or played the card. Where a rating, roll or card could not be read it is left empty, and unclear moves stay drafts. The board was read from the photographs and the room's screen. Rounds are counted by the pair of turns, a Commonism turn then a Capitalism turn. Wildcards and the Wheel are listed beside the moves, as in the other sessions, and follow the older rules.",
+  "board": {
+    "size_wedges": 8,
+    "wedges": [
+      {
+        "buzzword": "open-source",
+        "arenas": [
+          "fairphone",
+          "fablab"
+        ]
+      },
+      {
+        "buzzword": "solidarity",
+        "arenas": [
+          "ubs",
+          "community-currency"
+        ]
+      },
+      {
+        "buzzword": "regenerative",
+        "arenas": [
+          "ecovillage",
+          "regenerative-finance"
+        ]
+      },
+      {
+        "buzzword": "participatory",
+        "arenas": [
+          "workers-council",
+          "participatory-budgeting"
+        ]
+      },
+      {
+        "buzzword": "crypto",
+        "arenas": [
+          "reputation-system",
+          "nft-collection"
+        ]
+      },
+      {
+        "buzzword": "cooperative",
+        "arenas": [
+          "platform-coop",
+          "cooperative-governance"
+        ]
+      },
+      {
+        "buzzword": "sharing",
+        "arenas": [
+          "ride-sharing",
+          "house-sharing"
+        ]
+      },
+      {
+        "buzzword": "collaborative",
+        "arenas": [
+          "co-ownership",
+          "something-dao"
+        ]
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "capitalism",
+      "name": "Capitalism",
+      "players": [
+        {
+          "name": "Pekko Koskinen",
+          "aliases": [
+            "Pekko",
+            "Peko"
+          ]
+        },
+        {
+          "name": "Ela Kagel",
+          "aliases": [
+            "Ela",
+            "Ella"
+          ]
+        },
+        {
+          "name": "Anja Blaj",
+          "aliases": [
+            "Anja",
+            "Anya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commonism",
+      "name": "Commonism",
+      "players": [
+        {
+          "name": "Felix Fritsch",
+          "aliases": [
+            "Felix"
+          ]
+        },
+        {
+          "name": "Filip Dobranić",
+          "aliases": [
+            "Muki",
+            "Filip"
+          ]
+        },
+        {
+          "name": "Gregor Žavcer",
+          "aliases": [
+            "Gregor"
+          ]
+        }
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "main",
+      "platform": "youtube",
+      "url": "https://youtu.be/WO_S8t_PadE",
+      "video_id": "WO_S8t_PadE",
+      "offset_seconds": 0,
+      "transcript": "transcript.vtt"
+    }
+  ],
+  "assets": {
+    "board_image": "board.jpg",
+    "event_image": "event.jpg"
+  },
+  "links": {
+    "event": "https://aksioma.org/from-commons-to-nfts/session/game-changers-the-game/",
+    "book": "https://aksioma.org/from-commons-to-nfts-book"
+  },
+  "book": {
+    "title": "From Commons to NFTs",
+    "subtitle": null,
+    "authors": ["Felix Stalder", "Yukiko Shikata", "Michelle Kasprzak", "Denis \"Jaromil\" Roio", "Cornelia Sollfrank", "Jaya Klara Brekke", "Lee Tzu-Tung"],
+    "publisher": "Aksioma",
+    "year": 2022,
+    "url": "https://aksioma.org/from-commons-to-nfts-book",
+    "cover": "assets/reference/from-commons-to-nfts-cover.jpg"
+  },
+  "credits": "Facilitated by Rok Kranjc. Part of From Commons to NFTs (Tactics & Practice #13), organised and produced by Aksioma – Institute for Contemporary Art, Ljubljana, in partnership with Kino Šiška. The curatorial board was Felix Stalder, Shu Lea Cheang, Janez Fakin Janša and Rok Kranjc. The book was edited by Felix Stalder and Janez Fakin Janša, with Rok Kranjc as editorial assistant, and published by Aksioma under a CC BY-NC-SA 4.0 licence. Its essays first appeared on Makery. Photographs: Aksioma.",
+  "provenance": {
+    "tool": "manual",
+    "sources": [
+      "From-Commons-to-NFTs-session-transcript.docx (Descript transcription with round and move annotations, on the trimmed recording's clock)",
+      "two photographs of the table, and the board as projected in the room",
+      "the owner's confirmation of the players and the YouTube upload"
+    ]
+  }
+}

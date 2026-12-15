@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "session": "panke-gallery-edition",
+  "moves": [
+    {
+      "id": "panke-gallery-edition-m01",
+      "order": 1,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 1585,
+      "end_seconds": 1775,
+      "card": "challenge-04",
+      "field": {
+        "buzzword": "wellbeing",
+        "arena": "happiness"
+      },
+      "player": "Max Haiven",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": 1,
+      "quote": "We are self-maximizing individuals who are out for number one, and we're all number one, and we can all be number one in one system.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 1)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m02",
+      "order": 2,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 1865,
+      "end_seconds": 2006,
+      "card": null,
+      "card_unknown": true,
+      "field": {
+        "buzzword": "wellbeing",
+        "arena": "happiness"
+      },
+      "player": "Ela Kagel",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 4,
+      "quote": "What is happiness if our planet is being destroyed? How can we be happy if the source of our lives, the very basics, the fundamentals of our being, is being destroyed on a daily basis?",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "proceedings",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "the players could not recall which card",
+          "player = first speaker in the write-up",
+          "start time from aligning the edited transcript with the YouTube auto-captions"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m03",
+      "order": 3,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 2456,
+      "end_seconds": 2551,
+      "card": null,
+      "card_unknown": true,
+      "field": {
+        "buzzword": "sharing",
+        "arena": "skill-sharing"
+      },
+      "player": "Beth McCarthy",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 1,
+      "quote": "I would say that the safest way to avoid a colonialist mindset for skill-sharing would be to keep it in a closed container.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "proceedings",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "the card was removed from the archive",
+          "player = first speaker in the write-up",
+          "start time from aligning the edited transcript with the YouTube auto-captions"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m04",
+      "order": 4,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 2635,
+      "end_seconds": 2740,
+      "card": "intervention-07",
+      "field": {
+        "buzzword": "sharing",
+        "arena": "skill-sharing"
+      },
+      "player": "Philip Horst",
+      "team": "commonism",
+      "score": 5,
+      "dice_roll": 2,
+      "quote": "If you are born without money and your parents always keep you short, you don't get the education you deserve for developing your skills.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 2)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m05",
+      "order": 5,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 3035,
+      "end_seconds": 3272,
+      "card": "challenge-13",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "co-ownership"
+      },
+      "player": "Yael Sherill",
+      "team": "capitalism",
+      "score": 2,
+      "dice_roll": 6,
+      "quote": "A million different kinds of currencies that nobody can exchange with anybody, and it's a problem.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 3)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m06",
+      "order": 6,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 3342,
+      "end_seconds": 3464,
+      "card": "intervention-22",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "co-ownership"
+      },
+      "player": "Laura Lotti",
+      "team": "commonism",
+      "score": 3,
+      "dice_roll": 1,
+      "quote": "It might be easier to imagine the end of the world than the end of capitalism, but crypto tokens make it just a little bit easier to tap into the end of capitalism for those funds that we will need to build new worlds.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "proceedings",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "card text read aloud in the write-up",
+          "player = first speaker in the write-up",
+          "start time from aligning the edited transcript with the YouTube auto-captions"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m07",
+      "order": 7,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 3645,
+      "end_seconds": 3743,
+      "card": "challenge-16",
+      "field": {
+        "buzzword": "solidarity",
+        "arena": "ubs"
+      },
+      "player": "Max Haiven",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 5,
+      "quote": "There are many different NGOs that are competing in the space to provide Universal Basic this, Universal Basic that, and let's face it, they're quite cynical actors.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 4)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m08",
+      "order": 8,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 3826,
+      "end_seconds": 3910,
+      "card": "intervention-20",
+      "field": {
+        "buzzword": "solidarity",
+        "arena": "ubs"
+      },
+      "player": "Ela Kagel",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 1,
+      "quote": "It is the power to say no, no to bullshit jobs, no to people co-opting your time.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 4)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m09",
+      "order": 9,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 4080,
+      "end_seconds": 4241,
+      "card": "challenge-21",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "doughnut"
+      },
+      "player": "Beth McCarthy",
+      "team": "capitalism",
+      "score": 5,
+      "dice_roll": 5,
+      "quote": "It doesn't become a donut, it just becomes, like, the void inside the donut.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "proceedings",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "card text read aloud in the write-up",
+          "player = first speaker in the write-up",
+          "start time from aligning the edited transcript with the YouTube auto-captions"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m10",
+      "order": 10,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 4255,
+      "end_seconds": 4373,
+      "card": "intervention-05",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "doughnut"
+      },
+      "player": "Philip Horst",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 2,
+      "quote": "Everyone can contribute with sensors and other forms of measurable data to prove that there is a limit of your expansion.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 5)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m11",
+      "order": 11,
+      "round": 6,
+      "recording": "main",
+      "start_seconds": 4450,
+      "end_seconds": 4542,
+      "card": "challenge-18",
+      "field": {
+        "buzzword": "participatory",
+        "arena": "participatory-budgeting"
+      },
+      "player": "Yael Sherill",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 5,
+      "quote": "Participatory budgeting is definitely a nice idea, I'm not saying it isn't. But we need to educate the society and the community who does participate in budgeting in order to be skilled enough to do it.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 6)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m12",
+      "order": 12,
+      "round": 6,
+      "recording": "main",
+      "start_seconds": 4684,
+      "end_seconds": 4803,
+      "card": "intervention-25",
+      "field": {
+        "buzzword": "participatory",
+        "arena": "participatory-budgeting"
+      },
+      "player": "Laura Lotti",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 4,
+      "quote": "We see huge evidence for communities that already spontaneously develop local cooperation and share goods and services and favors with one another without the necessity for any financial schemes on top of that.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 6)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m13",
+      "order": 13,
+      "round": 7,
+      "recording": "main",
+      "start_seconds": 6202,
+      "end_seconds": 6320,
+      "card": null,
+      "card_unknown": true,
+      "field": {
+        "buzzword": "wellbeing",
+        "arena": "self-care"
+      },
+      "player": "Max Haiven",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 6,
+      "quote": "We don't have a lot of patience at this moment for a bunch of basically abstract ideas that might work for 10 or even 100 people but are not going to work for 8 billion people.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "proceedings",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "the players could not recall which card",
+          "player = first speaker in the write-up",
+          "start time from aligning the edited transcript with the YouTube auto-captions"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m14",
+      "order": 14,
+      "round": 7,
+      "recording": "main",
+      "start_seconds": 6395,
+      "end_seconds": 6460,
+      "card": "intervention-18",
+      "field": {
+        "buzzword": "wellbeing",
+        "arena": "self-care"
+      },
+      "player": "Ela Kagel",
+      "team": "commonism",
+      "score": 3,
+      "dice_roll": 3,
+      "quote": "Opt out of this game, opt out of this space, opt out of the logic that keeps you here in this room, and just ask yourself the question: Who are you? What are your needs? Why are you here?",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "proceedings",
+        "confidence": 0.7,
+        "inferred": [
+          "card",
+          "player"
+        ],
+        "notes": [
+          "Ela proposes 'a spontaneous hackathon'; card text not read aloud",
+          "player = first speaker in the write-up",
+          "start time from aligning the edited transcript with the YouTube auto-captions"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m15",
+      "order": 15,
+      "round": 8,
+      "recording": "main",
+      "start_seconds": 6650,
+      "end_seconds": 6755,
+      "card": "challenge-10",
+      "field": {
+        "buzzword": "sharing",
+        "arena": "time-bank"
+      },
+      "player": "Beth McCarthy",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 2,
+      "quote": "I think it's good to take back time banking and other types of resource sharing from having to be put forward into these endless discussions.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 8)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m16",
+      "order": 16,
+      "round": 8,
+      "recording": "main",
+      "start_seconds": 6830,
+      "end_seconds": 6915,
+      "card": "intervention-26",
+      "field": {
+        "buzzword": "sharing",
+        "arena": "time-bank"
+      },
+      "player": "Philip Horst",
+      "team": "commonism",
+      "score": 3,
+      "dice_roll": 4,
+      "quote": "I think it's really about seeing the time now, and how you can react to certain situations. It's not always about imagining, but being able to react in time.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 8)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m17",
+      "order": 17,
+      "round": 9,
+      "recording": "main",
+      "start_seconds": 7080,
+      "end_seconds": 7237,
+      "card": "challenge-03",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "balanced-job-complex"
+      },
+      "player": "Yael Sherill",
+      "team": "capitalism",
+      "score": 3,
+      "dice_roll": 4,
+      "quote": "This is a fake reality, this is a story that is being told, and the reality is that, at least in the system that we have, you can work in a job, you put in the hours, and you know how much time afterwards you are free to do whatever you want.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 9)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m18",
+      "order": 18,
+      "round": 9,
+      "recording": "main",
+      "start_seconds": 7292,
+      "end_seconds": 7397,
+      "card": "intervention-14",
+      "field": {
+        "buzzword": "cooperative",
+        "arena": "balanced-job-complex"
+      },
+      "player": "Laura Lotti",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 5,
+      "quote": "Utopias only live in the realm of the abstract until someone makes them real or starts to bring them into people's minds.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 9)"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m19",
+      "order": 19,
+      "round": 10,
+      "recording": "main",
+      "start_seconds": 7632,
+      "end_seconds": 7738,
+      "card": null,
+      "card_unknown": true,
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "ecovillage"
+      },
+      "player": "Max Haiven",
+      "team": "capitalism",
+      "score": 4,
+      "dice_roll": 5,
+      "quote": "An archipelago of isolated Ecovillages is not going to change this world.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "proceedings",
+        "confidence": 0.7,
+        "inferred": [
+          "player"
+        ],
+        "notes": [
+          "the players could not recall which card",
+          "player = first speaker in the write-up",
+          "start time from aligning the edited transcript with the YouTube auto-captions"
+        ]
+      }
+    },
+    {
+      "id": "panke-gallery-edition-m20",
+      "order": 20,
+      "round": 10,
+      "recording": "main",
+      "start_seconds": 7827,
+      "end_seconds": 8015,
+      "card": "intervention-06",
+      "field": {
+        "buzzword": "regenerative",
+        "arena": "ecovillage"
+      },
+      "player": "Ela Kagel",
+      "team": "commonism",
+      "score": 4,
+      "dice_roll": 2,
+      "quote": "What we would like to see here is a truly collective movement which is also strengthened by local policy-makers.",
+      "quote_source": "transcript",
+      "status": "confirmed",
+      "provenance": {
+        "source": "legacy-js+proceedings",
+        "confidence": 1,
+        "notes": [
+          "timestamp, quote and card from legacy app (Move 10)"
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "lightning",
+      "round": 1,
+      "winner": "capitalism",
+      "recording": "main",
+      "start_seconds": 2093,
+      "field": {
+        "buzzword": "wellbeing",
+        "arena": "happiness"
+      }
+    },
+    {
+      "type": "lightning",
+      "round": 2,
+      "winner": "commonism",
+      "recording": "main",
+      "start_seconds": 2818,
+      "field": {
+        "buzzword": "sharing",
+        "arena": "skill-sharing"
+      }
+    },
+    {
+      "type": "wheel",
+      "after_round": 6,
+      "roll": 5,
+      "label": "Trojan Horse",
+      "effect": "Commonists pick one field where both teams succeeded and claim it.",
+      "recording": "main",
+      "start_seconds": 6094
+    },
+    {
+      "type": "wheel",
+      "after_round": 7,
+      "roll": 2,
+      "label": "Co-optation",
+      "effect": "Capitalists pick one field where both teams succeeded and claim it.",
+      "recording": "main",
+      "start_seconds": 6520
+    },
+    {
+      "type": "wheel",
+      "after_round": 8,
+      "roll": 6,
+      "label": "Intervention",
+      "effect": "Commonists draw one extra intervention card, usable once at any time.",
+      "recording": "main",
+      "start_seconds": 6996
+    },
+    {
+      "type": "wheel",
+      "after_round": 9,
+      "label": "Wildcard: Not Mark Zuckerberg (the extraterrestrial)",
+      "effect": "Team Capitalism takes one card from each opponent player.",
+      "recording": "main",
+      "start_seconds": 7449
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "scenario-olympiad",
+    "title": "Innovation Olympiad",
+    "text": "Innovation Olympiad",
+    "topic": "Olympiad",
+    "tags": ["innovation", "mega-events", "technology", "competition"],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-olympiad.png", "artist": null, "kind": "placeholder" }],
+    "outcomes": {
+      "a": { "title": "Another World Fare", "text": "Another World Fare, another opportunity to push our neoliberal agenda", "label": "Olympiad: Capitalism scenario", "in_game_effect": "For the next 2 rounds, the status quo team gains 20 extra seconds of storytelling time.", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-olympiad-a.png", "artist": null, "kind": "placeholder" }] },
+      "b": { "title": "Glocal Solution Co-creation", "text": "A radical turn to glocal solution co-creation", "label": "Olympiad: Commonism scenario", "in_game_effect": "For the next 2 rounds, the transformation team gets +1 to the average score of cards tagged community.", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-olympiad-b.png", "artist": null, "kind": "placeholder" }] }
+    }
+  },
+  {
+    "id": "scenario-automation",
+    "title": "Automation",
+    "text": "Automation",
+    "topic": "Automation",
+    "tags": ["technology", "labour", "automation", "work"],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-automation.png", "artist": null, "kind": "placeholder" }],
+    "outcomes": {
+      "a": { "title": "Working Less, Enslaved More", "text": "People are working less but are enslaved to capitalism more than ever", "label": "Automation: Capitalism scenario", "in_game_effect": "For the next 2 rounds, the transformation team must build its story without collaboration.", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-automation-a.png", "artist": null, "kind": "placeholder" }] },
+      "b": { "title": "Time to Co-create", "text": "People have more time to co-create new economies", "label": "Automation: Commonism scenario", "in_game_effect": "For the next 2 rounds, the transformation team gains 20 extra seconds of storytelling time.", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-automation-b.png", "artist": null, "kind": "placeholder" }] }
+    }
+  },
+  {
+    "id": "scenario-rioters",
+    "title": "Rioters",
+    "text": "A new breed of rioters has stormed the government building",
+    "topic": "Rioters",
+    "tags": ["protest", "unrest", "governance", "crisis"],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-rioters.png", "artist": null, "kind": "placeholder" }],
+    "outcomes": {
+      "a": { "title": "Peak Post-Truth", "text": "We've reached peak post-truth", "label": "Rioters: Capitalism scenario", "in_game_effect": "The audience picks a word or a phrase. For the next 2 moves every story has to use it.", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-rioters-a.png", "artist": null, "kind": "placeholder" }] },
+      "b": { "title": "The Police Join Them", "text": "Even the police is now starting to join them. They are not leaving until change is implemented.", "label": "Rioters: Commonism scenario", "in_game_effect": "The transformation team gains a Trojan Horse token.", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-rioters-b.png", "artist": null, "kind": "placeholder" }] }
+    }
+  },
+  {
+    "id": "scenario-covid",
+    "title": "Covid",
+    "text": "The Covid card – you knew there had to be one",
+    "topic": "Covid",
+    "tags": ["pandemic", "health", "crisis", "public services"],
+    "author": "Rok Kranjc",
+    "origin_edition": "Base Game Edition",
+    "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-covid.png", "artist": null, "kind": "placeholder" }],
+    "outcomes": {
+      "a": { "title": "A Pandemic Solution in Record Time", "text": "Techno-capital manufactures a global pandemic solution in record time", "label": "Covid: Capitalism scenario", "in_game_effect": "For the next 2 rounds, the status quo team gets +1 to the average score of cards tagged technology.", "author": "fuckgoogleaskmeanything (IG)", "origin_edition": "Panke Gallery Edition", "source_note": "Online submission for panke.gallery Edition", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-covid-a.png", "artist": null, "kind": "placeholder" }] },
+      "b": { "title": "Reevaluating What Matters", "text": "People are reevaluating what matters most in life, notably quality public services", "label": "Covid: Commonism scenario", "in_game_effect": "For the next 2 rounds, the transformation team gets +1 to the average score of cards tagged commons.", "artworks": [{ "image": "assets/cards/Wildcard/Scenario/scenario-covid-b.png", "artist": null, "kind": "placeholder" }] }
+    }
+  },
+  {
+    "id": "scenario-government",
+    "title": "Government Gets Involved",
+    "text": "Government gets involved",
+    "topic": "Government",
+    "tags": ["governance", "policy", "economy", "community"],
+    "author": "Rok Kranjc",
+    "origin_edition": "Matadero Medialab Edition",
+    "source_note": "Written by hand for the Pocas team at Matadero Medialab (LAB 4 Weird Futures, Madrid, November 2025).",
+    "artworks": [],
+    "outcomes": {
+      "a": { "title": "Crackdown on the Gift Economy", "text": "Government cracks down on all forms of gift and community economy", "label": "Government: Capitalism scenario", "in_game_effect": "For the next round, the transformation team may not play cards tagged community.", "artworks": [] },
+      "b": { "title": "A Fund for Local Platforms", "text": "Government launches a fund for local gift and community economy platforms", "label": "Government: Commonism scenario", "in_game_effect": "For the next 2 rounds, the transformation team gets +1 to the average score of cards tagged infrastructure.", "artworks": [] }
+    }
+  }
+]

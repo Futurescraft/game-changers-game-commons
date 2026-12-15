@@ -1,0 +1,233 @@
+{
+  "session_type": "documented_session",
+  "identity": {
+    "slug": "regen-alliances-edition",
+    "title": "Regen Alliances Edition"
+  },
+  "timing": {
+    "date_display": "January 2024",
+    "date_iso": "2024-01"
+  },
+  "location": {
+    "context": "Online, Regen Alliances unconference"
+  },
+  "participants": {
+    "teams": [
+      {
+        "name": "Capitalism",
+        "players": [
+          "Jeff Emmett",
+          "Yinesy Mota"
+        ]
+      },
+      {
+        "name": "Commonism",
+        "players": [
+          "Max Semenchuk",
+          "Sune",
+          "Luz Fernando"
+        ],
+        "notes": "second half stand-in for Max"
+      }
+    ]
+  },
+  "board": {
+    "size_wedges": 3,
+    "wedges": [
+      {
+        "buzzword": "REGENERATIVE",
+        "transition_arenas": [
+          "Doughnut Economics",
+          "Ecovillage"
+        ]
+      },
+      {
+        "buzzword": "COOPERATIVE",
+        "transition_arenas": [
+          "Co-Ownership",
+          "Platform Cooperative"
+        ]
+      },
+      {
+        "buzzword": "POST-CARBON",
+        "transition_arenas": [
+          "Carbon Credits",
+          "Renewable Energy"
+        ]
+      }
+    ]
+  },
+  "documented_play": {
+    "edited_transcript_file": null,
+    "event_url": "https://www.youtube.com/watch?v=JY7u1yKdq7c",
+    "notes": "Time-stamped YouTube links for each card move are intended to be wired together with the card gallery so entries for used cards also appear there.",
+    "moves": [
+      {
+        "timestamp": "31:37",
+        "summary": "People are too focused on local resilience",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Wellbeing",
+          "transition_arena": "Self-Care"
+        },
+        "score": 4
+      },
+      {
+        "timestamp": "39:12",
+        "summary": "A structure parallel or a parasite of ...",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Regenerative",
+          "transition_arena": "Ecovillage"
+        },
+        "score": 3
+      },
+      {
+        "timestamp": "45:43",
+        "summary": "Fake news, alternative facts and ...",
+        "player": "Yinesy Mota",
+        "team": null,
+        "field": {
+          "buzzword": "Regenerative",
+          "transition_arena": "Renewable Energy"
+        },
+        "score": 4
+      },
+      {
+        "timestamp": "52:46",
+        "summary": "Hackathon: a cross-disciplinary ...",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Regenerative",
+          "transition_arena": "Renewable Energy"
+        },
+        "score": 5
+      },
+      {
+        "timestamp": "1:02:33",
+        "summary": "Having a bullshit job ...",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Platform Cooperative",
+          "transition_arena": null
+        },
+        "score": 5
+      },
+      {
+        "timestamp": "1:08:01",
+        "summary": "Communities spontaneously ...",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Platform Cooperative",
+          "transition_arena": null
+        },
+        "score": 5
+      },
+      {
+        "timestamp": "1:14:14",
+        "summary": "Technological solutionism",
+        "player": "Yinesy",
+        "team": null,
+        "field": {
+          "buzzword": "Carbon Credits",
+          "transition_arena": null
+        },
+        "score": 5
+      },
+      {
+        "timestamp": "1:18:44",
+        "summary": "You team up with Extinction Rebellion",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Carbon Credits",
+          "transition_arena": null
+        },
+        "score": 6
+      },
+      {
+        "timestamp": "1:27:29",
+        "summary": "Marginalised local initiatives",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Doughnut Economics",
+          "transition_arena": null
+        },
+        "score": 2
+      },
+      {
+        "timestamp": "1:33:37",
+        "summary": "Establish a translocal solidarity",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Doughnut Economics",
+          "transition_arena": null
+        },
+        "score": 5
+      },
+      {
+        "timestamp": "1:42:15",
+        "summary": "Guerrilla theatre group",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Carbon Credits",
+          "transition_arena": null
+        },
+        "score": 4
+      },
+      {
+        "timestamp": "1:48:32",
+        "summary": "Change-makers have erased scaling",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "co-ownership",
+          "transition_arena": null
+        },
+        "score": 4
+      },
+      {
+        "timestamp": "1:53:27",
+        "summary": "Game design initiative promoting ...",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "co-ownership",
+          "transition_arena": null
+        },
+        "score": 4
+      },
+      {
+        "timestamp": "1:59:30",
+        "summary": "Free and open source technologies ...",
+        "player": null,
+        "team": null,
+        "field": {
+          "buzzword": "Platform Cooperative",
+          "transition_arena": null
+        },
+        "score": 3
+      }
+    ]
+  },
+  "summary": {
+    "short_description": "A quick game versioning sprint and playtest, with surprisingly good performances from the players, all but one of whom were new to the game. Team capitalism won by a hair. A rare perfect 6 score by team Commonism on the tagline: “All I got to say is you know where you can stick those carbon credits” by Suneraga.",
+    "notes": "A first more proper online playthrough using a combination of miro (for board and cards) and zoom (for participant voting capability). It’s an experiment, one step toward virtual tabletop sims and open source video conferencing solutions."
+  },
+  "assets": {
+    "edited_transcript_file": null,
+    "board_image_file": null,
+    "event_image_file": null
+  },
+  "links": {
+    "event_url": "https://www.youtube.com/watch?v=JY7u1yKdq7c"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "slug": "panke-gallery-edition",
+  "title": "panke.gallery Edition",
+  "status": "published",
+  "date": "2023-10-28",
+  "format": "hybrid",
+  "location": "Berlin, stand-alone event at panke.gallery",
+  "blurb": "A playthrough curated by Ela Kagel and Rok Kranjc, with the support of Aksioma, U30+ SUPERMARKT Berlin, Platform Coops, Weird Economies and panke.gallery. Team Commonism won.",
+  "summary": "A playthrough curated by Ela Kagel and Rok Kranjc, with the support of Aksioma, U30+ SUPERMARKT Berlin, Platform Coops, Weird Economies, and panke.gallery",
+  "notes": "Highly memorable edition, performances are superb. The dream in terms of putting “alternative economy frontrunners” on the hot seats, and be at the whims of the audience. A first public event experimenting with hybrid format (not the most successfully).",
+  "board": {
+    "size_wedges": 6,
+    "wedges": [
+      {
+        "buzzword": "solidarity",
+        "arenas": [
+          "ubs",
+          "community-currency"
+        ]
+      },
+      {
+        "buzzword": "regenerative",
+        "arenas": [
+          "doughnut",
+          "ecovillage"
+        ]
+      },
+      {
+        "buzzword": "participatory",
+        "arenas": [
+          "something-dao",
+          "participatory-budgeting"
+        ]
+      },
+      {
+        "buzzword": "wellbeing",
+        "arenas": [
+          "happiness",
+          "self-care"
+        ]
+      },
+      {
+        "buzzword": "sharing",
+        "arenas": [
+          "time-bank",
+          "skill-sharing"
+        ]
+      },
+      {
+        "buzzword": "cooperative",
+        "arenas": [
+          "co-ownership",
+          "balanced-job-complex"
+        ]
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "capitalism",
+      "name": "Capitalism",
+      "players": [
+        {
+          "name": "Max Haiven"
+        },
+        {
+          "name": "Beth McCarthy"
+        },
+        {
+          "name": "Yael Sherill"
+        }
+      ]
+    },
+    {
+      "id": "commonism",
+      "name": "Commonism",
+      "players": [
+        {
+          "name": "Ela Kagel"
+        },
+        {
+          "name": "Philip Horst"
+        },
+        {
+          "name": "Laura Lotti"
+        }
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "main",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=inFWCoyXwG4",
+      "video_id": "inFWCoyXwG4",
+      "transcript": "transcript.vtt",
+      "transcript_untimed": "transcript.txt"
+    }
+  ],
+  "assets": {
+    "board_image": "board.png",
+    "event_image": "event.jpg"
+  },
+  "links": {
+    "event": "https://www.panke.gallery/event/game-changers-the-game",
+    "extras": "https://gamechangers.wiki/editions/panke-gallery"
+  },
+  "credits": "Facilitated by Rok Kranjc. A prototype documentation format created in collaboration with artist and media designer Pablo Somonte Ruano.",
+  "provenance": {
+    "tool": "gc-session migrate-legacy",
+    "sources": [
+      "assets/edition/past editions/panke gallery edition/panke-gallery-edition.json",
+      "data/sources/panke-gallery-edition.proceedings.json (from gamechangers.wiki/editions/panke-gallery)",
+      "legacy/src/app.js (documentedUses)"
+    ]
+  }
+}

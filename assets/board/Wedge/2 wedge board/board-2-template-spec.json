@@ -1,0 +1,51 @@
+{
+  "name": "game-commons-board-2",
+  "version": "1.1.0",
+  "viewBox": [0, 0, 1509, 825],
+  "derived_from": {
+    "pdf": "GAMECHANGERS_4-fields.pdf",
+    "page": 1,
+    "referenceScreenshot": "wedge-2.png",
+    "notes": "This exact-match version uses the supplied 2-wedge board art as the shell inside the SVG and places the editable wedge text as true SVG nodes on top. The side horse and briefcase tokens are omitted, matching the provided stripped screenshot."
+  },
+  "wedgeIndexMap": [
+    { "index": 0, "position": "bottom", "orientation": "upright", "prefix": "wedge-0" },
+    { "index": 1, "position": "top", "orientation": "rotated-180", "prefix": "wedge-1" }
+  ],
+  "textIds": {
+    "0": {
+      "buzzword": "wedge-0-buzzword-text",
+      "arenaLeft": "wedge-0-arena-left-text",
+      "arenaRight": "wedge-0-arena-right-text"
+    },
+    "1": {
+      "buzzword": "wedge-1-buzzword-text",
+      "arenaLeft": "wedge-1-arena-left-text",
+      "arenaRight": "wedge-1-arena-right-text"
+    }
+  },
+  "slotIds": {
+    "0": {
+      "buzzword": "wedge-0-buzzword-slot",
+      "arenaLeft": "wedge-0-arena-left-slot",
+      "arenaRight": "wedge-0-arena-right-slot"
+    },
+    "1": {
+      "buzzword": "wedge-1-buzzword-slot",
+      "arenaLeft": "wedge-1-arena-left-slot",
+      "arenaRight": "wedge-1-arena-right-slot"
+    }
+  },
+  "slotBounds": {
+    "0": {
+      "buzzword": { "x": 482, "y": 425, "width": 547, "height": 61 },
+      "arenaLeft": { "x": 481, "y": 510, "width": 262, "height": 251 },
+      "arenaRight": { "x": 767, "y": 511, "width": 262, "height": 251 }
+    },
+    "1": {
+      "buzzword": { "x": 482, "y": 314, "width": 547, "height": 61 },
+      "arenaLeft": { "x": 482, "y": 38, "width": 262, "height": 250 },
+      "arenaRight": { "x": 768, "y": 39, "width": 261, "height": 250 }
+    }
+  }
+}

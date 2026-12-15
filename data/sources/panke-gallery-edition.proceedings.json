@@ -1,0 +1,46 @@
+{
+  "_comment": "Hand-curated from the published write-up at https://gamechangers.wiki/editions/panke-gallery/ (Proceedings section) and confirmed by the project owner. Input to `gc-session migrate-legacy`; timestamps, quotes and card links for 13 moves come from the legacy app instead.",
+  "retrieved": "2026-10-21",
+  "skipped_lightning_rounds": [5],
+  "roster": [
+    { "id": "capitalism", "name": "Capitalism", "players": ["Max Haiven", "Beth McCarthy", "Yael Sherill"] },
+    { "id": "commonism", "name": "Commonism", "players": ["Ela Kagel", "Philip Horst", "Laura Lotti"] }
+  ],
+  "moves": [
+    { "round": 1, "team": "capitalism", "field": "Happiness", "score": 4, "dice_roll": 1, "player": "Max Haiven" },
+    { "round": 1, "team": "commonism", "field": "Happiness", "score": 4, "dice_roll": 4, "player": "Ela Kagel", "player_inferred": true,
+      "card_unknown": true, "card_note": "the players could not recall which card" },
+    { "round": 2, "team": "capitalism", "field": "Skill-sharing Platform", "score": 3, "dice_roll": 1, "player": "Beth McCarthy", "player_inferred": true,
+      "card_unknown": true, "card_note": "the card was removed from the archive" },
+    { "round": 2, "team": "commonism", "field": "Skill-sharing Platform", "score": 5, "dice_roll": 2, "player": "Philip Horst" },
+    { "round": 3, "team": "capitalism", "field": "Co-ownership", "score": 2, "dice_roll": 6, "player": "Yael Sherill" },
+    { "round": 3, "team": "commonism", "field": "Co-ownership", "score": 3, "dice_roll": 1, "player": "Laura Lotti", "player_inferred": true,
+      "card": "intervention-22", "card_note": "card text read aloud in the write-up" },
+    { "round": 4, "team": "capitalism", "field": "Universal Basic Something", "score": 3, "dice_roll": 5, "player": "Max Haiven" },
+    { "round": 4, "team": "commonism", "field": "Universal Basic Something", "score": 4, "dice_roll": 1, "player": "Ela Kagel" },
+    { "round": 5, "team": "capitalism", "field": "Doughnut Economics", "score": 5, "dice_roll": 5, "player": "Beth McCarthy", "player_inferred": true,
+      "card": "challenge-21", "card_note": "card text read aloud in the write-up" },
+    { "round": 5, "team": "commonism", "field": "Doughnut Economics", "score": 4, "dice_roll": 2, "player": "Philip Horst" },
+    { "round": 6, "team": "capitalism", "field": "Participatory Budgeting", "score": 3, "dice_roll": 5, "player": "Yael Sherill" },
+    { "round": 6, "team": "commonism", "field": "Participatory Budgeting", "score": 4, "dice_roll": 4, "player": "Laura Lotti" },
+    { "round": 7, "team": "capitalism", "field": "Self-Care", "score": 3, "dice_roll": 6, "player": "Max Haiven", "player_inferred": true,
+      "card_unknown": true, "card_note": "the players could not recall which card" },
+    { "round": 7, "team": "commonism", "field": "Self-Care", "score": 3, "dice_roll": 3, "player": "Ela Kagel", "player_inferred": true,
+      "card": "intervention-18", "card_inferred": true, "card_note": "Ela proposes 'a spontaneous hackathon'; card text not read aloud" },
+    { "round": 8, "team": "capitalism", "field": "Time Bank", "score": 3, "dice_roll": 2, "player": "Beth McCarthy" },
+    { "round": 8, "team": "commonism", "field": "Time Bank", "score": 3, "dice_roll": 4, "player": "Philip Horst" },
+    { "round": 9, "team": "capitalism", "field": "Balanced Job Complex", "score": 3, "dice_roll": 4, "player": "Yael Sherill" },
+    { "round": 9, "team": "commonism", "field": "Balanced Job Complex", "score": 4, "dice_roll": 5, "player": "Laura Lotti" },
+    { "round": 10, "team": "capitalism", "field": "Ecovillage", "score": 4, "dice_roll": 5, "player": "Max Haiven", "player_inferred": true,
+      "card_unknown": true, "card_note": "the players could not recall which card" },
+    { "round": 10, "team": "commonism", "field": "Ecovillage", "score": 4, "dice_roll": 2, "player": "Ela Kagel" }
+  ],
+  "events": [
+    { "type": "lightning", "round": 1, "field": "Happiness", "winner": "capitalism" },
+    { "type": "lightning", "round": 2, "field": "Skill-sharing Platform", "winner": "commonism" },
+    { "type": "wheel", "after_round": 6, "roll": 5, "label": "Trojan Horse", "effect": "Commonists pick one field where both teams succeeded and claim it." },
+    { "type": "wheel", "after_round": 7, "roll": 2, "label": "Co-optation", "effect": "Capitalists pick one field where both teams succeeded and claim it." },
+    { "type": "wheel", "after_round": 8, "roll": 6, "label": "Intervention", "effect": "Commonists draw one extra intervention card, usable once at any time." },
+    { "type": "wheel", "after_round": 9, "label": "Wildcard: Not Mark Zuckerberg (the extraterrestrial)", "effect": "Team Capitalism takes one card from each opponent player." }
+  ]
+}

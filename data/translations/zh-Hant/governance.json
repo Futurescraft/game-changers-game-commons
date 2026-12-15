@@ -1,0 +1,839 @@
+{
+ "themes": [
+  {
+   "id": "theme-degrowth",
+   "title": "去成長的未來",
+   "description": "演練讓知足變得令人嚮往的路徑。"
+  },
+  {
+   "id": "theme-platform",
+   "title": "平台合作主義",
+   "description": "共同擁有技術堆疊，而不是租用它。"
+  },
+  {
+   "id": "theme-crypto",
+   "title": "加密共有資源",
+   "description": "為了集體利益而治理代幣與帳本。"
+  },
+  {
+   "id": "theme-regencities",
+   "title": "再生城市",
+   "description": "以再生而非榨取為方向的城市代謝。"
+  },
+  {
+   "id": "theme-publishing",
+   "title": "後資本主義出版",
+   "description": "重新思考創作者的流通、署名與收益。"
+  },
+  {
+   "id": "theme-capitalism-commonism",
+   "title": "資本主義對共有主義",
+   "teams": [
+    "資本主義",
+    "共有主義"
+   ],
+   "topic": "所有權",
+   "description": "所有人賴以為生的東西，該私人擁有，還是共同持有？"
+  },
+  {
+   "id": "theme-green-degrowth",
+   "title": "綠色成長對去成長",
+   "teams": [
+    "綠色成長",
+    "去成長"
+   ],
+   "topic": "生態",
+   "description": "經濟能轉為綠色，同時繼續成長嗎？"
+  },
+  {
+   "id": "theme-crypto-libertarians",
+   "title": "加密自由意志主義者對加密共有主義者",
+   "teams": [
+    "加密自由意志主義者",
+    "加密共有主義者"
+   ],
+   "topic": "加密貨幣",
+   "description": "帳本是讓人在其中博弈的市場，還是大家共享的機構？"
+  },
+  {
+   "id": "theme-vectoralists-hackers",
+   "title": "向量階級對駭客",
+   "teams": [
+    "向量階級",
+    "駭客"
+   ],
+   "topic": "階級與資料",
+   "description": "現在的生產所依賴的資料、程式碼與管道，歸誰所有？"
+  },
+  {
+   "id": "theme-gig-coops",
+   "title": "零工平台對平台合作社",
+   "teams": [
+    "零工平台",
+    "平台合作社"
+   ],
+   "topic": "勞動",
+   "description": "做這份工作的人，應該擁有這個應用程式嗎？"
+  },
+  {
+   "id": "theme-care",
+   "title": "照護市場對照護共有資源",
+   "teams": [
+    "照護市場",
+    "照護共有資源"
+   ],
+   "topic": "女性主義",
+   "description": "誰在做維繫生命的工作，又是誰拿到報酬？"
+  },
+  {
+   "id": "theme-nature-rights",
+   "title": "自然資本對自然權利",
+   "teams": [
+    "自然資本",
+    "自然權利"
+   ],
+   "topic": "多物種",
+   "description": "河流是法律上的人，還是資產負債表上的一項資產？"
+  },
+  {
+   "id": "theme-ai",
+   "title": "AI 圈地對 AI 共有資源",
+   "teams": [
+    "AI 圈地",
+    "AI 共有資源"
+   ],
+   "topic": "科技",
+   "description": "用所有人的文字與藝術訓練出來的模型，歸誰所有？"
+  },
+  {
+   "id": "theme-reparations",
+   "title": "氣候援助對氣候賠償",
+   "teams": [
+    "氣候援助",
+    "氣候賠償"
+   ],
+   "topic": "去殖民",
+   "description": "富裕國家提供的氣候資金，是贈與，還是債務？"
+  },
+  {
+   "id": "theme-creative-city",
+   "title": "創意城市對文化共有資源",
+   "teams": [
+    "創意城市",
+    "文化共有資源"
+   ],
+   "topic": "藝術與社會",
+   "description": "當藝術讓一個社區變得搶手，誰會受益？"
+  },
+  {
+   "id": "theme-open-knowledge",
+   "title": "付費牆知識對開放知識",
+   "teams": [
+    "付費牆知識",
+    "開放知識"
+   ],
+   "topic": "開放原始碼",
+   "description": "我們所知的一切由誰出錢，又是誰能閱讀與再利用？"
+  }
+ ],
+ "pairings": [
+  {
+   "id": "pair-green-vs-degrowth",
+   "title": "綠色成長對去成長",
+   "description": "效率的敘事對上知足的論證。"
+  },
+  {
+   "id": "pair-capitalism-commonism",
+   "title": "資本主義對共有主義",
+   "description": "榨取式的積累遇上合作式的供給。"
+  },
+  {
+   "id": "pair-vectoralists-hackers",
+   "title": "向量階級對駭客",
+   "description": "專有的技術堆疊對上解放的技術堆疊。"
+  },
+  {
+   "id": "pair-civic-tech",
+   "title": "平台國家對公民科技",
+   "description": "中心化的平台邏輯對上公民主導的協定。"
+  }
+ ],
+ "proposals": [
+  {
+   "id": "prop-localization-batch",
+   "title": "在地化批次：介面與核心牌組",
+   "description": "為一個新的語言社群，翻譯並在地化介面與一副可遊玩的牌組。"
+  },
+  {
+   "id": "prop-artwork-commission",
+   "title": "卡牌圖像委託：一組 6 張卡牌",
+   "description": "委託一批插畫，用藝術家創作的視覺取代暫代的卡牌圖像。"
+  },
+  {
+   "id": "prop-community-edition",
+   "title": "社群主導版本的種子基金",
+   "description": "為一個夥伴團體提供種子支持，讓他們共同策展，並圍繞自己的鬥爭與詞彙，為一個版本製作原型。"
+  },
+  {
+   "id": "prop-platform-maintenance",
+   "title": "平台維護與技術管理",
+   "description": "修正錯誤、主機代管、升級，並讓典藏庫保持穩定。本月籌得的任何金額都會直接分配。"
+  },
+  {
+   "id": "prop-documentation",
+   "title": "記錄與共有資源審核",
+   "description": "讓共有資源保持可讀的隱形勞動：編輯筆記、審查投稿、維護詮釋資料。"
+  },
+  {
+   "id": "prop-subtitles-es",
+   "title": "「激進與自由派豐裕」錄影的字幕與西班牙文逐字稿",
+   "description": "為 11 月 1 日場次的錄影製作英文字幕、西班牙文逐字稿與西班牙文字幕，每一項都由人工審校。",
+   "breakdown": [
+    {
+     "label": "英文字幕與審校"
+    },
+    {
+     "label": "西班牙文逐字稿"
+    },
+    {
+     "label": "西班牙文字幕"
+    }
+   ],
+   "who": "由記錄小組提出",
+   "returns": "字幕與逐字稿會依共有授權收入典藏庫。",
+   "deadline": "投票於 12 月 21 日截止"
+  },
+  {
+   "id": "prop-mandarin",
+   "title": "華語介面與核心牌組，供台北活動使用",
+   "description": "繁體中文的介面與核心牌組，趕在 12 月 11 日的活動前完成。",
+   "breakdown": [
+    {
+     "label": "介面翻譯與審校"
+    },
+    {
+     "label": "核心牌組翻譯與審校"
+    },
+    {
+     "label": "十組印刷試印本"
+    }
+   ],
+   "who": "由翻譯小組提出",
+   "returns": "兩份翻譯都會發布在共有資源中，可自由列印。",
+   "deadline": "已決定。依工作交付進度付款"
+  },
+  {
+   "id": "prop-slovenian",
+   "title": "核心牌組的斯洛維尼亞語翻譯",
+   "description": "核心牌組的所有卡牌都翻成斯洛維尼亞語，並由第二個人從頭讀過一遍。",
+   "breakdown": [
+    {
+     "label": "翻譯"
+    },
+    {
+     "label": "第二次審讀"
+    }
+   ],
+   "who": "由社群中的一位翻譯者提出",
+   "returns": "斯洛維尼亞語牌組會發布在共有資源中，可自由列印。",
+   "deadline": "已決定。依工作交付進度付款"
+  },
+  {
+   "id": "prop-green-party",
+   "title": "為地方綠黨準備的印刷牌組與一位主持人",
+   "description": "Radical Abundance 分支的一項行動，為一個正在擬定政綱的地方綠黨舉辦工作坊，並留下牌組給他們。",
+   "breakdown": [
+    {
+     "label": "二十組印刷牌組"
+    },
+    {
+     "label": "一位主持人，負責一場工作坊"
+    },
+    {
+     "label": "場地與交通"
+    }
+   ],
+   "who": "由 Radical Abundance 分支的共同管理者提出",
+   "returns": "工作坊會記錄在典藏庫，團體做出的成果則依授權條款分享。",
+   "deadline": "投票於 12 月 21 日截止"
+  },
+  {
+   "id": "prop-opening-fees",
+   "title": "開幕場次的酬勞",
+   "description": "一位主持人、三位評論者、一位研究者與一位藝術家，為一場正式場次。玩家的酬勞、字幕與主機代管不包含在這個數字內。",
+   "breakdown": [
+    {
+     "label": "主持人"
+    },
+    {
+     "label": "三位評論者，每位 150"
+    },
+    {
+     "label": "研究者"
+    },
+    {
+     "label": "藝術家"
+    }
+   ],
+   "who": "由策展人提出",
+   "returns": "這場場次會記錄在典藏庫，並取得玩家與其他相關人士的同意。",
+   "deadline": "投票於 12 月 21 日截止"
+  },
+  {
+   "id": "prop-prompt-artwork",
+   "title": "為社群所選提示語製作的圖像",
+   "description": "在社群選定提示語後，向藝術家付款。這是場次酬勞中屬於藝術家的那一項，單獨投票，好讓藝術家能提早開始。",
+   "breakdown": [
+    {
+     "label": "一位藝術家、一幅圖像，可直接印刷"
+    }
+   ],
+   "who": "由策展人提出",
+   "returns": "這張卡牌與它的圖像，依授權條款向所有人釋出。",
+   "deadline": "投票於 12 月 21 日截止"
+  },
+  {
+   "id": "prop-seed-school",
+   "title": "讓學校或青年團體打造自己版本的種子基金",
+   "description": "給想要圍繞自身鬥爭與語言製作版本的團體，一個小小的起步。",
+   "breakdown": [
+    {
+     "label": "三場工作坊的主持"
+    },
+    {
+     "label": "印刷牌組與材料"
+    },
+    {
+     "label": "記錄"
+    }
+   ],
+   "who": "由社群中的一位老師提出",
+   "returns": "這個版本依授權條款分享並加以記錄，讓其他團體可以從它出發。",
+   "deadline": "投票於 12 月 21 日截止"
+  }
+ ],
+ "fundedLastMonth": [
+  {
+   "id": "last-docs-moderation",
+   "title": "記錄與審核週期",
+   "outcome": "場次筆記經過編輯、標籤，並連同更新後的詮釋資料發布。"
+  },
+  {
+   "id": "last-artwork-prototype",
+   "title": "原型圖像委託",
+   "outcome": "交付了一組試辦的三張卡牌，用來取代暫代圖像。"
+  },
+  {
+   "id": "last-platform-sprint",
+   "title": "平台維護衝刺",
+   "outcome": "完成主機升級與錯誤修正。"
+  },
+  {
+   "id": "last-captioning",
+   "title": "一場錄製場次的字幕",
+   "outcome": "字幕與逐字稿整理涵蓋了一場錄製的場次。"
+  }
+ ],
+ "patronage": [
+  {
+   "id": "pat-atmospheric-relay",
+   "title": "河口上空的風箏",
+   "artist": {
+    "bio": "運用天氣資料與孔版印刷（Risograph）創作的版畫家。"
+   },
+   "ask_note": "兩週的工作室時間來創作這件作品，附上署名與可直接印刷的檔案。",
+   "text": "志工放飛風箏，載著便宜的空氣品質感測器飛越河口。他們的讀數公開後，工廠自己的數字突然受到質疑。",
+   "prompt": {
+    "by": "一位研究者",
+    "label": "為開幕場次委託"
+   },
+   "showcase": {
+    "title": "Grassroot Balloon Mapping",
+    "creator": "Muse Fablab",
+    "licence": "CC BY-SA 2.0"
+   },
+   "effect": {
+    "mechanic": "洩漏",
+    "name": "洩漏",
+    "params": {
+     "target": "抽牌的隊伍"
+    },
+    "text": "一次，抽到這張卡牌的隊伍可以查看一位對手的手牌。",
+    "why": "感測器的讀數把本該保密的事公諸於世。"
+   }
+  },
+  {
+   "id": "pat-climate-shock-window",
+   "title": "只有一天的預警",
+   "artist": {
+    "bio": "從社區廣播故事中汲取靈感的插畫家。"
+   },
+   "ask_note": "兩週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "洪水預警只提前一天發出。每一位行動者都得即興應對，而預報還在不斷改變。",
+   "prompt": {
+    "by": "一位社群成員",
+    "label": "開幕場次的公開徵件"
+   },
+   "showcase": {
+    "title": "NASA Space Apps 洪水預測團隊，Kumasi",
+    "creator": "Pnlarbi",
+    "licence": "CC BY-SA 4.0"
+   },
+   "effect": {
+    "name": "時間擠壓",
+    "params": {
+     "target": "雙方"
+    },
+    "text": "在接下來的 2 回合，雙方隊伍每次行動都會減少 20 秒的敘事計時器時間。",
+    "why": "一天的時間不夠準備一個故事。"
+   }
+  },
+  {
+   "id": "pat-cooperative-threshold",
+   "title": "合作社的門檻",
+   "artist": {
+    "bio": "勞工合作社中的紡織設計師。"
+   },
+   "ask_note": "一週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "勞工與鄰居組成合作社與社區中心，直到共同擁有成為謀生的尋常方式。",
+   "prompt": {
+    "by": "一場次的策展人",
+    "label": "策展人的委託"
+   },
+   "showcase": {
+    "title": "太陽龐克社區中心",
+    "creator": "The.lemonaut.ukr",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pat-crisis-rehearsal",
+   "title": "危機演練",
+   "artist": {
+    "bio": "概念藝術家，同時是大夜班護理師。"
+   },
+   "ask_note": "三週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "一場危機演習在公開場合上演。人們演出緊急狀況並互換角色，直到計畫的弱點浮現。",
+   "prompt": {
+    "by": "一位觀眾",
+    "label": "在一場次中提交"
+   },
+   "showcase": {
+    "title": "被壓迫者劇場工作坊，New York",
+    "creator": "Jonathan McIntosh (Thehero)",
+    "licence": "CC BY-SA 3.0"
+   },
+   "effect": {
+    "name": "傳麥克風",
+    "params": {
+     "target": "雙方"
+    },
+    "text": "在接下來的 2 回合，雙方隊伍的每一次行動，都必須由不是上一次講述者的玩家來講述。",
+    "why": "演習中每個人都輪流扮演每個角色。"
+   }
+  },
+  {
+   "id": "pat-extractive-lock-in",
+   "title": "榨取式的鎖定",
+   "artist": {
+    "bio": "處理土地與水資源爭議的壁畫家。"
+   },
+   "ask_note": "兩週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "早已回收成本的礦場、管線與發電廠，讓保護它們的政治繼續維持原樣。",
+   "prompt": {
+    "by": "一位研究者",
+    "label": "為開幕場次委託"
+   },
+   "showcase": {
+    "title": "Garzweiler 露天礦場的斗輪挖掘機",
+    "creator": "Arne Müseler",
+    "licence": "CC BY-SA 3.0 DE"
+   }
+  },
+  {
+   "id": "pat-growth-dependency",
+   "title": "對成長的依賴",
+   "artist": {
+    "bio": "漫畫家與小誌組織者。"
+   },
+   "ask_note": "兩週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "預算、退休金與工作都仰賴成長，於是每個機構都得跑得更快，才能留在原地。",
+   "prompt": {
+    "by": "一位社群成員",
+    "label": "開幕場次的公開徵件"
+   },
+   "showcase": {
+    "title": "站在跑輪上的倉鼠",
+    "creator": "Rlicul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pat-meshwork-remedies",
+   "title": "街頭醫護",
+   "artist": {
+    "bio": "插畫家與樸門永續設計的學生。"
+   },
+   "ask_note": "三週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "社區裡的醫護彼此培訓、分享有效的做法，並公開筆記讓任何人複製。",
+   "prompt": {
+    "by": "一位觀眾",
+    "label": "在一場次中提交"
+   },
+   "showcase": {
+    "title": "街頭醫護，Paris",
+    "creator": "Thomon",
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pat-mutual-aid-infrastructures",
+   "title": "互助基礎設施",
+   "artist": {
+    "bio": "與社區廚房合作的畫家。"
+   },
+   "ask_note": "畫布、顏料與一個月的工作。",
+   "text": "鄰居們建立起在市場之外運作的食物、照護與交通網路。",
+   "prompt": {
+    "by": "一位社群成員",
+    "label": "開幕場次的公開徵件"
+   },
+   "showcase": {
+    "title": "我們只有彼此：互助",
+    "creator": "N.O. Bonzo",
+    "licence": "公有領域"
+   }
+  },
+  {
+   "id": "pat-narrative-breakdown",
+   "title": "敘事的崩解",
+   "artist": {
+    "bio": "數位拼貼藝術家。"
+   },
+   "ask_note": "兩週的拼貼工作。",
+   "text": "每個群體讀到的頭條都不一樣，因此沒有一套共同的說法可以作為行動的依據。",
+   "prompt": {
+    "by": "一場次的策展人",
+    "label": "策展人的委託"
+   },
+   "showcase": {
+    "title": "Athens 的報攤",
+    "creator": "athenswalk",
+    "licence": "CC0"
+   }
+  },
+  {
+   "id": "pat-platform-capture",
+   "title": "平台的俘虜",
+   "artist": {
+    "bio": "插畫家與開放原始碼貢獻者。"
+   },
+   "ask_note": "兩週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "本可服務共有資源的數位基礎設施，被少數平台公司買下並設下門檻。",
+   "prompt": {
+    "by": "Game Commons 共有基金",
+    "label": "委託的提示語"
+   },
+   "showcase": {
+    "title": "Google 資料中心，The Dalles, Oregon",
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pat-post-growth-signal",
+   "title": "後成長羅盤",
+   "artist": {
+    "bio": "版畫家與手工裝訂師。"
+   },
+   "ask_note": "一週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "text": "一座城市以羅盤取代它的 GDP 數字，其中有人人都站得住的社會底線，也有無人能突破的生態上限。",
+   "prompt": {
+    "by": "一位社群成員",
+    "label": "開幕場次的公開徵件"
+   },
+   "showcase": {
+    "title": "社會與地球界限的甜甜圈",
+    "creator": "Kate Raworth / DoughnutEconomics",
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pat-parallel-commons-infrastructure",
+   "title": "平行共有基礎設施",
+   "for_card_title": "平行共有基礎設施",
+   "text": "一個與經濟／治理平行、或寄生於其上的結構，人們可以選擇加入，而當有足夠數量的參與者時便會啟動。",
+   "prompt": {
+    "label": "玩家投稿，「從共有資源到 NFT」版本"
+   },
+   "commissioned_by": "Rok Kranjc，用來取代 AI 製作的暫代圖像",
+   "note": "一幅人工製作的圖像，用來取代暫代圖像。如果獲得資助，它會作為一個版本加入這張卡牌，而得票最多的版本就是預設顯示的版本。這項贊助本身就像這張卡牌：人們選擇加入，當足夠多的人加入後便會啟動。",
+   "artist": {
+    "bio": "以真菌與菌絲網路為題材創作的插畫家。"
+   },
+   "ask_note": "兩週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "showcase": {
+    "title": "真菌如根般的菌絲體",
+    "creator": "FungiFriendly",
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pat-platform-outage",
+   "title": "平台當機",
+   "text": "所有人用來協調的平台一整個星期陷入黑暗。目前領先的一方必須說明什麼撐住了、什麼崩潰了。",
+   "prompt": {
+    "label": "公開徵件，開幕場次"
+   },
+   "artist": {
+    "bio": "孔版印刷師與小誌創作者。"
+   },
+   "ask_note": "兩週的工作室時間用來創作圖像，並附上署名與可直接印刷的檔案。",
+   "effect": {
+    "name": "事件線索",
+    "params": {
+     "target": "雙方",
+     "variant": "卡牌"
+    },
+    "text": "平台陷入黑暗。其他一切都不變，但在接下來的 2 次行動中，每個故事都必須說明什麼撐住了、什麼崩潰了。",
+    "why": "如同卡牌所要求的，由敘事來完成這項工作，規則維持不變。"
+   },
+   "showcase": {
+    "title": "PDC 伺服器機房，Royal Institute of Technology, Stockholm",
+    "creator": "Johan Fredriksson (Esquilo)",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pat-invisible-ledger",
+   "title": "隱形的帳本",
+   "text": "無法被標價的東西不會出現在帳本裡，所以它也不會出現在論證裡。",
+   "prompt": {
+    "by": "一位研究者",
+    "label": "由 Game Commons 基金為開幕場次委託的研究者"
+   },
+   "commissioned_by": "Game Commons 基金",
+   "artist": {
+    "bio": "資訊設計師與插畫家。"
+   },
+   "ask_note": "最後的線稿與色彩。",
+   "showcase": {
+    "title": "女帽店帳簿，第 105 頁",
+    "creator": "William Samuel Clark",
+    "licence": "公有領域"
+   }
+  },
+  {
+   "id": "pat-care-strike-fund",
+   "title": "照護罷工基金",
+   "text": "把錢集中起來，讓照護者可以一起停工一天，而不會損失一天的薪水。",
+   "prompt": {
+    "by": "策展人的委託",
+    "label": "由策展人為一場次委託"
+   },
+   "commissioned_by": "一場次的策展人",
+   "artist": {
+    "bio": "以紡織圖案創作的版畫家。"
+   },
+   "ask_note": "印版與紙張。",
+   "showcase": {
+    "title": "護理師在 University Medical Center 外罷工，New Orleans，五一勞動節",
+    "creator": "Infrogmation",
+    "licence": "CC BY-SA 4.0"
+   },
+   "claim_note": "攝影者同意，每筆捐款的 20% 歸給畫面中人們的罷工基金。"
+  },
+  {
+   "id": "pat-technocratic-consultation",
+   "title": "技術官僚式諮詢",
+   "edition": "激進與自由派豐裕版本，Games Transformed 2026",
+   "text": "公民參與被縮減成技術官僚式的諮詢，沒有做出決定、也沒有確保決定被落實的權力。",
+   "prompt": {
+    "by": "提議納入版本",
+    "location": "靈感來自《Radical Abundance》中的這段文字，第 51 頁",
+    "note": "書中的一項提議。請 Abundance 團隊（Keir Milburn 與 Bertie Russell）確認或修改。"
+   },
+   "commissioned_by": "Rok Kranjc 與 Abundance 團隊",
+   "artist": {
+    "bio": "從事競選宣傳圖像的絲網印刷師。"
+   },
+   "ask_note": "Radical Abundance 基金為使用這張卡牌的行動所需的款項。",
+   "showcase": {
+    "title": "Mississippi River Commission 公聽會，Alton, Illinois",
+    "creator": "U.S. Army Corps of Engineers",
+    "licence": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pat-asset-manager-rule",
+   "title": "資產管理公司的統治",
+   "edition": "激進與自由派豐裕版本，Games Transformed 2026",
+   "text": "資產管理公司治理著水、能源、交通、農地與照護，卻沒有民主的問責。",
+   "prompt": {
+    "by": "提議納入版本",
+    "location": "靈感來自《Radical Abundance》中的這段文字，第 97 頁",
+    "note": "書中的一項提議。請 Abundance 團隊（Keir Milburn 與 Bertie Russell）確認或修改。"
+   },
+   "commissioned_by": "Rok Kranjc 與 Abundance 團隊",
+   "artist": {
+    "bio": "描繪建築與基礎設施的插畫家。"
+   },
+   "ask_note": "Radical Abundance 基金為使用這張卡牌的行動所需的款項。",
+   "showcase": {
+    "title": "BlackRock 總部入口，New York",
+    "creator": "Jim.henderson，透視校正由 Dontworry 完成",
+    "licence": "公有領域"
+   }
+  },
+  {
+   "id": "pat-power-to-decide",
+   "title": "決定的權力",
+   "edition": "激進與自由派豐裕版本，Games Transformed 2026",
+   "text": "賦予居民的權力，不只是提出訴求，而是決定、執行、監督並落實集體的計畫。",
+   "prompt": {
+    "by": "提議納入版本",
+    "location": "靈感來自《Radical Abundance》中的這段文字，第 51 頁",
+    "note": "書中的一項提議。請 Abundance 團隊（Keir Milburn 與 Bertie Russell）確認或修改。"
+   },
+   "commissioned_by": "Rok Kranjc 與 Abundance 團隊",
+   "artist": {
+    "bio": "勞工合作社中的插畫家。"
+   },
+   "ask_note": "Radical Abundance 基金為使用這張卡牌的行動所需的款項。",
+   "showcase": {
+    "title": "Landsgemeinde Glarus 2006",
+    "creator": "Adrian Sulc",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pat-common-ownership-of-infrastructure",
+   "title": "基礎設施的共同所有",
+   "edition": "激進與自由派豐裕版本，Games Transformed 2026",
+   "text": "把關鍵的基礎設施從資產管理公司手中，轉移到具有民主問責的公共共有所有制。",
+   "prompt": {
+    "by": "提議納入版本",
+    "location": "靈感來自《Radical Abundance》中的這段文字，第 97 頁",
+    "note": "書中的一項提議。請 Abundance 團隊（Keir Milburn 與 Bertie Russell）確認或修改。"
+   },
+   "commissioned_by": "Rok Kranjc 與 Abundance 團隊",
+   "artist": {
+    "bio": "漫畫家與地圖繪製者。"
+   },
+   "ask_note": "Radical Abundance 基金為使用這張卡牌的行動所需的款項。",
+   "showcase": {
+    "title": "Eau de Paris 的公共飲水機",
+    "creator": "Romainbehar",
+    "licence": "CC0 1.0"
+   }
+  }
+ ],
+ "cycle": {
+  "current": "貢獻",
+  "month": "12 月",
+  "open_now": [
+   {
+    "id": "nominate",
+    "label": "推薦一位玩家、研究者或藝術家",
+    "closes": "12 月 14 日截止"
+   },
+   {
+    "id": "theme",
+    "label": "支持之後場次的主題",
+    "closes": "整個月都開放"
+   },
+   {
+    "id": "card",
+    "label": "為這個主題投稿一張卡牌",
+    "closes": "12 月 14 日截止"
+   },
+   {
+    "id": "prompt",
+    "label": "支持為社群提示語支付圖像費用的提案",
+    "closes": "投票從 12 月 15 日到 21 日"
+   }
+  ]
+ },
+ "candidates_note": "這些是虛構的範例，說明一項推薦如何推進。他們不是真實的人，也沒有人被詢問過。",
+ "candidates": [
+  {
+   "id": "example-1",
+   "name": "Mira Tolland",
+   "tags": [
+    "遊戲設計",
+    "社會形式"
+   ]
+  },
+  {
+   "id": "example-2",
+   "name": "Tomas Reyes",
+   "tags": [
+    "政治理論",
+    "寫作"
+   ]
+  },
+  {
+   "id": "example-3",
+   "name": "Ife Okoro",
+   "tags": [
+    "藝術",
+    "氣候"
+   ]
+  },
+  {
+   "id": "example-4",
+   "name": "Lena Hartmann",
+   "tags": [
+    "政治經濟學",
+    "組織工作"
+   ]
+  },
+  {
+   "id": "example-5",
+   "name": "Dara Novak",
+   "tags": [
+    "激進想像",
+    "寫作"
+   ]
+  },
+  {
+   "id": "example-6",
+   "name": "Sven Lindqvist",
+   "tags": [
+    "研究",
+    "制度"
+   ]
+  },
+  {
+   "id": "example-7",
+   "name": "Noor Haddad",
+   "tags": [
+    "共有資源",
+    "再生經濟"
+   ]
+  },
+  {
+   "id": "example-8",
+   "name": "Pia Castellanos",
+   "tags": [
+    "理論",
+    "藝術世界"
+   ]
+  },
+  {
+   "id": "example-9",
+   "name": "Jonas Weiss",
+   "tags": [
+    "策展",
+    "網路文化"
+   ]
+  }
+ ],
+ "played_themes": [
+  {
+   "id": "theme-abundance",
+   "title": "自由派豐裕對激進豐裕",
+   "played": "2026 年 11 月 1 日"
+  }
+ ]
+}

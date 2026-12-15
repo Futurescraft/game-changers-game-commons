@@ -1,0 +1,14 @@
+**/node_modules
+**/.svelte-kit
+**/build
+**/build-static
+**/test-results
+platform/var
+legacy
+src
+docs
+tools
+assets/edition
+assets/guides
+assets/reference
+.env

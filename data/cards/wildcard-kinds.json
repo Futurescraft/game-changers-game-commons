@@ -1,0 +1,13 @@
+{
+  "_comment": "Wildcard kind: 'regular' (a fixed change of conditions) or 'scenario' (a large shift whose outcome depends on who is leading). The scenario wildcards live in scenarios.json, with their two outcome cards each; only regular wildcards are listed here.",
+  "wildcard-02": "regular",
+  "wildcard-03": "regular",
+  "wildcard-04": "regular",
+  "wildcard-05": "regular",
+  "wildcard-06": "regular",
+  "wildcard-07": "regular",
+  "wildcard-08": "regular",
+  "wildcard-09": "regular",
+  "wildcard-10": "regular",
+  "wildcard-11": "regular"
+}

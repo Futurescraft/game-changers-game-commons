@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "session": "radical-vs-liberal-abundance-2026",
+  "moves": [
+    {
+      "id": "radical-vs-liberal-abundance-2026-m01",
+      "order": 1,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 290,
+      "end_seconds": 416,
+      "card": "challenge-10",
+      "field": {
+        "buzzword": "wealth",
+        "arena": "cwb"
+      },
+      "player": "Pekko Koskinen",
+      "team": "liberal-abundance",
+      "score": 4,
+      "dice_roll": 6,
+      "used_seconds": 133,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.9,
+        "notes": [
+          "Card, field, score and die agree between the platform and the recording.",
+          "Pekko pitches tokenised stocks and a prediction market that pays out to offset environmental harm."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m02",
+      "order": 2,
+      "round": 1,
+      "recording": "main",
+      "start_seconds": 755,
+      "end_seconds": 889,
+      "card": "ra-i07",
+      "field": {
+        "buzzword": "participatory",
+        "arena": "decision-making-power"
+      },
+      "player": "Keir Milburn",
+      "team": "radical-abundance",
+      "score": 4,
+      "dice_roll": 2,
+      "used_seconds": 140,
+      "comments": [
+        {
+          "by": "Audience member",
+          "kind": "peerticipant",
+          "text": "You're using jargon, you're using terminology that the bulk of the population won't get."
+        }
+      ],
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.9,
+        "notes": [
+          "Rok first awards the field to Liberal Abundance by mistake and corrects himself at once: Radical Abundance holds Decision-Making Power.",
+          "Pekko adds a rejoinder about his book after the pitch."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m03",
+      "order": 3,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 1259,
+      "end_seconds": 1408,
+      "card": "intervention-04",
+      "field": {
+        "buzzword": "participatory",
+        "arena": "co-design"
+      },
+      "player": "Anonymous local councillor",
+      "team": "radical-abundance",
+      "score": 4,
+      "dice_roll": 6,
+      "used_seconds": 161,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.9,
+        "inferred": [
+          "score"
+        ],
+        "notes": [
+          "The platform recorded the audience score as 6. The audience gave a four (a five, a four, threes, a six); at the die Rok clicked 6 as the score by mistake (24:13 to 24:30), and it could not be undone.",
+          "The die was 6, so the move failed and Co-design stayed unclaimed (Rok at 25:14: \"disregard the co-design\").",
+          "Score corrected to 4 from the recording."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m04",
+      "order": 4,
+      "round": 2,
+      "recording": "main",
+      "start_seconds": 1608,
+      "end_seconds": 1737,
+      "card": "ra-c09",
+      "field": {
+        "buzzword": "development",
+        "arena": "housing-and-land"
+      },
+      "player": "Sarah Stein Lubrano",
+      "team": "liberal-abundance",
+      "score": 3,
+      "dice_roll": null,
+      "used_seconds": 103,
+      "comments": [
+        {
+          "by": "Audience member",
+          "kind": "peerticipant",
+          "text": "I found it quite patronizing."
+        },
+        {
+          "by": "Audience member",
+          "kind": "peerticipant",
+          "text": "You never really offered her a solution. You just kept saying, \"Well, that wouldn't work.\""
+        }
+      ],
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.7,
+        "inferred": [
+          "score",
+          "field",
+          "dice_roll"
+        ],
+        "notes": [
+          "The platform still treated Co-design as claimed, so it forced a response there (26:23). The table played Housing and Land, as Sarah chose, and Rok agreed to record it that way.",
+          "The platform recorded a score of 6 and a die of 3. Rok sets the score at three (31:40), and the die number is not clear on the recording; the move failed, so it was 4 or more.",
+          "Score and field corrected from the recording."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m05",
+      "order": 5,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 2167,
+      "end_seconds": 2338,
+      "card": "challenge-08",
+      "field": {
+        "buzzword": "development",
+        "arena": "transition"
+      },
+      "player": "Pekko Koskinen",
+      "team": "liberal-abundance",
+      "score": 3,
+      "dice_roll": 5,
+      "used_seconds": 177,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.9,
+        "notes": [
+          "Played with the shared card, introduced as Technological Solutionism. Pekko proposes selecting companies to operate AI infrastructure under public oversight."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m06",
+      "order": 6,
+      "round": 3,
+      "recording": "main",
+      "start_seconds": 2568,
+      "end_seconds": 2716,
+      "card": "intervention-06",
+      "field": {
+        "buzzword": "participatory",
+        "arena": "co-design"
+      },
+      "player": "Keir Milburn",
+      "team": "radical-abundance",
+      "score": 4,
+      "dice_roll": 4,
+      "used_seconds": 119,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.9,
+        "inferred": [
+          "field"
+        ],
+        "notes": [
+          "The interface showed this claim under Transition. Rok confirms aloud that it counts as Co-design (46:20 and 46:34).",
+          "Keir's main pitch ends at 44:33, and the other players join the exchange until 45:16.",
+          "Field corrected from the recording."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m07",
+      "order": 7,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 2912,
+      "end_seconds": 3006,
+      "card": "challenge-02",
+      "field": {
+        "buzzword": "abundance",
+        "arena": "growth"
+      },
+      "player": "Sarah Stein Lubrano",
+      "team": "liberal-abundance",
+      "score": 3,
+      "dice_roll": 6,
+      "used_seconds": 110,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.9,
+        "notes": [
+          "Sarah argues for environmental regulation from above while keeping economic growth."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m08",
+      "order": 8,
+      "round": 4,
+      "recording": "main",
+      "start_seconds": 3205,
+      "end_seconds": 3416,
+      "card": "ra-i08",
+      "field": {
+        "buzzword": "development",
+        "arena": "housing-and-land"
+      },
+      "player": "Anonymous local councillor",
+      "team": "radical-abundance",
+      "score": 5,
+      "dice_roll": 1,
+      "used_seconds": 222,
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.9,
+        "notes": [
+          "The councillor opens the case on the housing referendum; Keir joins at 55:46. At 57:08 Pekko raises the Christian Democrats' response before the vote.",
+          "The audience gave a mix of fours, fives and sixes; Rok rules a five."
+        ]
+      }
+    },
+    {
+      "id": "radical-vs-liberal-abundance-2026-m09",
+      "order": 9,
+      "round": 5,
+      "recording": "main",
+      "start_seconds": 3619,
+      "end_seconds": 3804,
+      "card": "ra-c04",
+      "field": {
+        "buzzword": "development",
+        "arena": "housing-and-land"
+      },
+      "player": "Pekko Koskinen",
+      "team": "liberal-abundance",
+      "score": 4,
+      "dice_roll": 1,
+      "used_seconds": 182,
+      "comments": [
+        {
+          "by": "Audience member",
+          "kind": "peerticipant",
+          "text": "I think it was relatively convincing."
+        }
+      ],
+      "quote": null,
+      "quote_source": null,
+      "status": "confirmed",
+      "provenance": {
+        "source": "facilitator-clock and transcript",
+        "confidence": 0.8,
+        "inferred": [
+          "field"
+        ],
+        "notes": [
+          "Pekko counterclaims Housing and Land. He describes the card with the BlackRock picture, which is Asset Manager Rule; Rok also names Institutional Fragmentation while the table is choosing.",
+          "Pekko introduces Merz and BlackRock at 1:00:19 and starts his formal response at 1:00:42. Rok gives a four so that there is a lightning round.",
+          "The platform recorded Wealth / Community Wealth Building as the field; corrected from the recording."
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "wheel",
+      "after_round": 1,
+      "roll": 2,
+      "label": "Extra shared card",
+      "effect": "Radical Abundance draws an extra shared card.",
+      "recording": "main",
+      "start_seconds": 1059
+    },
+    {
+      "type": "wheel",
+      "after_round": 2,
+      "roll": 2,
+      "label": "Extra shared card",
+      "effect": "Radical Abundance draws another shared card.",
+      "recording": "main",
+      "start_seconds": 1949
+    },
+    {
+      "type": "wheel",
+      "after_round": 3,
+      "roll": 5,
+      "label": "Regular wildcard",
+      "effect": "Solar Flare Blackout: for the next 3 rounds, all teams must build their stories without collaboration.",
+      "recording": "main",
+      "start_seconds": 2794
+    },
+    {
+      "type": "wheel",
+      "after_round": 4,
+      "roll": 4,
+      "label": "Trojan Horse token",
+      "effect": "Radical Abundance receives the token. Rok passes the extra turn the platform shows.",
+      "recording": "main",
+      "start_seconds": 3478
+    },
+    {
+      "type": "lightning",
+      "round": 5,
+      "field": {
+        "buzzword": "development",
+        "arena": "housing-and-land"
+      },
+      "winner": null,
+      "label": "Lightning round",
+      "effect": "An open debate between the teams over the contested field. The audience leaned towards one side by one or two people, and the recording does not say which.",
+      "recording": "main",
+      "start_seconds": 3954
+    }
+  ]
+}

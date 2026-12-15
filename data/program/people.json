@@ -1,0 +1,26 @@
+{
+  "_comment": "People with roles around the monthly session and the platform, other than the players (who come from the session rosters) and the curators (in series.json). Shown on the Peerticipants page. Names and roles are to be confirmed with each person.",
+  "facilitators": [
+    {
+      "id": "rok-kranjc",
+      "name": "Rok Kranjc",
+      "note": "Designer of Game-Changers. Facilitates and is master of ceremonies."
+    },
+    {
+      "id": "ela-kagel",
+      "name": "Ela Kagel",
+      "note": "Digital strategist and cultural producer. Facilitates and is master of ceremonies."
+    },
+    {
+      "id": "jeremy-akers",
+      "name": "Jeremy Akers",
+      "note": "Works with Liberating Structures and Regens Unite. Facilitates and is master of ceremonies."
+    }
+  ],
+  "commentators": [],
+  "translation_verifiers": [
+    { "id": "rok-kranjc", "name": "Rok Kranjc", "language": "sl" },
+    { "id": "hsiang-yun", "name": "Hsiang Yun", "language": "zh-Hant" },
+    { "id": "pablo-somonte-ruano", "name": "Pablo Somonte Ruano", "language": "es" }
+  ]
+}
