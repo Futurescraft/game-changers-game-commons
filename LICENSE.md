@@ -1,4 +1,4 @@
-﻿# Licence
+# Licence
 
 **This is an interim arrangement.** The project is meant to move to the **Game Commons Peer Production License** once it has been fleshed out and reviewed by lawyers. The working draft is in [data/knowledge/07-license.md](data/knowledge/07-license.md); it is not yet in force. Until then, the licences below apply. When the Peer Production License is ready, the content licence is expected to be replaced by it, and this file will say so. Material already shared under the licences below stays available under them.
 
