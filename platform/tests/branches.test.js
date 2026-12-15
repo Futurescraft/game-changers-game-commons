@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { config } from "../src/lib/server/config.js";
+import { pictureAvailable } from "./withheld.js";
 
 const read = (rel) => JSON.parse(fs.readFileSync(path.join(config.dataDir, rel), "utf8").replace(/^\uFEFF/, ""));
 const cards = new Map(read("cards/cards.json").map((c) => [c.id, c]));
@@ -141,7 +142,7 @@ test("the Stuck on the Platform set: the board as it was played, 24 cards of its
     for (const a of list) {
       pictures += 1;
       assert.ok(a.creator && a.rights && /^https:\/\//.test(a.rights_url) && /^https:\/\//.test(a.source_url) && a.fit && a.rights_note, `${a.id} is credited`);
-      assert.ok(fs.existsSync(path.join(config.assetsDir, a.image.replace(/^assets\//, ""))), `${a.id} is drawn as a card`);
+      assert.ok(pictureAvailable(config.assetsDir, a.image), `${a.id} is drawn as a card`);
     }
   }
   assert.equal(pictures, 32, "the 32 pictures of the atlas");

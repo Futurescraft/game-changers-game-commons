@@ -17,4 +17,6 @@ jobs:
           cache: npm
           cache-dependency-path: platform/package-lock.json
       - run: npm ci
+        working-directory: tools/gc-session
+      - run: npm ci
       - run: npm test

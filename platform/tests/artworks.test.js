@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { config } from "../src/lib/server/config.js";
+import { pictureAvailable } from "./withheld.js";
 
 const dataDir = config.dataDir;
 const assetsDir = path.resolve(dataDir, "../assets");
@@ -17,7 +18,7 @@ test("every researched alternative belongs to a card, has its picture and says w
     for (const a of items) {
       assert.ok(!seen.has(a.id), `${cardId}: duplicate ${a.id}`);
       seen.add(a.id);
-      assert.ok(fs.existsSync(path.join(assetsDir, ...a.image.replace(/^assets\//, "").split("/"))), `${a.image} exists`);
+      assert.ok(pictureAvailable(assetsDir, a.image), `${a.image} exists`);
       assert.ok(["open", "expected", "pending"].includes(a.status), `${cardId}/${a.id} status`);
       assert.ok(a.title && a.creator && a.source_url && a.rights, `${cardId}/${a.id} credits`);
       assert.notEqual(a.id, "default");
